@@ -1,272 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-09",
-   "regime": "YELLOW",
-   "picks": [
-    {
-     "ticker": "TMO",
-     "setup": "pullback",
-     "score": 97.9,
-     "shares": 0.5,
-     "limit": 698.23,
-     "stop": 657.14,
-     "t1": 751.19,
-     "t2": 807.62,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 55)",
-      "3-mo return +16% (stronger than 97% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "fwd P/E 25",
-      "analyst mean target +9% away"
-     ],
-     "filled": true,
-     "fill": 698.23,
-     "status": "closed",
-     "exit_date": "2026-11-17",
-     "exit_price": 686.79,
-     "exit_reason": "time stop",
-     "pnl": -5.72,
-     "pnl_pct": -1.64
-    },
-    {
-     "ticker": "ABNB",
-     "setup": "breakout",
-     "score": 89.2,
-     "shares": 1.38,
-     "limit": 190.94,
-     "stop": 176.37,
-     "t1": 210.42,
-     "t2": 230.84,
-     "hold_days": 6,
-     "reason": [
-      "new 20-day high on 3.4x volume",
-      "3-mo return +3% (stronger than 75% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "revenue +19% y/y",
-      "fwd P/E 27 is cheap for its growth",
-      "analyst mean target +8% away"
-     ],
-     "filled": true,
-     "fill": 190.94,
-     "status": "closed",
-     "exit_date": "2026-11-16",
-     "exit_price": 186.19,
-     "exit_reason": "time stop",
-     "pnl": -6.55,
-     "pnl_pct": -2.49
-    }
-   ],
-   "watch": [
-    "KO",
-    "JNJ",
-    "PFE",
-    "PGR",
-    "MSFT"
-   ]
-  },
-  {
-   "date": "2026-11-10",
-   "regime": "YELLOW",
-   "picks": [
-    {
-     "ticker": "URI",
-     "setup": "pullback",
-     "score": 82.3,
-     "shares": 0.21,
-     "limit": 1131.83,
-     "stop": 1036.1,
-     "t1": 1261.34,
-     "t2": 1396.49,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 54)",
-      "3-mo return -1% (stronger than 61% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "revenue +16% y/y",
-      "fwd P/E 17 is cheap for its growth",
-      "analyst mean target +15% away"
-     ],
-     "filled": true,
-     "fill": 1125.11,
-     "status": "closed",
-     "exit_date": "2026-11-18",
-     "exit_price": 1088.32,
-     "exit_reason": "time stop",
-     "pnl": -7.73,
-     "pnl_pct": -3.27
-    },
-    {
-     "ticker": "JPM",
-     "setup": "pullback",
-     "score": 74.2,
-     "shares": 1.75,
-     "limit": 343.79,
-     "stop": 331.38,
-     "t1": 358.14,
-     "t2": 374.19,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 53)",
-      "3-mo return -5% (stronger than 52% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "fwd P/E 13 is cheap for its growth",
-      "analyst mean target +9% away"
-     ],
-     "filled": true,
-     "fill": 343.79,
-     "status": "closed",
-     "exit_date": "2026-11-17",
-     "exit_price": 331.38,
-     "exit_reason": "stop",
-     "pnl": -21.72,
-     "pnl_pct": -3.61
-    }
-   ],
-   "watch": [
-    "LLY",
-    "TMO",
-    "XLV",
-    "JNJ",
-    "PG"
-   ]
-  },
-  {
-   "date": "2026-11-11",
-   "regime": "YELLOW",
-   "picks": [
-    {
-     "ticker": "PFE",
-     "setup": "pullback",
-     "score": 90.5,
-     "shares": 19.54,
-     "limit": 29.51,
-     "stop": 28.4,
-     "t1": 30.8,
-     "t2": 32.24,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 53)",
-      "3-mo return +13% (stronger than 91% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "revenue shrinking -0%",
-      "fwd P/E 9",
-      "analyst mean target +3% away"
-     ],
-     "filled": true,
-     "fill": 29.06,
-     "status": "closed",
-     "exit_date": "2026-11-17",
-     "exit_price": 28.4,
-     "exit_reason": "stop",
-     "pnl": -12.9,
-     "pnl_pct": -2.27
-    },
-    {
-     "ticker": "EOG",
-     "setup": "pullback",
-     "score": 82.0,
-     "shares": 2.25,
-     "limit": 152.27,
-     "stop": 143.19,
-     "t1": 163.98,
-     "t2": 176.46,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 49)",
-      "3-mo return +7% (stronger than 78% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "revenue +43% y/y",
-      "fwd P/E 9 is cheap for its growth",
-      "analyst mean target +11% away"
-     ],
-     "filled": true,
-     "fill": 152.27,
-     "status": "closed",
-     "exit_date": "2026-11-19",
-     "exit_price": 149.49,
-     "exit_reason": "time stop",
-     "pnl": -6.25,
-     "pnl_pct": -1.83
-    }
-   ],
-   "watch": [
-    "LLY",
-    "TMO",
-    "ABBV",
-    "XLV",
-    "PG"
-   ]
-  },
-  {
-   "date": "2026-11-12",
-   "regime": "YELLOW",
-   "picks": [
-    {
-     "ticker": "PFE",
-     "setup": "pullback",
-     "score": 88.8,
-     "shares": 17.9,
-     "limit": 29.6,
-     "stop": 28.4,
-     "t1": 31.02,
-     "t2": 32.59,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 54)",
-      "3-mo return +11% (stronger than 87% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "revenue shrinking -0%",
-      "fwd P/E 9",
-      "analyst mean target +3% away"
-     ],
-     "filled": true,
-     "fill": 29.6,
-     "status": "closed",
-     "exit_date": "2026-11-17",
-     "exit_price": 28.4,
-     "exit_reason": "stop",
-     "pnl": -21.48,
-     "pnl_pct": -4.05
-    },
-    {
-     "ticker": "EOG",
-     "setup": "pullback",
-     "score": 86.8,
-     "shares": 2.05,
-     "limit": 154.54,
-     "stop": 144.64,
-     "t1": 167.47,
-     "t2": 181.16,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 52)",
-      "3-mo return +9% (stronger than 84% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "revenue +43% y/y",
-      "fwd P/E 9 is cheap for its growth",
-      "analyst mean target +10% away"
-     ],
-     "filled": true,
-     "fill": 154.54,
-     "status": "closed",
-     "exit_date": "2026-11-20",
-     "exit_price": 148.6,
-     "exit_reason": "time stop",
-     "pnl": -12.18,
-     "pnl_pct": -3.84
-    }
-   ],
-   "watch": [
-    "LLY",
-    "TMO",
-    "ABBV",
-    "XLV",
-    "PG"
-   ]
-  },
-  {
    "date": "2026-11-13",
    "regime": "YELLOW",
    "picks": [
@@ -285,8 +19,8 @@
       "3-mo return +14% (stronger than 91% of the universe vs S&P)",
       "above rising 50 & 200-day averages",
       "revenue +45% y/y",
-      "fwd P/E 28 is cheap for its growth",
-      "analyst mean target +12% away"
+      "fwd P/E 23 is cheap for its growth",
+      "analyst mean target +11% away"
      ],
      "filled": true,
      "fill": 566.79,
@@ -373,7 +107,7 @@
       "3-mo return +9% (stronger than 84% of the universe vs S&P)",
       "above rising 50 & 200-day averages",
       "revenue +35% y/y",
-      "fwd P/E 12 is cheap for its growth",
+      "fwd P/E 13 is cheap for its growth",
       "analyst mean target +11% away"
      ],
      "filled": true,
@@ -413,14 +147,16 @@
       "3-mo return +21% (stronger than 99% of the universe vs S&P)",
       "above rising 50 & 200-day averages",
       "fwd P/E 23",
-      "analyst mean target +1% away"
+      "analyst mean target +2% away"
      ],
      "filled": true,
      "fill": 171.34,
-     "status": "open",
-     "last": 169.37,
-     "pnl": -5.65,
-     "pnl_pct": -1.15
+     "status": "closed",
+     "exit_date": "2026-11-24",
+     "exit_price": 172.47,
+     "exit_reason": "time stop",
+     "pnl": 3.24,
+     "pnl_pct": 0.66
     }
    ],
    "watch": [
@@ -450,7 +186,7 @@
       "3-mo return -1% (stronger than 69% of the universe vs S&P)",
       "above rising 50 & 200-day averages",
       "fwd P/E 6",
-      "analyst mean target +20% away"
+      "analyst mean target +21% away"
      ],
      "filled": true,
      "fill": 83.83,
@@ -476,7 +212,7 @@
       "3-mo return -3% (stronger than 63% of the universe vs S&P)",
       "above rising 50 & 200-day averages",
       "revenue +12% y/y",
-      "fwd P/E 24",
+      "fwd P/E 22",
       "analyst mean target +27% away"
      ],
      "filled": false,
@@ -535,7 +271,7 @@
       "bounced off 20-EMA (RSI 57)",
       "3-mo return +13% (stronger than 94% of the universe vs S&P)",
       "above rising 50 & 200-day averages",
-      "fwd P/E 33",
+      "fwd P/E 34",
       "analyst mean target -2% away"
      ],
      "filled": true,
@@ -567,11 +303,59 @@
     "COST",
     "PGR"
    ]
+  },
+  {
+   "date": "2026-11-23",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "PG",
+    "LLY",
+    "JNJ",
+    "BRK-B",
+    "COST"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "ABBV",
+    "LLY",
+    "ICE",
+    "VRTX",
+    "PG"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "TMO",
+    "MA",
+    "V",
+    "XLV",
+    "SPOT"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "LLY",
+    "PG",
+    "ABBV",
+    "SPGI",
+    "KO"
+   ]
   }
  ],
- "n_picks": 17,
- "n_filled": 15,
- "n_winners": 0,
- "pnl": -205.57,
- "empty_days": 1
+ "n_picks": 9,
+ "n_filled": 7,
+ "n_winners": 1,
+ "pnl": -102.15,
+ "empty_days": 5
 }
