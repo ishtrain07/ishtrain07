@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30 09:00 ET (position check)",
+ "generated_at": "2026-11-30 09:01 ET (position check)",
  "date": "2026-11-30",
  "mode": "plan",
  "regime": {
@@ -933,7 +933,7 @@
     ],
     "sleeve_tag": "value",
     "data_warning": null,
-    "price": 350.36,
+    "price": 350.37,
     "value": 73.58,
     "pnl": -8.85,
     "pnl_pct": -10.74,
@@ -12691,5 +12691,27 @@
    "The market's 'fear gauge'. Below 20 is calm; above 28 is stressed."
   ]
  ],
- "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+ "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)",
+ "analyst": {
+  "date": "2026-11-30",
+  "text": "RED light again (S&P 500 just under its 200-day, VIX ~24), so no new active buys this week. The only order is the last VOO core batch. The weekly review repeats SELL ALL on SNOW and CRWD (trend rule); the rebound/floor alerts stay in place (SNOW 290/230, CRWD 225/180). Earnings this week are the swing factor for both. Quality dips: NVDA is back on its feet after the CEO saga but faces new US export-approval rules for Southeast Asia and congressional questions on China - thesis intact, keep the position size as is. AMD holds well above its -35% disaster stop ($355.92). Anthropic (own pick) is trading near or below its IPO price and has a lock-up release ahead; price data for it is stale in our feed. Money is rotating into staples and healthcare - MCK is the idea of the week (half size, optional).",
+  "cautions": [
+   {
+    "ticker": "SNOW",
+    "why": "earnings expected this week: a big move either way; rebound alert at $290"
+   },
+   {
+    "ticker": "CRWD",
+    "why": "earnings expected this week: a big move either way; rebound alert at $225"
+   },
+   {
+    "ticker": "NVDA",
+    "why": "new US export-approval rules for Southeast Asia and congressional China questions: headline risk"
+   },
+   {
+    "ticker": "ANT",
+    "why": "near or below its IPO price, lock-up release ahead; our price feed is stale for it"
+   }
+  ]
+ }
 }
