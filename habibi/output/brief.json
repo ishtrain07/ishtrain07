@@ -1,1 +1,22 @@
-{"date": "2026-11-27", "text": "Week wrap (Thanksgiving week). The market light is still RED but calming: VIX 25, down from 31. Defensives led (healthcare +1.4%, staples +1.2%, materials +1.5%), while chips (-8%) and tech (-5%) lagged again.\nAMD was -23% this week, about 18 points worse than the market, hit by the chip sell-off and the warrant-share resale filing. It is at about 407, above the 355.92 disaster stop.\nNVDA ended the week roughly flat. CRWD was -12% after the Zscaler deal. SNOW was -4%. ANT (own pick) is -16% vs entry.\nNo new company news was found for 26-27 Nov. Upcoming earnings: CRWD on 1 Dec and SNOW on 2 Dec.\nThe portfolio is 40% quality dips (AMD and NVDA, all chips), against a 20% target. That concentration drove this week's underperformance.", "cautions": [{"ticker": "AMD", "why": "-26% vs entry and about 13% above its disaster stop; the share-resale overhang continues."}, {"ticker": "SNOW", "why": "Earnings on 2 Dec; the user-set floor is $230 and the rebound level $290."}, {"ticker": "CRWD", "why": "Earnings on 1 Dec plus the Zscaler deal overhang; floor $180, rebound $225."}]}
+{
+ "date": "2026-11-30",
+ "text": "RED light again (S&P 500 just under its 200-day, VIX ~24), so no new active buys this week. The only order is the last VOO core batch. The weekly review repeats SELL ALL on SNOW and CRWD (trend rule); the rebound/floor alerts stay in place (SNOW 290/230, CRWD 225/180). Earnings this week are the swing factor for both. Quality dips: NVDA is back on its feet after the CEO saga but faces new US export-approval rules for Southeast Asia and congressional questions on China - thesis intact, keep the position size as is. AMD holds well above its -35% disaster stop ($355.92). Anthropic (own pick) is trading near or below its IPO price and has a lock-up release ahead; price data for it is stale in our feed. Money is rotating into staples and healthcare - MCK is the idea of the week (half size, optional).",
+ "cautions": [
+  {
+   "ticker": "SNOW",
+   "why": "earnings expected this week: a big move either way; rebound alert at $290"
+  },
+  {
+   "ticker": "CRWD",
+   "why": "earnings expected this week: a big move either way; rebound alert at $225"
+  },
+  {
+   "ticker": "NVDA",
+   "why": "new US export-approval rules for Southeast Asia and congressional China questions: headline risk"
+  },
+  {
+   "ticker": "ANT",
+   "why": "near or below its IPO price, lock-up release ahead; our price feed is stale for it"
+  }
+ ]
+}
