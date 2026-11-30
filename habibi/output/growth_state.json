@@ -31,8 +31,8 @@
    }
   },
   "below50": {
-   "SNOW": 3,
-   "CRWD": 3
+   "SNOW": 4,
+   "CRWD": 4
   },
   "out_weeks": {
    "SNOW": 1,
@@ -47,18 +47,18 @@
    ]
   },
   "week": {
-   "date": "2026-11-23",
+   "date": "2026-11-30",
    "orders": [
     {
      "ticker": "VOO",
      "name": "Vanguard S&P 500 ETF",
      "sector": "Index",
      "kind": "core",
-     "price": 635.54,
-     "entry": 635.54,
-     "limit": 641.9,
-     "shares": 1.0561,
-     "dollars": 671.19,
+     "price": 669.79,
+     "entry": 669.79,
+     "limit": 676.49,
+     "shares": 1.0122,
+     "dollars": 677.96,
      "stop": null,
      "stop_pct": null,
      "target": null,
@@ -82,21 +82,21 @@
      "risk_dollars": 0,
      "next_earnings": null,
      "fwd_pe": null,
-     "weekly_move_pct": 4.3,
+     "weekly_move_pct": 4.6,
      "news": [
       {
-       "title": "Billionaire Ray Dalio\u2019s Bridgewater Keeps 16% of Its $23 Billion Stock Portfolio in S&P 500 Index Funds, Even After Cutting Them",
-       "url": "https://247wallst.com/investing/2026/11/22/billionaire-ray-dalios-bridgewater-keeps-16-of-its-23-billion-stock-portfolio-in-sp-500-index-funds-even-after-cutting-them/",
-       "source": "24/7 Wall St."
+       "title": "If the S&P 500 Sinks by 20%, I'm Not Selling Anything. Here's Why.",
+       "url": "https://www.fool.com/investing/2026/11/29/if-the-sp-500-sinks-by-20-im-not-selling-anything-heres-why/",
+       "source": "Motley Fool"
       },
       {
-       "title": "His Indexed Annuity Tracks the S&P 500. The Fine Print Says \u201cPrice Return,\u201d Which Means It Leaves Out Every Dividend the 500 Companies Pay",
-       "url": "https://247wallst.com/personal-finance/2026/11/21/his-indexed-annuity-tracks-the-sp-500-the-fine-print-says-price-return-which-means-it-leaves-out-every-dividend-the-500-companies-pay/",
-       "source": "24/7 Wall St."
+       "title": "The S&P 500 Just Had Its First Correction Since 2025. History Says Don't Panic.",
+       "url": "https://www.fool.com/investing/2026/11/29/the-s-and-p-500-just-had-its-first-correction-since-2025-history-says-don-t-panic/",
+       "source": "Motley Fool"
       },
       {
-       "title": "The S&P 500 Is Now Below Every Wall Street Year-End Target for 2026",
-       "url": "https://247wallst.com/investing/2026/11/21/the-sp-500-is-now-below-every-wall-street-year-end-target-for-2026/",
+       "title": "Warren Buffett Told His Trustee to Put 90% of His Wife\u2019s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+       "url": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/",
        "source": "24/7 Wall St."
       }
      ]
@@ -116,7 +116,7 @@
   "equity": 2336.12,
   "spy": 735.29
  },
- "last_rebalance": "2026-11-23",
+ "last_rebalance": "2026-11-30",
  "paper": {
   "stops": {
    "MCK": {
@@ -144,13 +144,6 @@
     "stop": 614.15,
     "atr": 15.03,
     "base": 659.23,
-    "anchor": "entry",
-    "first_buy": "2026-11-09"
-   },
-   "KO": {
-    "stop": 91.14,
-    "atr": 1.83,
-    "base": 96.63,
     "anchor": "entry",
     "first_buy": "2026-11-09"
    },
@@ -188,7 +181,7 @@
    "ABBV": 0,
    "V": 0,
    "MA": 0,
-   "KO": 0
+   "KO": 1
   },
   "deploy": {
    "batches_left": 0,
@@ -199,45 +192,11 @@
    ]
   },
   "week": {
-   "date": "2026-11-23",
-   "orders": [
-    {
-     "ticker": "VOO",
-     "name": "Vanguard S&P 500 ETF",
-     "sector": "Index",
-     "kind": "core",
-     "price": 635.54,
-     "entry": 635.54,
-     "limit": 641.9,
-     "shares": 0.0317,
-     "dollars": 20.15,
-     "stop": null,
-     "stop_pct": null,
-     "target": null,
-     "rank": null,
-     "etf": true,
-     "cdr": false,
-     "setup": "core",
-     "score": null,
-     "momentum": null,
-     "rsi": null,
-     "reason": [
-      "core index: 30% of the account in the S&P 500, held long term",
-      "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
-     ],
-     "sell_by": "held long term",
-     "hold_days": 999,
-     "t1": null,
-     "t2": null,
-     "t1_pct": null,
-     "t2_pct": null,
-     "risk_dollars": 0,
-     "next_earnings": null,
-     "fwd_pe": null,
-     "weekly_move_pct": 4.3
-    }
-   ],
-   "sells": {},
+   "date": "2026-11-30",
+   "orders": [],
+   "sells": {
+    "KO": "weekly review: now #9, outside the top 8 for 1 review(s) in a row; the money moves to a stronger name"
+   },
    "warn": {}
   },
   "value_offers": {}

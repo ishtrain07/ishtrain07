@@ -1,0 +1,135 @@
+{
+ "buys": [
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "sector": "Index",
+   "kind": "core",
+   "price": 669.79,
+   "entry": 669.79,
+   "limit": 676.49,
+   "shares": 1.0122,
+   "dollars": 677.96,
+   "stop": null,
+   "stop_pct": null,
+   "target": null,
+   "rank": null,
+   "etf": true,
+   "cdr": false,
+   "setup": "core",
+   "score": null,
+   "momentum": null,
+   "rsi": null,
+   "reason": [
+    "core index: 30% of the account in the S&P 500, held long term",
+    "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+   ],
+   "sell_by": "held long term",
+   "hold_days": 999,
+   "t1": null,
+   "t2": null,
+   "t1_pct": null,
+   "t2_pct": null,
+   "risk_dollars": 0,
+   "next_earnings": null,
+   "fwd_pe": null,
+   "weekly_move_pct": 4.6,
+   "news": [
+    {
+     "title": "If the S&P 500 Sinks by 20%, I'm Not Selling Anything. Here's Why.",
+     "url": "https://www.fool.com/investing/2026/11/29/if-the-sp-500-sinks-by-20-im-not-selling-anything-heres-why/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "The S&P 500 Just Had Its First Correction Since 2025. History Says Don't Panic.",
+     "url": "https://www.fool.com/investing/2026/11/29/the-s-and-p-500-just-had-its-first-correction-since-2025-history-says-don-t-panic/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Warren Buffett Told His Trustee to Put 90% of His Wife\u2019s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+     "url": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/",
+     "source": "24/7 Wall St."
+    }
+   ]
+  }
+ ],
+ "backups": [],
+ "watch": [
+  {
+   "ticker": "MCK",
+   "rank": 1,
+   "price": 1075.66,
+   "sector": "Healthcare",
+   "ret63": 20.5,
+   "rsi": 60,
+   "action": "next in line",
+   "score": 13.6,
+   "setup": "growth"
+  },
+  {
+   "ticker": "BRK-B",
+   "rank": 2,
+   "price": 580.79,
+   "sector": "Financials",
+   "ret63": 15.0,
+   "rsi": 64,
+   "action": "next in line",
+   "score": 11.1,
+   "setup": "growth"
+  },
+  {
+   "ticker": "PG",
+   "rank": 3,
+   "price": 172.86,
+   "sector": "Consumer staples",
+   "ret63": 21.0,
+   "rsi": 66,
+   "action": "next in line",
+   "score": 10.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "COST",
+   "rank": 4,
+   "price": 1097.81,
+   "sector": "Consumer staples",
+   "ret63": 19.6,
+   "rsi": 72,
+   "action": "next in line",
+   "score": 10.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MA",
+   "rank": 5,
+   "price": 666.96,
+   "sector": "Financials",
+   "ret63": 12.2,
+   "rsi": 63,
+   "action": "next in line",
+   "score": 10.7,
+   "setup": "growth"
+  },
+  {
+   "ticker": "V",
+   "rank": 6,
+   "price": 429.56,
+   "sector": "Financials",
+   "ret63": 12.8,
+   "rsi": 62,
+   "action": "next in line",
+   "score": 9.9,
+   "setup": "growth"
+  }
+ ],
+ "regime": {
+  "light": "RED",
+  "risk_mult": 0.0,
+  "max_new": 0,
+  "message": "S&P 500 below its 200-day average or fear spiking: no new active buys; holdings follow their own rules.",
+  "spy": 728.32,
+  "spy_sma50": 757.2,
+  "spy_sma200": 730.98,
+  "vix": 23.91
+ }
+}
