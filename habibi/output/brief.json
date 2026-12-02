@@ -1,22 +1,22 @@
 {
- "date": "2026-11-30",
- "text": "RED light again (S&P 500 just under its 200-day, VIX ~24), so no new active buys this week. The only order is the last VOO core batch. The weekly review repeats SELL ALL on SNOW and CRWD (trend rule); the rebound/floor alerts stay in place (SNOW 290/230, CRWD 225/180). Earnings this week are the swing factor for both. Quality dips: NVDA is back on its feet after the CEO saga but faces new US export-approval rules for Southeast Asia and congressional questions on China - thesis intact, keep the position size as is. AMD holds well above its -35% disaster stop ($355.92). Anthropic (own pick) is trading near or below its IPO price and has a lock-up release ahead; price data for it is stale in our feed. Money is rotating into staples and healthcare - MCK is the idea of the week (half size, optional).",
+ "date": "2026-12-02",
+ "text": "Light back to YELLOW (VIX 19, S&P 500 above its 200-day again). Only order: the VOO core catch-up if Monday's VOO wasn't placed. SNOW and CRWD bounced ~11% this week and are inside the user's rebound sell zones (emailed Monday). Snowflake reports tonight after the close (consensus ~$0.60 EPS, options imply ~14% move). Correction: CrowdStrike already reported on Nov 23 (beat: $0.34 vs $0.31) together with its $43.9B all-stock Zscaler deal - there is no CRWD earnings event left this week. NVDA lagged the chip bounce this week for company reasons (export-approval rules, China questions, talk of a government stake); thesis unchanged. Anthropic is above her cost after a strong week. Money is rotating into consumer, communication and staples; out of tech and chips.",
  "cautions": [
   {
    "ticker": "SNOW",
-   "why": "earnings expected this week: a big move either way; rebound alert at $290"
+   "why": "earnings tonight: about a 14% move either way; already in the rebound sell zone"
   },
   {
    "ticker": "CRWD",
-   "why": "earnings expected this week: a big move either way; rebound alert at $225"
+   "why": "Zscaler deal adds integration and dilution risk; in the rebound sell zone"
   },
   {
    "ticker": "NVDA",
-   "why": "new US export-approval rules for Southeast Asia and congressional China questions: headline risk"
+   "why": "-11.5% company-specific this week: export rules, China scrutiny, government-stake talk"
   },
   {
    "ticker": "ANT",
-   "why": "near or below its IPO price, lock-up release ahead; our price feed is stale for it"
+   "why": "price feed stale; lock-up release and Nasdaq-100 entry Dec 21"
   }
  ]
 }
