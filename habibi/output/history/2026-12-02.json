@@ -1,0 +1,136 @@
+{
+ "buys": [
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "sector": "Index",
+   "kind": "core-catchup",
+   "price": 679.33,
+   "entry": 679.33,
+   "limit": 686.12,
+   "shares": 0.998,
+   "dollars": 677.96,
+   "stop": null,
+   "stop_pct": null,
+   "target": null,
+   "rank": null,
+   "etf": true,
+   "cdr": false,
+   "setup": "core",
+   "score": null,
+   "momentum": null,
+   "rsi": null,
+   "reason": [
+    "catch-up from Monday's list: only if you did NOT already buy it (log your fills so this disappears)",
+    "core index: 30% of the account in the S&P 500, held long term",
+    "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+   ],
+   "sell_by": "held long term",
+   "hold_days": 999,
+   "t1": null,
+   "t2": null,
+   "t1_pct": null,
+   "t2_pct": null,
+   "risk_dollars": 0,
+   "next_earnings": null,
+   "fwd_pe": null,
+   "weekly_move_pct": 4.6,
+   "news": [
+    {
+     "title": "Recession Concerns Are Growing. Here's Why I'm Not Changing My Investing Strategy.",
+     "url": "https://www.fool.com/investing/2026/12/02/recession-concerns-are-growing-heres-why-im-not-changing-my-investing-strategy/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Here's How Many Shares of VOO You'd Need to Match the Average Social Security Check",
+     "url": "https://www.fool.com/investing/2026/12/02/here-s-how-many-shares-of-voo-you-d-need-to-match-the-average-social-security-check/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Should You Invest $10,000 in the Vanguard S&P 500 ETF (VOO) in December?",
+     "url": "https://www.fool.com/investing/2026/12/02/should-you-invest-10000-in-the-vanguard-sp-500-etf-voo-in-december/",
+     "source": "Motley Fool"
+    }
+   ]
+  }
+ ],
+ "backups": [],
+ "watch": [
+  {
+   "ticker": "MA",
+   "rank": 1,
+   "price": 661.42,
+   "sector": "Financials",
+   "ret63": 14.0,
+   "rsi": 60,
+   "action": "next in line",
+   "score": 11.7,
+   "setup": "growth"
+  },
+  {
+   "ticker": "PG",
+   "rank": 2,
+   "price": 172.02,
+   "sector": "Consumer staples",
+   "ret63": 18.4,
+   "rsi": 63,
+   "action": "next in line",
+   "score": 11.1,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MCK",
+   "rank": 3,
+   "price": 1044.68,
+   "sector": "Healthcare",
+   "ret63": 15.3,
+   "rsi": 50,
+   "action": "next in line",
+   "score": 11.1,
+   "setup": "growth"
+  },
+  {
+   "ticker": "BRK-B",
+   "rank": 4,
+   "price": 573.72,
+   "sector": "Financials",
+   "ret63": 14.2,
+   "rsi": 56,
+   "action": "next in line",
+   "score": 10.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "V",
+   "rank": 5,
+   "price": 424.97,
+   "sector": "Financials",
+   "ret63": 14.2,
+   "rsi": 58,
+   "action": "next in line",
+   "score": 10.7,
+   "setup": "growth"
+  },
+  {
+   "ticker": "COST",
+   "rank": 6,
+   "price": 1077.06,
+   "sector": "Consumer staples",
+   "ret63": 18.0,
+   "rsi": 63,
+   "action": "next in line",
+   "score": 9.4,
+   "setup": "growth"
+  }
+ ],
+ "regime": {
+  "light": "YELLOW",
+  "risk_mult": 0.5,
+  "max_new": 2,
+  "message": "Choppy market (below the 50-day or VIX elevated): weekly buys continue at normal size; the ranking already favours steadier names. New buys stop only if the light turns RED.",
+  "spy": 739.05,
+  "spy_sma50": 755.94,
+  "spy_sma200": 731.58,
+  "vix": 19.09
+ }
+}
