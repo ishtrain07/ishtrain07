@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 08:58 ET",
+ "generated_at": "2026-12-02 09:01 ET (position check)",
  "date": "2026-12-02",
  "mode": "plan",
  "regime": {
@@ -1031,9 +1031,9 @@
   "net": 0
  },
  "benchmark": {
-  "spy_return_pct": -4.19,
+  "spy_return_pct": -4.18,
   "base": 771.35,
-  "last": 739.05,
+  "last": 739.14,
   "since": "2026-09-28"
  },
  "anomalies": {
@@ -12617,7 +12617,7 @@
   "start": "2026-11-09",
   "start_equity": 2336.12,
   "return_pct": 1.97,
-  "spy_return_pct": 0.51,
+  "spy_return_pct": 0.52,
   "checks": [
    {
     "label": "3-month check",
@@ -12680,5 +12680,27 @@
    "The market's 'fear gauge'. Below 20 is calm; above 28 is stressed."
   ]
  ],
- "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+ "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)",
+ "analyst": {
+  "date": "2026-12-02",
+  "text": "Light back to YELLOW (VIX 19, S&P 500 above its 200-day again). Only order: the VOO core catch-up if Monday's VOO wasn't placed. SNOW and CRWD bounced ~11% this week and are inside the user's rebound sell zones (emailed Monday). Snowflake reports tonight after the close (consensus ~$0.60 EPS, options imply ~14% move). Correction: CrowdStrike already reported on Nov 23 (beat: $0.34 vs $0.31) together with its $43.9B all-stock Zscaler deal - there is no CRWD earnings event left this week. NVDA lagged the chip bounce this week for company reasons (export-approval rules, China questions, talk of a government stake); thesis unchanged. Anthropic is above her cost after a strong week. Money is rotating into consumer, communication and staples; out of tech and chips.",
+  "cautions": [
+   {
+    "ticker": "SNOW",
+    "why": "earnings tonight: about a 14% move either way; already in the rebound sell zone"
+   },
+   {
+    "ticker": "CRWD",
+    "why": "Zscaler deal adds integration and dilution risk; in the rebound sell zone"
+   },
+   {
+    "ticker": "NVDA",
+    "why": "-11.5% company-specific this week: export rules, China scrutiny, government-stake talk"
+   },
+   {
+    "ticker": "ANT",
+    "why": "price feed stale; lock-up release and Nasdaq-100 entry Dec 21"
+   }
+  ]
+ }
 }
