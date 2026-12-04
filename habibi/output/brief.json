@@ -1,22 +1,22 @@
 {
- "date": "2026-12-02",
- "text": "Light back to YELLOW (VIX 19, S&P 500 above its 200-day again). Only order: the VOO core catch-up if Monday's VOO wasn't placed. SNOW and CRWD bounced ~11% this week and are inside the user's rebound sell zones (emailed Monday). Snowflake reports tonight after the close (consensus ~$0.60 EPS, options imply ~14% move). Correction: CrowdStrike already reported on Nov 23 (beat: $0.34 vs $0.31) together with its $43.9B all-stock Zscaler deal - there is no CRWD earnings event left this week. NVDA lagged the chip bounce this week for company reasons (export-approval rules, China questions, talk of a government stake); thesis unchanged. Anthropic is above her cost after a strong week. Money is rotating into consumer, communication and staples; out of tech and chips.",
+ "date": "2026-12-04",
+ "text": "Strong week for the account: +4.0% since plan start vs S&P 500 +0.5% (paper -1.2%). Holding SNOW/CRWD instead of selling at Monday's rule signal paid off this time: CRWD +30% this week (cyber rally on the encryption warning) and is back near break-even; AMD +21% (Waymo win). NVDA lagged (-7.7% company-specific) through Huang's Senate testimony. Friday opens soft: payrolls surprised weak and an OpenAI revenue report is weighing on AI stocks. Light stays YELLOW. Weekly review Monday Dec 7; Fed decides Dec 9. ZS appears on the watchlist but it is being acquired by CrowdStrike in an all-stock deal, so its price now tracks CRWD - not an independent idea.",
  "cautions": [
   {
-   "ticker": "SNOW",
-   "why": "earnings tonight: about a 14% move either way; already in the rebound sell zone"
-  },
-  {
    "ticker": "CRWD",
-   "why": "Zscaler deal adds integration and dilution risk; in the rebound sell zone"
+   "why": "near break-even after a 30% week; sector spikes can fade - the sell signal stands"
   },
   {
    "ticker": "NVDA",
-   "why": "-11.5% company-specific this week: export rules, China scrutiny, government-stake talk"
+   "why": "post-hearing selling; Washington headline risk persists"
   },
   {
    "ticker": "ANT",
-   "why": "price feed stale; lock-up release and Nasdaq-100 entry Dec 21"
+   "why": "weaker after Nasdaq-100 fast-entry news; price feed stale"
+  },
+  {
+   "ticker": "ZS",
+   "why": "being acquired by CRWD (1.135 CRWD shares each): skip as a standalone pick"
   }
  ]
 }
