@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 08:58 ET",
+ "generated_at": "2026-12-04 09:01 ET (position check)",
  "date": "2026-12-04",
  "mode": "plan",
  "regime": {
@@ -1029,9 +1029,9 @@
   "net": 0
  },
  "benchmark": {
-  "spy_return_pct": -4.17,
+  "spy_return_pct": -4.19,
   "base": 771.35,
-  "last": 739.18,
+  "last": 739.03,
   "since": "2026-09-28"
  },
  "anomalies": {
@@ -12733,7 +12733,7 @@
   "start": "2026-11-09",
   "start_equity": 2336.12,
   "return_pct": 3.98,
-  "spy_return_pct": 0.53,
+  "spy_return_pct": 0.51,
   "checks": [
    {
     "label": "3-month check",
@@ -12796,5 +12796,27 @@
    "The market's 'fear gauge'. Below 20 is calm; above 28 is stressed."
   ]
  ],
- "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+ "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)",
+ "analyst": {
+  "date": "2026-12-04",
+  "text": "Strong week for the account: +4.0% since plan start vs S&P 500 +0.5% (paper -1.2%). Holding SNOW/CRWD instead of selling at Monday's rule signal paid off this time: CRWD +30% this week (cyber rally on the encryption warning) and is back near break-even; AMD +21% (Waymo win). NVDA lagged (-7.7% company-specific) through Huang's Senate testimony. Friday opens soft: payrolls surprised weak and an OpenAI revenue report is weighing on AI stocks. Light stays YELLOW. Weekly review Monday Dec 7; Fed decides Dec 9. ZS appears on the watchlist but it is being acquired by CrowdStrike in an all-stock deal, so its price now tracks CRWD - not an independent idea.",
+  "cautions": [
+   {
+    "ticker": "CRWD",
+    "why": "near break-even after a 30% week; sector spikes can fade - the sell signal stands"
+   },
+   {
+    "ticker": "NVDA",
+    "why": "post-hearing selling; Washington headline risk persists"
+   },
+   {
+    "ticker": "ANT",
+    "why": "weaker after Nasdaq-100 fast-entry news; price feed stale"
+   },
+   {
+    "ticker": "ZS",
+    "why": "being acquired by CRWD (1.135 CRWD shares each): skip as a standalone pick"
+   }
+  ]
+ }
 }
