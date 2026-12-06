@@ -2,44 +2,44 @@
  "results": {
   "BTC buy & hold": {
    "full": {
-    "total_pct": -10.6,
-    "max_dd_pct": -53.1,
-    "vol_pct": 45.3,
-    "p25_loss": 48.9,
+    "total_pct": -26.1,
+    "max_dd_pct": -65.5,
+    "vol_pct": 47.1,
+    "p25_loss": 49.1,
     "med25": 0.4
    },
    "half1": {
-    "total_pct": 66.8,
+    "total_pct": 82.7,
     "max_dd_pct": -28.1,
     "vol_pct": 46.9,
     "p25_loss": 40.3,
     "med25": 2.2
    },
    "half2": {
-    "total_pct": -46.4,
-    "max_dd_pct": -53.1,
-    "vol_pct": 43.6,
-    "p25_loss": 58.5,
-    "med25": -1.6
+    "total_pct": -59.5,
+    "max_dd_pct": -65.5,
+    "vol_pct": 47.1,
+    "p25_loss": 60.1,
+    "med25": -1.8
    }
   },
   "BTC trend 50/200": {
    "full": {
-    "total_pct": 1.1,
+    "total_pct": 3.7,
     "max_dd_pct": -32.3,
-    "vol_pct": 22.2,
-    "p25_loss": 31.9,
+    "vol_pct": 22.1,
+    "p25_loss": 31.4,
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 5.7,
+    "total_pct": 8.0,
     "max_dd_pct": -25.8,
-    "vol_pct": 27.9,
-    "p25_loss": 40.8,
+    "vol_pct": 27.8,
+    "p25_loss": 41.5,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -4.4,
+    "total_pct": -4.1,
     "max_dd_pct": -15.6,
     "vol_pct": 14.3,
     "p25_loss": 19.8,
@@ -51,67 +51,67 @@
     "total_pct": 16.5,
     "max_dd_pct": -20.9,
     "vol_pct": 21.9,
-    "p25_loss": 32.1,
+    "p25_loss": 32.2,
     "med25": 0.0
    },
    "half1": {
     "total_pct": 35.3,
     "max_dd_pct": -12.2,
     "vol_pct": 27.0,
-    "p25_loss": 36.6,
+    "p25_loss": 38.2,
     "med25": 0.0
    },
    "half2": {
     "total_pct": -13.9,
     "max_dd_pct": -14.7,
     "vol_pct": 15.0,
-    "p25_loss": 24.3,
+    "p25_loss": 23.1,
     "med25": 0.0
    }
   },
   "ETH buy & hold": {
    "full": {
-    "total_pct": -54.5,
-    "max_dd_pct": -67.6,
-    "vol_pct": 67.9,
+    "total_pct": -57.8,
+    "max_dd_pct": -72.5,
+    "vol_pct": 68.7,
     "p25_loss": 54.9,
     "med25": -1.2
    },
    "half1": {
-    "total_pct": 18.9,
+    "total_pct": 34.8,
     "max_dd_pct": -63.2,
-    "vol_pct": 73.5,
-    "p25_loss": 52.4,
-    "med25": -0.4
+    "vol_pct": 73.6,
+    "p25_loss": 51.7,
+    "med25": -0.2
    },
    "half2": {
-    "total_pct": -61.8,
-    "max_dd_pct": -66.8,
-    "vol_pct": 61.9,
-    "p25_loss": 56.4,
-    "med25": -1.9
+    "total_pct": -68.7,
+    "max_dd_pct": -71.7,
+    "vol_pct": 63.3,
+    "p25_loss": 57.5,
+    "med25": -2.5
    }
   },
   "ETH trend 50/200": {
    "full": {
-    "total_pct": 3.1,
-    "max_dd_pct": -35.3,
-    "vol_pct": 26.4,
-    "p25_loss": 20.3,
+    "total_pct": 9.2,
+    "max_dd_pct": -31.4,
+    "vol_pct": 26.2,
+    "p25_loss": 19.5,
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 9.6,
-    "max_dd_pct": -35.3,
-    "vol_pct": 33.3,
-    "p25_loss": 22.2,
+    "total_pct": 24.3,
+    "max_dd_pct": -31.4,
+    "vol_pct": 33.6,
+    "p25_loss": 21.5,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -6.0,
-    "max_dd_pct": -16.7,
-    "vol_pct": 16.8,
-    "p25_loss": 15.1,
+    "total_pct": -12.2,
+    "max_dd_pct": -14.8,
+    "vol_pct": 15.7,
+    "p25_loss": 13.4,
     "med25": 0.0
    }
   },
@@ -124,41 +124,41 @@
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 30.1,
+    "total_pct": 34.1,
     "max_dd_pct": -41.6,
-    "vol_pct": 38.7,
-    "p25_loss": 25.0,
+    "vol_pct": 39.0,
+    "p25_loss": 26.2,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -8.5,
-    "max_dd_pct": -27.4,
-    "vol_pct": 26.6,
-    "p25_loss": 29.0,
+    "total_pct": -11.3,
+    "max_dd_pct": -25.8,
+    "vol_pct": 26.1,
+    "p25_loss": 27.6,
     "med25": 0.0
    }
   },
   "QNT buy & hold": {
    "full": {
-    "total_pct": 64.4,
+    "total_pct": 64.0,
     "max_dd_pct": -66.4,
-    "vol_pct": 106.8,
-    "p25_loss": 60.1,
-    "med25": -4.1
+    "vol_pct": 107.3,
+    "p25_loss": 60.4,
+    "med25": -4.2
    },
    "half1": {
-    "total_pct": 23.5,
+    "total_pct": 38.5,
     "max_dd_pct": -64.0,
-    "vol_pct": 87.8,
-    "p25_loss": 57.1,
+    "vol_pct": 87.7,
+    "p25_loss": 57.5,
     "med25": -4.2
    },
    "half2": {
-    "total_pct": 33.1,
-    "max_dd_pct": -52.4,
-    "vol_pct": 122.9,
-    "p25_loss": 61.6,
-    "med25": -3.7
+    "total_pct": 18.4,
+    "max_dd_pct": -60.9,
+    "vol_pct": 123.9,
+    "p25_loss": 62.7,
+    "med25": -4.2
    }
   },
   "QNT trend 50/200": {
@@ -166,21 +166,21 @@
     "total_pct": -72.3,
     "max_dd_pct": -77.3,
     "vol_pct": 35.8,
-    "p25_loss": 29.8,
+    "p25_loss": 29.9,
     "med25": 0.0
    },
    "half1": {
     "total_pct": -53.9,
     "max_dd_pct": -60.3,
     "vol_pct": 35.3,
-    "p25_loss": 38.9,
+    "p25_loss": 39.2,
     "med25": 0.0
    },
    "half2": {
     "total_pct": -39.8,
     "max_dd_pct": -42.9,
     "vol_pct": 36.4,
-    "p25_loss": 21.7,
+    "p25_loss": 20.3,
     "med25": 0.0
    }
   },
@@ -189,80 +189,80 @@
     "total_pct": 127.0,
     "max_dd_pct": -54.1,
     "vol_pct": 79.3,
-    "p25_loss": 26.7,
+    "p25_loss": 27.4,
     "med25": 0.0
    },
    "half1": {
     "total_pct": -12.6,
     "max_dd_pct": -54.1,
     "vol_pct": 44.1,
-    "p25_loss": 38.0,
+    "p25_loss": 39.6,
     "med25": 0.0
    },
    "half2": {
     "total_pct": 159.7,
     "max_dd_pct": -39.9,
     "vol_pct": 103.1,
-    "p25_loss": 14.6,
+    "p25_loss": 16.0,
     "med25": 0.0
    }
   },
   "BTC+ETH dual trend 50/200": {
    "full": {
-    "total_pct": 4.4,
+    "total_pct": 8.8,
     "max_dd_pct": -27.1,
-    "vol_pct": 20.2,
-    "p25_loss": 32.5,
+    "vol_pct": 20.1,
+    "p25_loss": 31.7,
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 9.7,
+    "total_pct": 18.1,
     "max_dd_pct": -27.1,
-    "vol_pct": 24.9,
-    "p25_loss": 40.6,
+    "vol_pct": 25.0,
+    "p25_loss": 39.9,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -4.9,
-    "max_dd_pct": -13.6,
-    "vol_pct": 13.9,
-    "p25_loss": 21.7,
+    "total_pct": -8.0,
+    "max_dd_pct": -12.9,
+    "vol_pct": 13.5,
+    "p25_loss": 21.0,
     "med25": 0.0
    }
   }
  },
  "now": {
   "BTC": {
-   "price": 59588.78,
+   "price": 46698.58,
    "in_trend": false,
-   "sma50": 73311.38,
-   "sma200": 71606.71
+   "sma50": 69133.54,
+   "sma200": 70703.66
   },
   "ETH": {
-   "price": 1646.19,
+   "price": 1444.29,
    "in_trend": false,
-   "sma50": 2117.01,
-   "sma200": 2100.04
+   "sma50": 1989.41,
+   "sma200": 2078.02
   },
   "QNT": {
-   "price": 136.12,
+   "price": 121.47,
    "in_trend": false,
-   "sma50": 179.38,
-   "sma200": 108.4
+   "sma50": 168.06,
+   "sma200": 110.27
   }
  },
  "periods": {
   "full": [
-   "2024-06-16",
-   "2026-11-29"
+   "2024-06-23",
+   "2026-12-06"
   ],
   "half1": [
-   "2024-06-16",
-   "2025-09-07"
+   "2024-06-23",
+   "2025-09-14"
   ],
   "half2": [
-   "2025-09-07",
-   "2026-11-29"
+   "2025-09-14",
+   "2026-12-06"
   ]
  }
 }
