@@ -1,0 +1,135 @@
+{
+ "buys": [
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "sector": "Index",
+   "kind": "core",
+   "price": 669.37,
+   "entry": 669.37,
+   "limit": 676.06,
+   "shares": 1.06,
+   "dollars": 709.53,
+   "stop": null,
+   "stop_pct": null,
+   "target": null,
+   "rank": null,
+   "etf": true,
+   "cdr": false,
+   "setup": "core",
+   "score": null,
+   "momentum": null,
+   "rsi": null,
+   "reason": [
+    "core index: 30% of the account in the S&P 500, held long term",
+    "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+   ],
+   "sell_by": "held long term",
+   "hold_days": 999,
+   "t1": null,
+   "t2": null,
+   "t1_pct": null,
+   "t2_pct": null,
+   "risk_dollars": 0,
+   "next_earnings": null,
+   "fwd_pe": null,
+   "weekly_move_pct": 4.0,
+   "news": [
+    {
+     "title": "Is VOO Enough For Retirement On Its Own?",
+     "url": "https://www.trefis.com/stock/voo/articles/631964/is-voo-enough-for-retirement-on-its-own/2026-12-07",
+     "source": "Trefis"
+    },
+    {
+     "title": "If You'd Invested $5,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You'd Have Today",
+     "url": "https://www.fool.com/investing/2026/12/07/if-invest-usd5000-vanguard-sp-500-etf-voo-2016-what-you-have-today/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Could Investing $200 per Month in VOO Actually Make You a Millionaire? Here's the Honest Answer.",
+     "url": "https://www.fool.com/investing/2026/12/07/could-investing-200-per-month-in-voo-actually-make-you-a-millionaire-heres-the-honest-answer/",
+     "source": "Motley Fool"
+    }
+   ]
+  }
+ ],
+ "backups": [],
+ "watch": [
+  {
+   "ticker": "ZS",
+   "rank": 1,
+   "price": 296.94,
+   "sector": "Technology",
+   "ret63": 74.9,
+   "rsi": 75,
+   "action": "next in line",
+   "score": 15.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "PG",
+   "rank": 2,
+   "price": 175.88,
+   "sector": "Consumer staples",
+   "ret63": 20.9,
+   "rsi": 70,
+   "action": "next in line",
+   "score": 11.2,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MCK",
+   "rank": 3,
+   "price": 1073.8,
+   "sector": "Healthcare",
+   "ret63": 18.4,
+   "rsi": 58,
+   "action": "next in line",
+   "score": 11.1,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MA",
+   "rank": 4,
+   "price": 668.06,
+   "sector": "Financials",
+   "ret63": 15.5,
+   "rsi": 61,
+   "action": "next in line",
+   "score": 11.0,
+   "setup": "growth"
+  },
+  {
+   "ticker": "TMO",
+   "rank": 5,
+   "price": 705.92,
+   "sector": "Healthcare",
+   "ret63": 15.1,
+   "rsi": 56,
+   "action": "next in line",
+   "score": 10.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "V",
+   "rank": 6,
+   "price": 430.97,
+   "sector": "Financials",
+   "ret63": 15.1,
+   "rsi": 61,
+   "action": "next in line",
+   "score": 10.6,
+   "setup": "growth"
+  }
+ ],
+ "regime": {
+  "light": "RED",
+  "risk_mult": 0.0,
+  "max_new": 0,
+  "message": "S&P 500 below its 200-day average or fear spiking: no new active buys; holdings follow their own rules.",
+  "spy": 728.08,
+  "spy_sma50": 753.89,
+  "spy_sma200": 732.42,
+  "vix": 22.77
+ }
+}

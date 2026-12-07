@@ -31,12 +31,12 @@
    }
   },
   "below50": {
-   "SNOW": 4,
-   "CRWD": 4
+   "SNOW": 5,
+   "CRWD": 0
   },
   "out_weeks": {
    "SNOW": 1,
-   "CRWD": 1
+   "CRWD": 2
   },
   "deploy": {
    "batches_left": 0,
@@ -47,18 +47,18 @@
    ]
   },
   "week": {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "orders": [
     {
      "ticker": "VOO",
      "name": "Vanguard S&P 500 ETF",
      "sector": "Index",
      "kind": "core",
-     "price": 669.79,
-     "entry": 669.79,
-     "limit": 676.49,
-     "shares": 1.0122,
-     "dollars": 677.96,
+     "price": 669.37,
+     "entry": 669.37,
+     "limit": 676.06,
+     "shares": 1.06,
+     "dollars": 709.53,
      "stop": null,
      "stop_pct": null,
      "target": null,
@@ -82,29 +82,29 @@
      "risk_dollars": 0,
      "next_earnings": null,
      "fwd_pe": null,
-     "weekly_move_pct": 4.6,
+     "weekly_move_pct": 4.0,
      "news": [
       {
-       "title": "If the S&P 500 Sinks by 20%, I'm Not Selling Anything. Here's Why.",
-       "url": "https://www.fool.com/investing/2026/11/29/if-the-sp-500-sinks-by-20-im-not-selling-anything-heres-why/",
+       "title": "Is VOO Enough For Retirement On Its Own?",
+       "url": "https://www.trefis.com/stock/voo/articles/631964/is-voo-enough-for-retirement-on-its-own/2026-12-07",
+       "source": "Trefis"
+      },
+      {
+       "title": "If You'd Invested $5,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You'd Have Today",
+       "url": "https://www.fool.com/investing/2026/12/07/if-invest-usd5000-vanguard-sp-500-etf-voo-2016-what-you-have-today/",
        "source": "Motley Fool"
       },
       {
-       "title": "The S&P 500 Just Had Its First Correction Since 2025. History Says Don't Panic.",
-       "url": "https://www.fool.com/investing/2026/11/29/the-s-and-p-500-just-had-its-first-correction-since-2025-history-says-don-t-panic/",
+       "title": "Could Investing $200 per Month in VOO Actually Make You a Millionaire? Here's the Honest Answer.",
+       "url": "https://www.fool.com/investing/2026/12/07/could-investing-200-per-month-in-voo-actually-make-you-a-millionaire-heres-the-honest-answer/",
        "source": "Motley Fool"
-      },
-      {
-       "title": "Warren Buffett Told His Trustee to Put 90% of His Wife\u2019s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
-       "url": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/",
-       "source": "24/7 Wall St."
       }
      ]
     }
    ],
    "sells": {
     "SNOW": "trend broken: second weekly close below its 50-day average",
-    "CRWD": "trend broken: second weekly close below its 50-day average"
+    "CRWD": "weekly review: now #19, outside the top 8 for 2 review(s) in a row; the money moves to a stronger name"
    },
    "warn": {}
   },
@@ -114,20 +114,13 @@
   "equity": 2336.12,
   "spy": 735.29
  },
- "last_rebalance": "2026-11-30",
+ "last_rebalance": "2026-12-07",
  "paper": {
   "stops": {
    "MCK": {
     "stop": 986.68,
     "atr": 28.26,
     "base": 1071.45,
-    "anchor": "entry",
-    "first_buy": "2026-11-09"
-   },
-   "ABBV": {
-    "stop": 270.86,
-    "atr": 7.79,
-    "base": 294.22,
     "anchor": "entry",
     "first_buy": "2026-11-09"
    },
@@ -171,15 +164,13 @@
    "MCK": 0,
    "ABBV": 0,
    "V": 0,
-   "MA": 0,
-   "KO": 0
+   "MA": 0
   },
   "out_weeks": {
    "MCK": 0,
-   "ABBV": 0,
+   "ABBV": 1,
    "V": 0,
-   "MA": 0,
-   "KO": 1
+   "MA": 0
   },
   "deploy": {
    "batches_left": 0,
@@ -190,10 +181,10 @@
    ]
   },
   "week": {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "orders": [],
    "sells": {
-    "KO": "weekly review: now #9, outside the top 8 for 1 review(s) in a row; the money moves to a stronger name"
+    "ABBV": "weekly review: now #12, outside the top 8 for 1 review(s) in a row; the money moves to a stronger name"
    },
    "warn": {}
   },
