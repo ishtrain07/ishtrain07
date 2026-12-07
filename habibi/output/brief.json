@@ -1,22 +1,22 @@
 {
- "date": "2026-12-04",
- "text": "Strong week for the account: +4.0% since plan start vs S&P 500 +0.5% (paper -1.2%). Holding SNOW/CRWD instead of selling at Monday's rule signal paid off this time: CRWD +30% this week (cyber rally on the encryption warning) and is back near break-even; AMD +21% (Waymo win). NVDA lagged (-7.7% company-specific) through Huang's Senate testimony. Friday opens soft: payrolls surprised weak and an OpenAI revenue report is weighing on AI stocks. Light stays YELLOW. Weekly review Monday Dec 7; Fed decides Dec 9. ZS appears on the watchlist but it is being acquired by CrowdStrike in an all-stock deal, so its price now tracks CRWD - not an independent idea.",
+ "date": "2026-12-07",
+ "text": "RED light again (S&P 500 728, just under its 200-day 732; VIX 22.8) ahead of Wednesday's Fed decision, where a quarter-point hike is widely expected. Weekly review: SELL ALL SNOW (trend) and CRWD (dropped to #19 in the ranking). Human override on NVDA: Nvidia filed a late-filing notice (NT 10-Q) on Dec 4 citing material weaknesses in financial-reporting controls uncovered by the board's investigation of the CEO, and said past control sign-offs should no longer be relied upon. That breaks the quality-dip thesis (we buy great businesses we can trust at a discount), so we recommend selling all NVDA even though the engine's numeric quality score has not changed yet. AMD stays (sector selloff, not a company problem). Only buy: VOO core. MCK idea is watch-only under RED.",
  "cautions": [
   {
-   "ticker": "CRWD",
-   "why": "near break-even after a 30% week; sector spikes can fade - the sell signal stands"
+   "ticker": "NVDA",
+   "why": "NT 10-Q with material weaknesses in controls; prior sign-offs not reliable - story break, sell"
   },
   {
-   "ticker": "NVDA",
-   "why": "post-hearing selling; Washington headline risk persists"
+   "ticker": "AMD",
+   "why": "chips -12.6% over a month; Fed hike risk Wednesday; disaster stop $355.92"
   },
   {
    "ticker": "ANT",
-   "why": "weaker after Nasdaq-100 fast-entry news; price feed stale"
+   "why": "+28% on cost, high volatility; Nasdaq-100 entry Dec 21; price feed stale"
   },
   {
    "ticker": "ZS",
-   "why": "being acquired by CRWD (1.135 CRWD shares each): skip as a standalone pick"
+   "why": "being acquired by CRWD in stock - not a standalone pick"
   }
  ]
 }
