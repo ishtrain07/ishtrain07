@@ -1,0 +1,136 @@
+{
+ "buys": [
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "sector": "Index",
+   "kind": "core-catchup",
+   "price": 665.88,
+   "entry": 665.88,
+   "limit": 672.54,
+   "shares": 1.0656,
+   "dollars": 709.53,
+   "stop": null,
+   "stop_pct": null,
+   "target": null,
+   "rank": null,
+   "etf": true,
+   "cdr": false,
+   "setup": "core",
+   "score": null,
+   "momentum": null,
+   "rsi": null,
+   "reason": [
+    "catch-up from Monday's list: only if you did NOT already buy it (log your fills so this disappears)",
+    "core index: 30% of the account in the S&P 500, held long term",
+    "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+   ],
+   "sell_by": "held long term",
+   "hold_days": 999,
+   "t1": null,
+   "t2": null,
+   "t1_pct": null,
+   "t2_pct": null,
+   "risk_dollars": 0,
+   "next_earnings": null,
+   "fwd_pe": null,
+   "weekly_move_pct": 4.0,
+   "news": [
+    {
+     "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+     "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "ETF Inflows Near $2 Trillion as Investors Diversify",
+     "url": "http://www.etf.com/sections/weekly-etf-flows/etf-inflows-near-2-trillion-investors-diversify?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+     "source": "etf.com"
+    },
+    {
+     "title": "ETF League Tables: Vanguard Takes In $3.9B",
+     "url": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-vanguard-takes-39b?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+     "source": "etf.com"
+    }
+   ]
+  }
+ ],
+ "backups": [],
+ "watch": [
+  {
+   "ticker": "ZS",
+   "rank": 1,
+   "price": 287.36,
+   "sector": "Technology",
+   "ret63": 73.0,
+   "rsi": 66,
+   "action": "next in line",
+   "score": 15.0,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MA",
+   "rank": 2,
+   "price": 677.43,
+   "sector": "Financials",
+   "ret63": 19.6,
+   "rsi": 65,
+   "action": "next in line",
+   "score": 12.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "V",
+   "rank": 3,
+   "price": 437.47,
+   "sector": "Financials",
+   "ret63": 19.3,
+   "rsi": 65,
+   "action": "next in line",
+   "score": 12.7,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MCK",
+   "rank": 4,
+   "price": 1084.41,
+   "sector": "Healthcare",
+   "ret63": 21.7,
+   "rsi": 60,
+   "action": "next in line",
+   "score": 12.5,
+   "setup": "growth"
+  },
+  {
+   "ticker": "PG",
+   "rank": 5,
+   "price": 177.08,
+   "sector": "Consumer staples",
+   "ret63": 25.0,
+   "rsi": 72,
+   "action": "next in line",
+   "score": 12.4,
+   "setup": "growth"
+  },
+  {
+   "ticker": "PANW",
+   "rank": 6,
+   "price": 471.11,
+   "sector": "Technology",
+   "ret63": 40.6,
+   "rsi": 73,
+   "action": "next in line",
+   "score": 11.5,
+   "setup": "growth"
+  }
+ ],
+ "regime": {
+  "light": "RED",
+  "risk_mult": 0.0,
+  "max_new": 0,
+  "message": "S&P 500 below its 200-day average or fear spiking: no new active buys; holdings follow their own rules.",
+  "spy": 724.36,
+  "spy_sma50": 752.06,
+  "spy_sma200": 732.84,
+  "vix": 21.98
+ }
+}
