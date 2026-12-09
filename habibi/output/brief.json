@@ -1,22 +1,18 @@
 {
- "date": "2026-12-07",
- "text": "RED light again (S&P 500 728, just under its 200-day 732; VIX 22.8) ahead of Wednesday's Fed decision, where a quarter-point hike is widely expected. Weekly review: SELL ALL SNOW (trend) and CRWD (dropped to #19 in the ranking). Human override on NVDA: Nvidia filed a late-filing notice (NT 10-Q) on Dec 4 citing material weaknesses in financial-reporting controls uncovered by the board's investigation of the CEO, and said past control sign-offs should no longer be relied upon. That breaks the quality-dip thesis (we buy great businesses we can trust at a discount), so we recommend selling all NVDA even though the engine's numeric quality score has not changed yet. AMD stays (sector selloff, not a company problem). Only buy: VOO core. MCK idea is watch-only under RED.",
+ "date": "2026-12-09",
+ "text": "Big day: the Fed decides at 2 PM ET (a quarter-point hike is ~90% priced in) and Nvidia must file its delayed quarterly report today. Light RED (S&P 500 724, below its 200-day 733; VIX 22). Monday's sells stand: SNOW (trend), CRWD (rank), and NVDA (our override - the late-filing notice cited material weaknesses in financial controls). NVDA has closed lower five sessions in a row (~-17% this week, ~-11% company-specific). If Nvidia files today without a restatement, the stock may bounce, but a weakness in controls doesn't disappear with one filing, so we keep the sell. VOO core catch-up only if Monday's VOO wasn't placed. MCK stays watch-only under RED.",
  "cautions": [
   {
    "ticker": "NVDA",
-   "why": "NT 10-Q with material weaknesses in controls; prior sign-offs not reliable - story break, sell"
+   "why": "10-Q due today after material-weakness notice; sell recommendation stands"
   },
   {
    "ticker": "AMD",
-   "why": "chips -12.6% over a month; Fed hike risk Wednesday; disaster stop $355.92"
+   "why": "chip selloff (-9.7% this week); disaster stop $355.92"
   },
   {
    "ticker": "ANT",
-   "why": "+28% on cost, high volatility; Nasdaq-100 entry Dec 21; price feed stale"
-  },
-  {
-   "ticker": "ZS",
-   "why": "being acquired by CRWD in stock - not a standalone pick"
+   "why": "CEO call for slower AI dev hit the stock; lock-up expiry from Dec 15"
   }
  ]
 }
