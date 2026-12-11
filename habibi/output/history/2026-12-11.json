@@ -1,0 +1,136 @@
+{
+ "buys": [
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "sector": "Index",
+   "kind": "core-catchup",
+   "price": 646.73,
+   "entry": 646.73,
+   "limit": 653.2,
+   "shares": 1.0971,
+   "dollars": 709.53,
+   "stop": null,
+   "stop_pct": null,
+   "target": null,
+   "rank": null,
+   "etf": true,
+   "cdr": false,
+   "setup": "core",
+   "score": null,
+   "momentum": null,
+   "rsi": null,
+   "reason": [
+    "catch-up from Monday's list: only if you did NOT already buy it (log your fills so this disappears)",
+    "core index: 30% of the account in the S&P 500, held long term",
+    "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+   ],
+   "sell_by": "held long term",
+   "hold_days": 999,
+   "t1": null,
+   "t2": null,
+   "t1_pct": null,
+   "t2_pct": null,
+   "risk_dollars": 0,
+   "next_earnings": null,
+   "fwd_pe": null,
+   "weekly_move_pct": 4.0,
+   "news": [
+    {
+     "title": "The Walton Family\u2019s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+     "url": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "\u2018There will be a reckoning\u2019: Fed Reserve\u2019s warning to 100% of Americans with savings account. Is your cash safe in 2027?",
+     "url": "https://finance.yahoo.com/economy/policy/articles/reckoning-fed-warning-100-americans-123000520.html",
+     "source": "Moneywise"
+    },
+    {
+     "title": "4 Vanguard ETFs to Buy in 2027 for a Well-Rounded Portfolio",
+     "url": "https://www.fool.com/investing/2026/12/09/4-vanguard-etfs-to-buy-in-2027-for-a-well-rounded-portfolio/",
+     "source": "Motley Fool"
+    }
+   ]
+  }
+ ],
+ "backups": [],
+ "watch": [
+  {
+   "ticker": "MCK",
+   "rank": 1,
+   "price": 1081.65,
+   "sector": "Healthcare",
+   "ret63": 22.8,
+   "rsi": 58,
+   "action": "next in line",
+   "score": 12.2,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MA",
+   "rank": 2,
+   "price": 663.34,
+   "sector": "Financials",
+   "ret63": 16.7,
+   "rsi": 55,
+   "action": "next in line",
+   "score": 11.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "V",
+   "rank": 3,
+   "price": 430.51,
+   "sector": "Financials",
+   "ret63": 16.4,
+   "rsi": 57,
+   "action": "next in line",
+   "score": 11.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "ZS",
+   "rank": 4,
+   "price": 262.33,
+   "sector": "Technology",
+   "ret63": 59.4,
+   "rsi": 56,
+   "action": "next in line",
+   "score": 11.5,
+   "setup": "growth"
+  },
+  {
+   "ticker": "ICE",
+   "rank": 5,
+   "price": 181.1,
+   "sector": "Financials",
+   "ret63": 15.4,
+   "rsi": 61,
+   "action": "next in line",
+   "score": 10.5,
+   "setup": "growth"
+  },
+  {
+   "ticker": "PG",
+   "rank": 6,
+   "price": 173.73,
+   "sector": "Consumer staples",
+   "ret63": 20.4,
+   "rsi": 59,
+   "action": "next in line",
+   "score": 10.3,
+   "setup": "growth"
+  }
+ ],
+ "regime": {
+  "light": "RED",
+  "risk_mult": 0.0,
+  "max_new": 0,
+  "message": "S&P 500 below its 200-day average or fear spiking: no new active buys; holdings follow their own rules.",
+  "spy": 703.5,
+  "spy_sma50": 750.09,
+  "spy_sma200": 733.13,
+  "vix": 26.05
+ }
+}
