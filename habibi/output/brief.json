@@ -1,18 +1,22 @@
 {
- "date": "2026-12-09",
- "text": "Big day: the Fed decides at 2 PM ET (a quarter-point hike is ~90% priced in) and Nvidia must file its delayed quarterly report today. Light RED (S&P 500 724, below its 200-day 733; VIX 22). Monday's sells stand: SNOW (trend), CRWD (rank), and NVDA (our override - the late-filing notice cited material weaknesses in financial controls). NVDA has closed lower five sessions in a row (~-17% this week, ~-11% company-specific). If Nvidia files today without a restatement, the stock may bounce, but a weakness in controls doesn't disappear with one filing, so we keep the sell. VOO core catch-up only if Monday's VOO wasn't placed. MCK stays watch-only under RED.",
+ "date": "2026-12-11",
+ "text": "Rough week after the Fed's quarter-point hike to 4.00-4.25%: S&P 500 703 (well below its 200-day 733), VIX 26, light RED. Chips -11.9% and tech -7.7% this week; only communication was green. Nvidia filed its late 10-Q after Wednesday's close, adding new risk factors (government investigations, possible fines tied to China export rules, risk of losing the CEO); the stock closed -5.5% Thursday and is down about half since early October. Our sell-all stands. The account is -5.1% since the plan start vs S&P 500 -4.3%; the loss-limit halt is at -12%, so no halt. Monday's weekly review will re-rank; expect defensive names (MCK, MA, V, PG) to lead once the light improves.",
  "cautions": [
   {
    "ticker": "NVDA",
-   "why": "10-Q due today after material-weakness notice; sell recommendation stands"
+   "why": "10-Q adds investigations, possible export fines, key-person risk; sell stands"
   },
   {
    "ticker": "AMD",
-   "why": "chip selloff (-9.7% this week); disaster stop $355.92"
+   "why": "-17% this week with chips; disaster stop $355.92 is ~12% below"
+  },
+  {
+   "ticker": "CRWD",
+   "why": "-7.6% company-specific this week; sell stands, floor alert $180"
   },
   {
    "ticker": "ANT",
-   "why": "CEO call for slower AI dev hit the stock; lock-up expiry from Dec 15"
+   "why": "lock-up expiry from ~Dec 15 can add selling pressure"
   }
  ]
 }
