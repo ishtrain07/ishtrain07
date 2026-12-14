@@ -1,0 +1,135 @@
+{
+ "buys": [
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "sector": "Index",
+   "kind": "core",
+   "price": 648.43,
+   "entry": 648.43,
+   "limit": 654.91,
+   "shares": 1.0332,
+   "dollars": 669.96,
+   "stop": null,
+   "stop_pct": null,
+   "target": null,
+   "rank": null,
+   "etf": true,
+   "cdr": false,
+   "setup": "core",
+   "score": null,
+   "momentum": null,
+   "rsi": null,
+   "reason": [
+    "core index: 30% of the account in the S&P 500, held long term",
+    "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+   ],
+   "sell_by": "held long term",
+   "hold_days": 999,
+   "t1": null,
+   "t2": null,
+   "t1_pct": null,
+   "t2_pct": null,
+   "risk_dollars": 0,
+   "next_earnings": null,
+   "fwd_pe": null,
+   "weekly_move_pct": 4.1,
+   "news": [
+    {
+     "title": "Goldman Sachs Sees the S&P 500 Rising 23% by the End of 2027",
+     "url": "https://247wallst.com/investing/2026/12/14/goldman-sachs-sees-the-sp-500-rising-23-by-the-end-of-2027/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
+     "url": "https://www.fool.com/investing/2026/12/13/if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-portfolio-id-build/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Critics Called It \u2018Bogle\u2019s Folly.\u2019 In 1976 Jack Bogle\u2019s First Index Fund Raised $11.3 Million of a $150 Million Goal. It Now Holds $1.73 Trillion, and Warren Buffett Wrote That if a Statue Is Ever Erected, Bogle Should Be the Choice",
+     "url": "https://247wallst.com/investing/2026/12/12/critics-called-it-bogles-folly-in-1976-jack-bogles-first-index-fund-raised-11-3-million-of-a-150-million-goal-it-now-holds-1-73-trillion-and-warren-buffett-wrote-that-if-a-statue-is-ever/",
+     "source": "24/7 Wall St."
+    }
+   ]
+  }
+ ],
+ "backups": [],
+ "watch": [
+  {
+   "ticker": "MCK",
+   "rank": 1,
+   "price": 1071.0,
+   "sector": "Healthcare",
+   "ret63": 17.7,
+   "rsi": 55,
+   "action": "next in line",
+   "score": 11.5,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MA",
+   "rank": 2,
+   "price": 661.33,
+   "sector": "Financials",
+   "ret63": 15.3,
+   "rsi": 54,
+   "action": "next in line",
+   "score": 11.3,
+   "setup": "growth"
+  },
+  {
+   "ticker": "V",
+   "rank": 3,
+   "price": 429.4,
+   "sector": "Financials",
+   "ret63": 14.6,
+   "rsi": 56,
+   "action": "next in line",
+   "score": 11.0,
+   "setup": "growth"
+  },
+  {
+   "ticker": "ZS",
+   "rank": 4,
+   "price": 257.98,
+   "sector": "Technology",
+   "ret63": 34.6,
+   "rsi": 55,
+   "action": "next in line",
+   "score": 9.9,
+   "setup": "growth"
+  },
+  {
+   "ticker": "ICE",
+   "rank": 5,
+   "price": 180.04,
+   "sector": "Financials",
+   "ret63": 14.5,
+   "rsi": 59,
+   "action": "next in line",
+   "score": 9.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "PG",
+   "rank": 6,
+   "price": 173.06,
+   "sector": "Consumer staples",
+   "ret63": 19.2,
+   "rsi": 57,
+   "action": "next in line",
+   "score": 9.7,
+   "setup": "growth"
+  }
+ ],
+ "regime": {
+  "light": "RED",
+  "risk_mult": 0.0,
+  "max_new": 0,
+  "message": "S&P 500 below its 200-day average or fear spiking: no new active buys; holdings follow their own rules.",
+  "spy": 705.29,
+  "spy_sma50": 748.92,
+  "spy_sma200": 733.24,
+  "vix": 23.52
+ }
+}

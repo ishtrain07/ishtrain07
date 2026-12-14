@@ -31,12 +31,12 @@
    }
   },
   "below50": {
-   "SNOW": 5,
-   "CRWD": 0
+   "SNOW": 6,
+   "CRWD": 1
   },
   "out_weeks": {
    "SNOW": 1,
-   "CRWD": 2
+   "CRWD": 3
   },
   "deploy": {
    "batches_left": 0,
@@ -47,18 +47,18 @@
    ]
   },
   "week": {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "orders": [
     {
      "ticker": "VOO",
      "name": "Vanguard S&P 500 ETF",
      "sector": "Index",
      "kind": "core",
-     "price": 669.37,
-     "entry": 669.37,
-     "limit": 676.06,
-     "shares": 1.06,
-     "dollars": 709.53,
+     "price": 648.43,
+     "entry": 648.43,
+     "limit": 654.91,
+     "shares": 1.0332,
+     "dollars": 669.96,
      "stop": null,
      "stop_pct": null,
      "target": null,
@@ -82,29 +82,29 @@
      "risk_dollars": 0,
      "next_earnings": null,
      "fwd_pe": null,
-     "weekly_move_pct": 4.0,
+     "weekly_move_pct": 4.1,
      "news": [
       {
-       "title": "Is VOO Enough For Retirement On Its Own?",
-       "url": "https://www.trefis.com/stock/voo/articles/631964/is-voo-enough-for-retirement-on-its-own/2026-12-07",
-       "source": "Trefis"
+       "title": "Goldman Sachs Sees the S&P 500 Rising 23% by the End of 2027",
+       "url": "https://247wallst.com/investing/2026/12/14/goldman-sachs-sees-the-sp-500-rising-23-by-the-end-of-2027/",
+       "source": "24/7 Wall St."
       },
       {
-       "title": "If You'd Invested $5,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You'd Have Today",
-       "url": "https://www.fool.com/investing/2026/12/07/if-invest-usd5000-vanguard-sp-500-etf-voo-2016-what-you-have-today/",
+       "title": "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
+       "url": "https://www.fool.com/investing/2026/12/13/if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-portfolio-id-build/",
        "source": "Motley Fool"
       },
       {
-       "title": "Could Investing $200 per Month in VOO Actually Make You a Millionaire? Here's the Honest Answer.",
-       "url": "https://www.fool.com/investing/2026/12/07/could-investing-200-per-month-in-voo-actually-make-you-a-millionaire-heres-the-honest-answer/",
-       "source": "Motley Fool"
+       "title": "Critics Called It \u2018Bogle\u2019s Folly.\u2019 In 1976 Jack Bogle\u2019s First Index Fund Raised $11.3 Million of a $150 Million Goal. It Now Holds $1.73 Trillion, and Warren Buffett Wrote That if a Statue Is Ever Erected, Bogle Should Be the Choice",
+       "url": "https://247wallst.com/investing/2026/12/12/critics-called-it-bogles-folly-in-1976-jack-bogles-first-index-fund-raised-11-3-million-of-a-150-million-goal-it-now-holds-1-73-trillion-and-warren-buffett-wrote-that-if-a-statue-is-ever/",
+       "source": "24/7 Wall St."
       }
      ]
     }
    ],
    "sells": {
     "SNOW": "trend broken: second weekly close below its 50-day average",
-    "CRWD": "weekly review: now #19, outside the top 8 for 2 review(s) in a row; the money moves to a stronger name"
+    "CRWD": "weekly review: now #34, outside the top 8 for 3 review(s) in a row; the money moves to a stronger name"
    },
    "warn": {}
   },
@@ -114,7 +114,7 @@
   "equity": 2336.12,
   "spy": 735.29
  },
- "last_rebalance": "2026-12-07",
+ "last_rebalance": "2026-12-14",
  "paper": {
   "stops": {
    "MCK": {
@@ -162,13 +162,11 @@
   },
   "below50": {
    "MCK": 0,
-   "ABBV": 0,
    "V": 0,
    "MA": 0
   },
   "out_weeks": {
    "MCK": 0,
-   "ABBV": 1,
    "V": 0,
    "MA": 0
   },
@@ -181,11 +179,9 @@
    ]
   },
   "week": {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "orders": [],
-   "sells": {
-    "ABBV": "weekly review: now #12, outside the top 8 for 1 review(s) in a row; the money moves to a stronger name"
-   },
+   "sells": {},
    "warn": {}
   },
   "value_offers": {}
