@@ -1,22 +1,22 @@
 {
- "date": "2026-12-11",
- "text": "Rough week after the Fed's quarter-point hike to 4.00-4.25%: S&P 500 703 (well below its 200-day 733), VIX 26, light RED. Chips -11.9% and tech -7.7% this week; only communication was green. Nvidia filed its late 10-Q after Wednesday's close, adding new risk factors (government investigations, possible fines tied to China export rules, risk of losing the CEO); the stock closed -5.5% Thursday and is down about half since early October. Our sell-all stands. The account is -5.1% since the plan start vs S&P 500 -4.3%; the loss-limit halt is at -12%, so no halt. Monday's weekly review will re-rank; expect defensive names (MCK, MA, V, PG) to lead once the light improves.",
+ "date": "2026-12-14",
+ "text": "Light RED (S&P 500 705 vs 200-day 733; VIX 23.5) after last week's Fed hike. Weekly review: SELL ALL SNOW (trend broken) and CRWD (now #34, outside top 8 for 3 reviews). Our NVDA sell-all override stands: the late 10-Q disclosed SEC, DOJ and Commerce probes plus possible export fines. AMD held (fell with chips; company-specific +2.4% this week). Only order: VOO core. Account -4.4% since plan start vs S&P 500 -4.1%; 3- and 6-month checks show 0% progress. Next in line when the light turns green: MCK (#1), MA, V, ICE, PG. Anthropic insider lock-up expiry is expected around now - selling pressure possible.",
  "cautions": [
   {
    "ticker": "NVDA",
-   "why": "10-Q adds investigations, possible export fines, key-person risk; sell stands"
-  },
-  {
-   "ticker": "AMD",
-   "why": "-17% this week with chips; disaster stop $355.92 is ~12% below"
+   "why": "SEC/DOJ/Commerce probes disclosed in late 10-Q; sell stands"
   },
   {
    "ticker": "CRWD",
-   "why": "-7.6% company-specific this week; sell stands, floor alert $180"
+   "why": "#34 in ranking; -9.5% company-specific this week"
   },
   {
    "ticker": "ANT",
-   "why": "lock-up expiry from ~Dec 15 can add selling pressure"
+   "why": "lock-up expiry window; +24% on cost - consider taking half"
+  },
+  {
+   "ticker": "ZS",
+   "why": "being acquired by CRWD - skip"
   }
  ]
 }
