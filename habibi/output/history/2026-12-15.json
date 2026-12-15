@@ -1,0 +1,136 @@
+{
+ "buys": [
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "sector": "Index",
+   "kind": "core-catchup",
+   "price": 641.02,
+   "entry": 641.02,
+   "limit": 647.43,
+   "shares": 1.0451,
+   "dollars": 669.96,
+   "stop": null,
+   "stop_pct": null,
+   "target": null,
+   "rank": null,
+   "etf": true,
+   "cdr": false,
+   "setup": "core",
+   "score": null,
+   "momentum": null,
+   "rsi": null,
+   "reason": [
+    "catch-up from Monday's list: only if you did NOT already buy it (log your fills so this disappears)",
+    "core index: 30% of the account in the S&P 500, held long term",
+    "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+   ],
+   "sell_by": "held long term",
+   "hold_days": 999,
+   "t1": null,
+   "t2": null,
+   "t1_pct": null,
+   "t2_pct": null,
+   "risk_dollars": 0,
+   "next_earnings": null,
+   "fwd_pe": null,
+   "weekly_move_pct": 4.1,
+   "news": [
+    {
+     "title": "Vanguard\u2019s Top Economist Told the WSJ You May Be \u201cSitting on Too Much Risk.\u201d Here\u2019s the 5-Minute Check",
+     "url": "https://247wallst.com/investing/2026/12/15/vanguards-top-economist-told-the-wsj-you-may-be-sitting-on-too-much-risk-heres-the-5-minute-check/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "The Stock Market Is on Track to Do Something This Quarter That Happened in Only 4 Others in the Last 23 Years. History Says What Happened Next.",
+     "url": "https://www.fool.com/investing/2026/12/15/the-stock-market-is-on-track-to-do-something-this-quarter-that-happened-in-only-4-others-in-the-last-23-years-history-says-what-happened-next/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "ETF Inflows Top $2 Trillion for the First Time",
+     "url": "http://www.etf.com/sections/weekly-etf-flows/etf-inflows-top-2-trillion-first-time?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+     "source": "etf.com"
+    }
+   ]
+  }
+ ],
+ "backups": [],
+ "watch": [
+  {
+   "ticker": "V",
+   "rank": 1,
+   "price": 428.69,
+   "sector": "Financials",
+   "ret63": 14.3,
+   "rsi": 55,
+   "action": "next in line",
+   "score": 11.3,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MA",
+   "rank": 2,
+   "price": 656.65,
+   "sector": "Financials",
+   "ret63": 14.7,
+   "rsi": 51,
+   "action": "next in line",
+   "score": 11.2,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MCK",
+   "rank": 3,
+   "price": 1054.81,
+   "sector": "Healthcare",
+   "ret63": 17.4,
+   "rsi": 49,
+   "action": "next in line",
+   "score": 10.7,
+   "setup": "growth"
+  },
+  {
+   "ticker": "PG",
+   "rank": 4,
+   "price": 172.72,
+   "sector": "Consumer staples",
+   "ret63": 18.5,
+   "rsi": 56,
+   "action": "next in line",
+   "score": 9.3,
+   "setup": "growth"
+  },
+  {
+   "ticker": "ZS",
+   "rank": 5,
+   "price": 253.71,
+   "sector": "Technology",
+   "ret63": 30.9,
+   "rsi": 53,
+   "action": "next in line",
+   "score": 9.1,
+   "setup": "growth"
+  },
+  {
+   "ticker": "ICE",
+   "rank": 6,
+   "price": 177.43,
+   "sector": "Financials",
+   "ret63": 13.5,
+   "rsi": 54,
+   "action": "next in line",
+   "score": 8.7,
+   "setup": "growth"
+  }
+ ],
+ "regime": {
+  "light": "RED",
+  "risk_mult": 0.0,
+  "max_new": 0,
+  "message": "S&P 500 below its 200-day average or fear spiking: no new active buys; holdings follow their own rules.",
+  "spy": 697.43,
+  "spy_sma50": 747.47,
+  "spy_sma200": 733.32,
+  "vix": 24.02
+ }
+}
