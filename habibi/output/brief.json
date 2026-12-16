@@ -1,22 +1,18 @@
 {
- "date": "2026-12-14",
- "text": "Light RED (S&P 500 705 vs 200-day 733; VIX 23.5) after last week's Fed hike. Weekly review: SELL ALL SNOW (trend broken) and CRWD (now #34, outside top 8 for 3 reviews). Our NVDA sell-all override stands: the late 10-Q disclosed SEC, DOJ and Commerce probes plus possible export fines. AMD held (fell with chips; company-specific +2.4% this week). Only order: VOO core. Account -4.4% since plan start vs S&P 500 -4.1%; 3- and 6-month checks show 0% progress. Next in line when the light turns green: MCK (#1), MA, V, ICE, PG. Anthropic insider lock-up expiry is expected around now - selling pressure possible.",
+ "date": "2026-12-16",
+ "text": "Light RED: S&P 500 689, well under its 200-day 733; VIX 24.5. Tuesday's hotter-than-expected wholesale inflation (core PPI) knocked the Dow down ~786 points and raises the odds of more Fed hikes. Nvidia hit a 52-week low ($119) after Reuters reported it suspended shipments of some permitted AI chips to China; it bounced pre-market Wednesday after Trump backed Huang. The NVDA sell-all stands. AMD has held up well (+14% vs the market this week). Anthropic is ~+31% on cost after the first lock-up release passed without a collapse. SNOW/CRWD sells stand. VOO catch-up only if Monday's VOO wasn't placed.",
  "cautions": [
   {
    "ticker": "NVDA",
-   "why": "SEC/DOJ/Commerce probes disclosed in late 10-Q; sell stands"
+   "why": "China shipment suspension + investigations; sell stands"
   },
   {
    "ticker": "CRWD",
-   "why": "#34 in ranking; -9.5% company-specific this week"
+   "why": "-3.7% company-specific this week; Anthropic moving into cyber per BNP"
   },
   {
    "ticker": "ANT",
-   "why": "lock-up expiry window; +24% on cost - consider taking half"
-  },
-  {
-   "ticker": "ZS",
-   "why": "being acquired by CRWD - skip"
+   "why": "+31% on cost; more lock-up tranches through Feb 2"
   }
  ]
 }
