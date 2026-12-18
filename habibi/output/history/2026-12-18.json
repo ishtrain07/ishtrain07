@@ -1,0 +1,136 @@
+{
+ "buys": [
+  {
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "sector": "Index",
+   "kind": "core-catchup",
+   "price": 660.95,
+   "entry": 660.95,
+   "limit": 667.56,
+   "shares": 1.0136,
+   "dollars": 669.96,
+   "stop": null,
+   "stop_pct": null,
+   "target": null,
+   "rank": null,
+   "etf": true,
+   "cdr": false,
+   "setup": "core",
+   "score": null,
+   "momentum": null,
+   "rsi": null,
+   "reason": [
+    "catch-up from Monday's list: only if you did NOT already buy it (log your fills so this disappears)",
+    "core index: 30% of the account in the S&P 500, held long term",
+    "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+   ],
+   "sell_by": "held long term",
+   "hold_days": 999,
+   "t1": null,
+   "t2": null,
+   "t1_pct": null,
+   "t2_pct": null,
+   "risk_dollars": 0,
+   "next_earnings": null,
+   "fwd_pe": null,
+   "weekly_move_pct": 4.1,
+   "news": [
+    {
+     "title": "Recession Followed 5 Times: S&P 500 After Global Hikes",
+     "url": "https://www.trefis.com/stock/spy/articles/635659/all-four-big-central-banks-raised-rates-within-six-months-a-recession-followed-all-5-times/2026-12-18",
+     "source": "Trefis"
+    },
+    {
+     "title": "Democrats Take Congress: The S&P 500's Midterm Record",
+     "url": "https://www.trefis.com/stock/spy/articles/635456/sell-the-s-p-500-before-democrats-take-congress/2026-12-18",
+     "source": "Trefis"
+    },
+    {
+     "title": "SPY Vs. VOO: The $645 Fee Gap And Taxes",
+     "url": "https://www.trefis.com/stock/spy/articles/635534/1-million-in-spy-should-you-switch-to-voo-and-save-645-a-year/2026-12-18",
+     "source": "Trefis"
+    }
+   ]
+  }
+ ],
+ "backups": [],
+ "watch": [
+  {
+   "ticker": "ZS",
+   "rank": 1,
+   "price": 268.91,
+   "sector": "Technology",
+   "ret63": 36.3,
+   "rsi": 58,
+   "action": "next in line",
+   "score": 12.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MCK",
+   "rank": 2,
+   "price": 1030.89,
+   "sector": "Healthcare",
+   "ret63": 18.0,
+   "rsi": 42,
+   "action": "next in line",
+   "score": 10.8,
+   "setup": "growth"
+  },
+  {
+   "ticker": "TMO",
+   "rank": 3,
+   "price": 712.05,
+   "sector": "Healthcare",
+   "ret63": 9.4,
+   "rsi": 57,
+   "action": "next in line",
+   "score": 10.7,
+   "setup": "growth"
+  },
+  {
+   "ticker": "MA",
+   "rank": 4,
+   "price": 645.77,
+   "sector": "Financials",
+   "ret63": 14.4,
+   "rsi": 46,
+   "action": "next in line",
+   "score": 10.2,
+   "setup": "growth"
+  },
+  {
+   "ticker": "V",
+   "rank": 5,
+   "price": 423.64,
+   "sector": "Financials",
+   "ret63": 15.2,
+   "rsi": 51,
+   "action": "next in line",
+   "score": 10.1,
+   "setup": "growth"
+  },
+  {
+   "ticker": "ICE",
+   "rank": 6,
+   "price": 173.97,
+   "sector": "Financials",
+   "ret63": 12.2,
+   "rsi": 48,
+   "action": "next in line",
+   "score": 10.0,
+   "setup": "growth"
+  }
+ ],
+ "regime": {
+  "light": "RED",
+  "risk_mult": 0.0,
+  "max_new": 0,
+  "message": "S&P 500 below its 200-day average or fear spiking: no new active buys; holdings follow their own rules.",
+  "spy": 719.14,
+  "spy_sma50": 742.93,
+  "spy_sma200": 733.66,
+  "vix": 20.75
+ }
+}
