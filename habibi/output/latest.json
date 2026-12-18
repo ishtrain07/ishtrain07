@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 08:58 ET",
+ "generated_at": "2026-12-18 09:00 ET (position check)",
  "date": "2026-12-18",
  "mode": "plan",
  "regime": {
@@ -988,9 +988,9 @@
   "net": 0
  },
  "benchmark": {
-  "spy_return_pct": -6.77,
+  "spy_return_pct": -6.78,
   "base": 771.35,
-  "last": 719.14,
+  "last": 719.09,
   "since": "2026-09-28"
  },
  "anomalies": {
@@ -12651,5 +12651,27 @@
    "The market's 'fear gauge'. Below 20 is calm; above 28 is stressed."
   ]
  ],
- "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+ "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)",
+ "analyst": {
+  "date": "2026-12-18",
+  "text": "Strong week for the account: +2.4% since plan start vs S&P 500 -2.2% (paper -2.4%). Chips +13% this week on US-China chip-cooperation hopes (Chinese state media said Trump vowed to cooperate; Commerce Secretary Lutnick said a chip location-verification rule is weeks away). Analysts warn the rally rests partly on unconfirmed reports, and chips slipped pre-market Friday after Micron's results. Light still RED (S&P 500 719 vs 200-day 734; VIX 20.8). AMD +24.5% this week (+17.9% company-specific) - now -7% vs cost. NVDA +9.9%, still -15%; sell stands (investigations unchanged) - the bounce is a better exit. Anthropic ~+40% on cost. SNOW/CRWD sells stand. Watchlist: MCK, TMO, MA, V, ICE.",
+  "cautions": [
+   {
+    "ticker": "NVDA",
+    "why": "rally on unconfirmed China reports; probes unchanged - sell into strength"
+   },
+   {
+    "ticker": "AMD",
+    "why": "+24% week on China hopes; can reverse fast"
+   },
+   {
+    "ticker": "ANT",
+    "why": "+40% on cost; more lock-up tranches through Feb 2"
+   },
+   {
+    "ticker": "ZS",
+    "why": "being acquired by CRWD - skip"
+   }
+  ]
+ }
 }
