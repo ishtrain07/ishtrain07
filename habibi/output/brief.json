@@ -1,18 +1,22 @@
 {
- "date": "2026-12-16",
- "text": "Light RED: S&P 500 689, well under its 200-day 733; VIX 24.5. Tuesday's hotter-than-expected wholesale inflation (core PPI) knocked the Dow down ~786 points and raises the odds of more Fed hikes. Nvidia hit a 52-week low ($119) after Reuters reported it suspended shipments of some permitted AI chips to China; it bounced pre-market Wednesday after Trump backed Huang. The NVDA sell-all stands. AMD has held up well (+14% vs the market this week). Anthropic is ~+31% on cost after the first lock-up release passed without a collapse. SNOW/CRWD sells stand. VOO catch-up only if Monday's VOO wasn't placed.",
+ "date": "2026-12-18",
+ "text": "Strong week for the account: +2.4% since plan start vs S&P 500 -2.2% (paper -2.4%). Chips +13% this week on US-China chip-cooperation hopes (Chinese state media said Trump vowed to cooperate; Commerce Secretary Lutnick said a chip location-verification rule is weeks away). Analysts warn the rally rests partly on unconfirmed reports, and chips slipped pre-market Friday after Micron's results. Light still RED (S&P 500 719 vs 200-day 734; VIX 20.8). AMD +24.5% this week (+17.9% company-specific) - now -7% vs cost. NVDA +9.9%, still -15%; sell stands (investigations unchanged) - the bounce is a better exit. Anthropic ~+40% on cost. SNOW/CRWD sells stand. Watchlist: MCK, TMO, MA, V, ICE.",
  "cautions": [
   {
    "ticker": "NVDA",
-   "why": "China shipment suspension + investigations; sell stands"
+   "why": "rally on unconfirmed China reports; probes unchanged - sell into strength"
   },
   {
-   "ticker": "CRWD",
-   "why": "-3.7% company-specific this week; Anthropic moving into cyber per BNP"
+   "ticker": "AMD",
+   "why": "+24% week on China hopes; can reverse fast"
   },
   {
    "ticker": "ANT",
-   "why": "+31% on cost; more lock-up tranches through Feb 2"
+   "why": "+40% on cost; more lock-up tranches through Feb 2"
+  },
+  {
+   "ticker": "ZS",
+   "why": "being acquired by CRWD - skip"
   }
  ]
 }
