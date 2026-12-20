@@ -2,25 +2,25 @@
  "results": {
   "BTC buy & hold": {
    "full": {
-    "total_pct": -24.9,
+    "total_pct": -16.5,
     "max_dd_pct": -65.5,
-    "vol_pct": 47.3,
-    "p25_loss": 49.9,
-    "med25": 0.0
+    "vol_pct": 47.2,
+    "p25_loss": 50.7,
+    "med25": -0.1
    },
    "half1": {
-    "total_pct": 79.4,
+    "total_pct": 100.8,
     "max_dd_pct": -28.1,
-    "vol_pct": 46.6,
-    "p25_loss": 40.6,
-    "med25": 2.2
+    "vol_pct": 46.2,
+    "p25_loss": 40.8,
+    "med25": 2.0
    },
    "half2": {
-    "total_pct": -58.2,
+    "total_pct": -58.4,
     "max_dd_pct": -65.5,
-    "vol_pct": 47.9,
-    "p25_loss": 60.3,
-    "med25": -1.9
+    "vol_pct": 48.0,
+    "p25_loss": 60.6,
+    "med25": -2.0
    }
   },
   "BTC trend 50/200": {
@@ -28,21 +28,21 @@
     "total_pct": 3.7,
     "max_dd_pct": -32.3,
     "vol_pct": 22.1,
-    "p25_loss": 31.3,
+    "p25_loss": 31.2,
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 5.6,
-    "max_dd_pct": -26.0,
+    "total_pct": 5.3,
+    "max_dd_pct": -26.2,
     "vol_pct": 28.0,
-    "p25_loss": 42.7,
+    "p25_loss": 43.9,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -1.8,
+    "total_pct": -1.5,
     "max_dd_pct": -15.6,
     "vol_pct": 14.0,
-    "p25_loss": 18.2,
+    "p25_loss": 16.7,
     "med25": 0.0
    }
   },
@@ -51,44 +51,44 @@
     "total_pct": 16.5,
     "max_dd_pct": -20.9,
     "vol_pct": 21.9,
-    "p25_loss": 32.3,
+    "p25_loss": 32.1,
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 31.5,
+    "total_pct": 31.2,
     "max_dd_pct": -12.2,
     "vol_pct": 27.1,
-    "p25_loss": 39.6,
+    "p25_loss": 40.8,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -11.4,
+    "total_pct": -11.2,
     "max_dd_pct": -14.7,
     "vol_pct": 14.9,
-    "p25_loss": 21.3,
+    "p25_loss": 19.8,
     "med25": 0.0
    }
   },
   "ETH buy & hold": {
    "full": {
-    "total_pct": -57.3,
+    "total_pct": -47.3,
     "max_dd_pct": -72.5,
     "vol_pct": 68.8,
-    "p25_loss": 55.5,
-    "med25": -1.7
+    "p25_loss": 55.8,
+    "med25": -1.8
    },
    "half1": {
-    "total_pct": 22.2,
+    "total_pct": 41.4,
     "max_dd_pct": -63.2,
-    "vol_pct": 73.7,
-    "p25_loss": 52.4,
-    "med25": -0.4
+    "vol_pct": 73.6,
+    "p25_loss": 53.1,
+    "med25": -0.6
    },
    "half2": {
-    "total_pct": -65.1,
+    "total_pct": -62.7,
     "max_dd_pct": -71.7,
-    "vol_pct": 63.4,
-    "p25_loss": 57.4,
+    "vol_pct": 63.5,
+    "p25_loss": 57.8,
     "med25": -2.5
    }
   },
@@ -97,21 +97,21 @@
     "total_pct": 9.4,
     "max_dd_pct": -31.3,
     "vol_pct": 26.2,
-    "p25_loss": 18.6,
+    "p25_loss": 17.9,
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 13.6,
+    "total_pct": 13.3,
     "max_dd_pct": -31.3,
     "vol_pct": 34.1,
     "p25_loss": 21.0,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -3.7,
+    "total_pct": -3.4,
     "max_dd_pct": -11.2,
     "vol_pct": 14.5,
-    "p25_loss": 11.6,
+    "p25_loss": 10.1,
     "med25": 0.0
    }
   },
@@ -124,41 +124,41 @@
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 22.2,
+    "total_pct": 21.9,
     "max_dd_pct": -41.6,
     "vol_pct": 39.5,
-    "p25_loss": 27.8,
+    "p25_loss": 29.2,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -2.7,
+    "total_pct": -2.4,
     "max_dd_pct": -24.1,
     "vol_pct": 25.4,
-    "p25_loss": 25.8,
+    "p25_loss": 24.3,
     "med25": 0.0
    }
   },
   "QNT buy & hold": {
    "full": {
-    "total_pct": 47.5,
+    "total_pct": 75.8,
     "max_dd_pct": -66.4,
-    "vol_pct": 107.4,
-    "p25_loss": 60.8,
-    "med25": -4.3
+    "vol_pct": 107.3,
+    "p25_loss": 61.0,
+    "med25": -4.4
    },
    "half1": {
-    "total_pct": 13.5,
+    "total_pct": 45.0,
     "max_dd_pct": -64.0,
-    "vol_pct": 87.8,
-    "p25_loss": 58.5,
+    "vol_pct": 88.3,
+    "p25_loss": 58.7,
     "med25": -4.4
    },
    "half2": {
-    "total_pct": 29.9,
-    "max_dd_pct": -60.9,
-    "vol_pct": 124.1,
-    "p25_loss": 62.6,
-    "med25": -4.2
+    "total_pct": 21.3,
+    "max_dd_pct": -61.2,
+    "vol_pct": 123.5,
+    "p25_loss": 62.7,
+    "med25": -4.4
    }
   },
   "QNT trend 50/200": {
@@ -166,7 +166,7 @@
     "total_pct": -72.3,
     "max_dd_pct": -77.3,
     "vol_pct": 35.8,
-    "p25_loss": 30.0,
+    "p25_loss": 29.9,
     "med25": 0.0
    },
    "half1": {
@@ -180,7 +180,7 @@
     "total_pct": -39.8,
     "max_dd_pct": -42.9,
     "vol_pct": 36.4,
-    "p25_loss": 18.4,
+    "p25_loss": 17.0,
     "med25": 0.0
    }
   },
@@ -188,7 +188,7 @@
    "full": {
     "total_pct": 127.0,
     "max_dd_pct": -54.1,
-    "vol_pct": 79.4,
+    "vol_pct": 79.3,
     "p25_loss": 27.4,
     "med25": 0.0
    },
@@ -202,8 +202,8 @@
    "half2": {
     "total_pct": 159.7,
     "max_dd_pct": -39.9,
-    "vol_pct": 103.3,
-    "p25_loss": 16.1,
+    "vol_pct": 103.1,
+    "p25_loss": 16.0,
     "med25": 0.0
    }
   },
@@ -212,57 +212,57 @@
     "total_pct": 8.9,
     "max_dd_pct": -27.1,
     "vol_pct": 20.1,
-    "p25_loss": 31.1,
+    "p25_loss": 30.4,
     "med25": 0.0
    },
    "half1": {
-    "total_pct": 11.7,
+    "total_pct": 11.4,
     "max_dd_pct": -27.1,
     "vol_pct": 25.3,
     "p25_loss": 40.1,
     "med25": 0.0
    },
    "half2": {
-    "total_pct": -2.5,
+    "total_pct": -2.3,
     "max_dd_pct": -12.6,
     "vol_pct": 12.9,
-    "p25_loss": 19.1,
+    "p25_loss": 17.7,
     "med25": 0.0
    }
   }
  },
  "now": {
   "BTC": {
-   "price": 47171.96,
+   "price": 46653.76,
    "in_trend": false,
-   "sma50": 64321.77,
-   "sma200": 69700.06
+   "sma50": 59601.73,
+   "sma200": 68811.2
   },
   "ETH": {
-   "price": 1468.87,
+   "price": 1544.57,
    "in_trend": false,
-   "sma50": 1856.08,
-   "sma200": 2055.9
+   "sma50": 1737.77,
+   "sma200": 2038.22
   },
   "QNT": {
-   "price": 118.1,
+   "price": 121.62,
    "in_trend": false,
-   "sma50": 157.93,
-   "sma200": 111.72
+   "sma50": 147.01,
+   "sma200": 113.32
   }
  },
  "periods": {
   "full": [
-   "2024-07-01",
-   "2026-12-14"
+   "2024-07-07",
+   "2026-12-20"
   ],
   "half1": [
-   "2024-07-01",
-   "2025-09-22"
+   "2024-07-07",
+   "2025-09-28"
   ],
   "half2": [
-   "2025-09-22",
-   "2026-12-14"
+   "2025-09-28",
+   "2026-12-20"
   ]
  }
 }

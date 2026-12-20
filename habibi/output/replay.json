@@ -1,268 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-30",
-   "regime": "RED",
-   "picks": [],
-   "watch": [
-    "LLY",
-    "XLV",
-    "JNJ",
-    "ABBV",
-    "ABNB"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "regime": "YELLOW",
-   "picks": [
-    {
-     "ticker": "ZS",
-     "setup": "breakout",
-     "score": 92.0,
-     "shares": 0.9,
-     "limit": 261.76,
-     "stop": 239.62,
-     "t1": 291.72,
-     "t2": 322.97,
-     "hold_days": 6,
-     "reason": [
-      "new 20-day high on 1.5x volume",
-      "3-mo return +38% (stronger than 100% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "revenue +20% y/y",
-      "unprofitable",
-      "analyst mean target -1% away"
-     ],
-     "filled": true,
-     "fill": 254.99,
-     "status": "closed",
-     "exit_date": "2026-12-07",
-     "exit_price": 282.26,
-     "exit_reason": "trail/breakeven",
-     "pnl": 28.8,
-     "pnl_pct": 12.55
-    },
-    {
-     "ticker": "CCL",
-     "setup": "pullback",
-     "score": 90.7,
-     "shares": 10.52,
-     "limit": 28.78,
-     "stop": 26.86,
-     "t1": 31.31,
-     "t2": 33.99,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 53)",
-      "3-mo return +20% (stronger than 97% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "fwd P/E 11",
-      "analyst mean target +19% away"
-     ],
-     "filled": true,
-     "fill": 28.78,
-     "status": "closed",
-     "exit_date": "2026-12-09",
-     "exit_price": 29.8,
-     "exit_reason": "time stop",
-     "pnl": 10.73,
-     "pnl_pct": 3.54
-    }
-   ],
-   "watch": [
-    "LLY",
-    "ABBV",
-    "PG",
-    "WMT",
-    "COST"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "regime": "YELLOW",
-   "picks": [
-    {
-     "ticker": "AMZN",
-     "setup": "pullback",
-     "score": 86.2,
-     "shares": 0.91,
-     "limit": 263.79,
-     "stop": 241.79,
-     "t1": 293.52,
-     "t2": 324.56,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 54)",
-      "3-mo return +3% (stronger than 70% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "revenue +12% y/y",
-      "fwd P/E 23",
-      "analyst mean target +24% away"
-     ],
-     "filled": true,
-     "fill": 263.79,
-     "status": "closed",
-     "exit_date": "2026-12-10",
-     "exit_price": 249.89,
-     "exit_reason": "time stop",
-     "pnl": -12.65,
-     "pnl_pct": -5.27
-    },
-    {
-     "ticker": "GM",
-     "setup": "pullback",
-     "score": 76.2,
-     "shares": 3.56,
-     "limit": 85.86,
-     "stop": 80.16,
-     "t1": 93.34,
-     "t2": 101.24,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 54)",
-      "3-mo return +0% (stronger than 61% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "fwd P/E 6",
-      "analyst mean target +19% away"
-     ],
-     "filled": true,
-     "fill": 85.14,
-     "status": "closed",
-     "exit_date": "2026-12-03",
-     "exit_price": 80.16,
-     "exit_reason": "stop",
-     "pnl": -17.73,
-     "pnl_pct": -5.85
-    }
-   ],
-   "watch": [
-    "LLY",
-    "SPOT",
-    "PG",
-    "COST",
-    "ICE"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "regime": "YELLOW",
-   "picks": [
-    {
-     "ticker": "MCK",
-     "setup": "pullback",
-     "score": 88.0,
-     "shares": 0.76,
-     "limit": 1060.54,
-     "stop": 1030.49,
-     "t1": 1092.42,
-     "t2": 1129.58,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 53)",
-      "3-mo return +14% (stronger than 89% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "fwd P/E 21",
-      "analyst mean target +11% away"
-     ],
-     "filled": true,
-     "fill": 1043.09,
-     "status": "closed",
-     "exit_date": "2026-12-10",
-     "exit_price": 1064.33,
-     "exit_reason": "trail/breakeven",
-     "pnl": 26.82,
-     "pnl_pct": 3.38
-    },
-    {
-     "ticker": "XLV",
-     "setup": "pullback",
-     "score": 87.8,
-     "shares": 4.7,
-     "limit": 184.76,
-     "stop": 179.85,
-     "t1": 189.82,
-     "t2": 195.8,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 53)",
-      "3-mo return +7% (stronger than 76% of the universe vs S&P)",
-      "above rising 50 & 200-day averages"
-     ],
-     "filled": true,
-     "fill": 182.94,
-     "status": "closed",
-     "exit_date": "2026-12-10",
-     "exit_price": 179.85,
-     "exit_reason": "stop",
-     "pnl": -14.52,
-     "pnl_pct": -1.69
-    }
-   ],
-   "watch": [
-    "SPOT",
-    "PG",
-    "COST",
-    "MA",
-    "V"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "regime": "YELLOW",
-   "picks": [
-    {
-     "ticker": "XLP",
-     "setup": "pullback",
-     "score": 91.0,
-     "shares": 9.54,
-     "limit": 92.16,
-     "stop": 89.89,
-     "t1": 94.41,
-     "t2": 97.12,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 56)",
-      "3-mo return +8% (stronger than 82% of the universe vs S&P)",
-      "above rising 50 & 200-day averages"
-     ],
-     "filled": false,
-     "note": "gapped up to 92.65, no fill (never chase)"
-    },
-    {
-     "ticker": "KO",
-     "setup": "pullback",
-     "score": 88.4,
-     "shares": 9.23,
-     "limit": 95.32,
-     "stop": 93.09,
-     "t1": 97.48,
-     "t2": 100.12,
-     "hold_days": 7,
-     "reason": [
-      "bounced off 20-EMA (RSI 49)",
-      "3-mo return +8% (stronger than 81% of the universe vs S&P)",
-      "above rising 50 & 200-day averages",
-      "fwd P/E 27",
-      "analyst mean target +6% away"
-     ],
-     "filled": true,
-     "fill": 95.32,
-     "status": "open",
-     "last": 94.18,
-     "pnl": -10.52,
-     "pnl_pct": -1.2
-    }
-   ],
-   "watch": [
-    "LLY",
-    "PG",
-    "COST",
-    "TMO",
-    "SPOT"
-   ]
-  },
-  {
    "date": "2026-12-07",
    "regime": "RED",
    "picks": [],
@@ -271,7 +9,7 @@
     "KO",
     "VRTX",
     "PG",
-    "TMO"
+    "COST"
    ]
   },
   {
@@ -282,8 +20,8 @@
     "ABBV",
     "PG",
     "TMO",
-    "SPOT",
-    "COST"
+    "COST",
+    "SPOT"
    ]
   },
   {
@@ -321,11 +59,71 @@
     "ABNB",
     "MA"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "SHOP",
+    "LLY",
+    "MCK",
+    "META",
+    "PG"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "SHOP",
+    "PG",
+    "LLY",
+    "VRTX",
+    "ICE"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "ZS",
+    "LLY",
+    "SHOP",
+    "MCK",
+    "PG"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "PG",
+    "ABNB",
+    "TMO",
+    "MA",
+    "V"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "ABNB",
+    "ICE",
+    "MA",
+    "V",
+    "AMZN"
+   ]
   }
  ],
- "n_picks": 8,
- "n_filled": 7,
- "n_winners": 3,
- "pnl": 10.93,
- "empty_days": 6
+ "n_picks": 0,
+ "n_filled": 0,
+ "n_winners": 0,
+ "pnl": 0,
+ "empty_days": 10
 }
