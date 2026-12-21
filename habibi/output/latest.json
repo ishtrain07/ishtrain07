@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 08:58 ET",
+ "generated_at": "2026-12-21 09:00 ET (position check)",
  "date": "2026-12-21",
  "mode": "plan",
  "regime": {
@@ -573,17 +573,17 @@
    "action": "SELL ALL",
    "why": "trend broken: second weekly close below its 50-day average",
    "price": 294.9,
-   "shares": 0.6059,
-   "rule": "weekly review"
+   "rule": "weekly review",
+   "shares": 0.6059
   },
   {
    "ticker": "CRWD",
    "action": "SELL ALL",
    "why": "weekly review: now #26, outside the top 8 for 4 review(s) in a row; the money moves to a stronger name",
    "price": 255.14,
-   "shares": 1.1075,
    "rule": "weekly review",
-   "units_note": "you hold 5 CRWD CDRs (CAD): sell 5 CDRs (all of them)"
+   "shares": 1.1075,
+   "units_note": "you hold 5 CRWD CDRs (CAD): sell 5 CDRs (all)"
   }
  ],
  "trading_days_left": 32,
@@ -989,9 +989,9 @@
   "net": 0
  },
  "benchmark": {
-  "spy_return_pct": -5.39,
+  "spy_return_pct": -5.4,
   "base": 768.84,
-  "last": 727.39,
+  "last": 727.31,
   "since": "2026-09-28"
  },
  "anomalies": {
@@ -12588,7 +12588,7 @@
   "start": "2026-11-09",
   "start_equity": 2336.12,
   "return_pct": 5.53,
-  "spy_return_pct": -1.07,
+  "spy_return_pct": -1.09,
   "checks": [
    {
     "label": "3-month check",
@@ -12651,5 +12651,27 @@
    "The market's 'fear gauge'. Below 20 is calm; above 28 is stressed."
   ]
  ],
- "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+ "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)",
+ "analyst": {
+  "date": "2026-12-21",
+  "text": "Best week yet: account +5.5% since plan start vs S&P 500 -1.1% (paper -1.5%). Light still RED but close to flipping: S&P 500 727 vs 200-day 732, VIX down to 17.3. Holiday week: early close Thu Dec 24, closed Fri Dec 25; thin trading. Today Anthropic joins the Nasdaq-100 (~$18.7B index-fund buying expected) - index-inclusion days often mark a short-term top, so with ANT +58% on cost we suggest taking half. Weekly review: SELL ALL SNOW (~$295, above the $290 rebound level) and CRWD (#26, near break-even); NVDA sell override stands (probes unchanged; best exit price in weeks). AMD held (+22% this week). VOO core is the only buy.",
+  "cautions": [
+   {
+    "ticker": "ANT",
+    "why": "Nasdaq-100 inclusion today; +58% on cost; more lock-up tranches by Feb 2 - take half"
+   },
+   {
+    "ticker": "NVDA",
+    "why": "investigations unchanged; sell into the rebound"
+   },
+   {
+    "ticker": "AMD",
+    "why": "+22% week on China-chip hopes; can reverse"
+   },
+   {
+    "ticker": "ZS",
+    "why": "being acquired by CRWD - skip"
+   }
+  ]
+ }
 }
