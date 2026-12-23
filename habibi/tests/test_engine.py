@@ -471,3 +471,17 @@ def test_own_pick_is_tracked_not_traded():
     regime = {"light": "GREEN", "max_new": 4, "risk_mult": 1.0, "message": ""}
     plan = growth.growth_plan(feats, {}, regime, cfg, book, today, True, {})
     assert "ANT" not in plan["sells"]
+
+
+def test_sleeve_mix_counts_own_picks_and_cash():
+    from habibi import growth
+    cfg = {"core": {"ticker": "VOO", "pct": 30}, "value": {"pct": 20}}
+    book = {"equity": 1000.0, "cash": 200.0, "open": [
+        {"ticker": "VOO", "value": 300.0, "sleeve_tag": None},
+        {"ticker": "SNOW", "value": 100.0, "sleeve_tag": None},
+        {"ticker": "NVDA", "value": 150.0, "sleeve_tag": "value"},
+        {"ticker": "MU", "value": 250.0, "sleeve_tag": "own"}]}
+    sl = growth.sleeve_mix(book, cfg)
+    assert sl["own"] == {"value": 250.0, "pct": 25.0, "n": 1}
+    assert sl["cash"]["pct"] == 20.0 and sl["active"]["n"] == 1 and sl["core"]["pct"] == 30.0
+    assert sum(sl[k]["pct"] for k in ("core", "active", "value", "own", "cash")) == 100.0

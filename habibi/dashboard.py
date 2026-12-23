@@ -491,7 +491,7 @@ def _anomalies(an):
 # ====================================================================== growth engine dashboard
 GROWTH_CSS = """
 .sleeve{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--chip);margin:10px 0 6px}
-.sleeve i{display:block;height:100%}.s-core{background:#6366f1}.s-act{background:#0f7b4a}.s-val{background:#d97706}.s-cash{background:#c9c6bb}
+.sleeve i{display:block;height:100%}.s-core{background:#6366f1}.s-act{background:#0f7b4a}.s-val{background:#d97706}.s-own{background:#0ea5e9}.s-cash{background:#c9c6bb}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute)}.legend b{color:var(--ink)}
 .sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .hold{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
@@ -522,7 +522,8 @@ def _holding_card(p):
               f'(beta {split["beta"]}) + stock-specific {split["day_specific_pct"]:+.1f}%. '
               f'This week {split["week_pct"]:+.1f}% (market {split["week_market_pct"]:+.1f}%). '
               f'<b>{e(split["verdict"]).capitalize()}.</b></div>')
-    rows = [("Shares", f'{p["shares"]}'), ("Avg cost → now", f'${p["avg_cost"]} → ${p["price"]}'),
+    shares = f'{p["shares"]}' + (f' ({p["cdr_units"]} CDRs)' if p.get("cdr_units") else "")
+    rows = [("Shares", shares), ("Avg cost → now", f'${p["avg_cost"]} → ${p["price"]}'),
             ("P&amp;L", f'{money(p["pnl"])} ({pct(p["pnl_pct"])})')]
     if p.get("sleeve") != "core":
         rows += [("Emergency stop", f'${p["active_stop"]}' if p.get("active_stop") else "-"),
@@ -576,6 +577,7 @@ def render_growth(r):
     core_pct, act_pct, cash_pct = (sl.get("core", {}).get("pct", 0), sl.get("active", {}).get("pct", 0),
                                    sl.get("cash", {}).get("pct", 0))
     val_pct, val_tgt = sl.get("value", {}).get("pct", 0), sl.get("value", {}).get("target_pct", 0)
+    own_pct, own_n = sl.get("own", {}).get("pct", 0), sl.get("own", {}).get("n", 0)
     out = [f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Habibi Wealth Management</title>
 <style>{CSS}{GROWTH_CSS}</style></head><body><div class="wrap">
@@ -590,9 +592,9 @@ def render_growth(r):
 <div class="sub">S&amp;P 500 {pct(ph.get('spy_return_pct'), 1)} · system = paper account on the same rules, same start · all-time since {e(cfg['start_date'])}: you {pct(acct['return_pct'], 1)}, S&amp;P 500 {pct(bm, 1)}</div></div>
 </div>
 <div class="card" style="margin-top:12px"><b>Where the money is</b> <span class="note">(target {cfg['core']['pct']}% index core / {100 - cfg['core']['pct'] - val_tgt}% weekly picks / {val_tgt}% quality dips)</span>
-<div class="sleeve"><i class="s-core" style="width:{core_pct}%"></i><i class="s-act" style="width:{act_pct}%"></i><i class="s-val" style="width:{val_pct}%"></i><i class="s-cash" style="width:{cash_pct}%"></i></div>
+<div class="sleeve"><i class="s-core" style="width:{core_pct}%"></i><i class="s-act" style="width:{act_pct}%"></i><i class="s-val" style="width:{val_pct}%"></i><i class="s-own" style="width:{own_pct}%"></i><i class="s-cash" style="width:{cash_pct}%"></i></div>
 <div class="legend"><span><i class="sw s-core"></i>Core {e(cfg['core']['ticker'])} <b>{core_pct}%</b></span><span><i class="sw s-act"></i>Active picks <b>{act_pct}%</b>
-({sl.get('active', {}).get('n', 0)} holdings)</span><span><i class="sw s-val"></i>Quality dips <b>{val_pct}%</b> ({sl.get('value', {}).get('n', 0)})</span><span><i class="sw s-cash"></i>Cash <b>{cash_pct}%</b></span>
+({sl.get('active', {}).get('n', 0)} holdings)</span><span><i class="sw s-val"></i>Quality dips <b>{val_pct}%</b> ({sl.get('value', {}).get('n', 0)})</span>{f'<span><i class="sw s-own"></i>Your own picks <b>{own_pct}%</b> ({own_n})</span>' if own_n else ''}<span><i class="sw s-cash"></i>Cash <b>{cash_pct}%</b></span>
 <span>{'Cash deployment starts at the first weekly review' if r.get('preview') else 'Cash deployment: batch ' + str((r.get('deploy') or {}).get('batches_total', 0) - (r.get('deploy') or {}).get('batches_left', 0)) + ' of ' + str((r.get('deploy') or {}).get('batches_total', 0)) + ' done'}</span></div></div>"""]
     checks = "".join(f'<div class="card kpi"><div class="l">{e(c["label"])} · {e(c["date"])}</div><div class="v">{c["progress"]:.0f}%</div>'
                      f'<div class="bar"><i style="width:{c["progress"]:.0f}%"></i></div><div class="sub">goal +{c["goal_pct"]}%</div></div>'
