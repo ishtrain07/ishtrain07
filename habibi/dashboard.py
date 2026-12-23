@@ -4,53 +4,80 @@ import json
 import urllib.parse
 
 CSS = """
-:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mute:#6b6a64;--line:#e4e2da;--buy:#0f7b4a;--buy-bg:#e5f4ec;
---sell:#b42318;--sell-bg:#fdecea;--warn:#a15c00;--warn-bg:#fff4e0;--acc:#4338ca;--chip:#efeee8}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121211;--card:#1c1c1a;--ink:#ecebe6;--mute:#9c9b94;
---line:#2e2d2a;--buy:#4ccf8d;--buy-bg:#12291d;--sell:#ff8a7a;--sell-bg:#321614;--warn:#f0b454;--warn-bg:#2d2210;--acc:#a5b4fc;--chip:#262623}}
-:root[data-theme=dark]{--bg:#121211;--card:#1c1c1a;--ink:#ecebe6;--mute:#9c9b94;--line:#2e2d2a;--buy:#4ccf8d;--buy-bg:#12291d;
---sell:#ff8a7a;--sell-bg:#321614;--warn:#f0b454;--warn-bg:#2d2210;--acc:#a5b4fc;--chip:#262623}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
-.wrap{max-width:1100px;margin:0 auto;padding:16px}
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin:8px 0 16px}
-h1{font-size:22px;margin:0;letter-spacing:-.01em}h2{font-size:16px;margin:28px 0 10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
-.sub{color:var(--mute);font-size:13px}nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
-nav a{font-size:13px;padding:4px 10px;border-radius:99px;background:var(--chip);color:var(--ink);text-decoration:none}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-.kpi .v{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums}.kpi .l{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
-.light{display:inline-flex;align-items:center;gap:8px;font-weight:650}.dot{width:12px;height:12px;border-radius:50%}
-.GREEN{background:#16a34a}.YELLOW{background:#eab308}.RED{background:#dc2626}
-.bar{height:8px;background:var(--chip);border-radius:99px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--buy)}
-.order{border-left:4px solid var(--buy);background:var(--buy-bg)}.order.sell{border-left-color:var(--sell);background:var(--sell-bg)}
-.order.warn{border-left-color:var(--warn);background:var(--warn-bg)}
-.order h3{margin:0 0 6px;font-size:18px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.tag{font-size:12px;font-weight:650;padding:2px 8px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
-.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:10px 0;font-variant-numeric:tabular-nums}
-.plan div{background:var(--card);border-radius:8px;padding:6px 8px}.plan b{display:block;font-size:16px}.plan span{font-size:11px;color:var(--mute);text-transform:uppercase}
-ul.why{margin:6px 0 0;padding-left:18px}ul.why li{margin:2px 0}
-.tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+:root{--bg:#f3f4f7;--card:#fff;--ink:#14161c;--mute:#667085;--line:#e6e8ee;--buy:#067647;--buy-bg:#ecfdf3;
+--sell:#b42318;--sell-bg:#fef3f2;--warn:#b54708;--warn-bg:#fffaeb;--acc:#4f46e5;--acc-bg:#eef2ff;--chip:#eef0f4;
+--shadow:0 1px 2px rgba(16,24,40,.04),0 2px 8px rgba(16,24,40,.05);--hero:linear-gradient(135deg,#0f172a 0%,#1e1b4b 55%,#312e81 100%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b0d12;--card:#151821;--ink:#e9ebf1;--mute:#98a0b3;
+--line:#262a36;--buy:#4ade80;--buy-bg:#0f2a1c;--sell:#fb8b7e;--sell-bg:#33161a;--warn:#fbbf5e;--warn-bg:#2e2210;--acc:#a5b4fc;--acc-bg:#1e2140;--chip:#1f2330;
+--shadow:0 1px 2px rgba(0,0,0,.3);--hero:linear-gradient(135deg,#0b1020 0%,#17153a 55%,#262266 100%)}}
+:root[data-theme=dark]{--bg:#0b0d12;--card:#151821;--ink:#e9ebf1;--mute:#98a0b3;--line:#262a36;--buy:#4ade80;--buy-bg:#0f2a1c;
+--sell:#fb8b7e;--sell-bg:#33161a;--warn:#fbbf5e;--warn-bg:#2e2210;--acc:#a5b4fc;--acc-bg:#1e2140;--chip:#1f2330;--shadow:0 1px 2px rgba(0,0,0,.3)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px 24px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin:16px 0 0;padding:22px 24px;
+border-radius:18px;background:var(--hero);color:#fff;box-shadow:0 8px 24px rgba(30,27,75,.18)}
+header .sub{color:rgba(255,255,255,.7)}
+h1{font-size:24px;margin:0 0 2px;letter-spacing:-.02em;font-weight:700}
+h1 .mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;margin-right:10px;vertical-align:-5px;
+background:linear-gradient(135deg,#818cf8,#22c55e);font-size:16px;color:#fff}
+h2{font-size:19px;margin:36px 0 12px;letter-spacing:-.01em;color:var(--ink);display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:4px;height:18px;border-radius:4px;background:var(--acc)}
+.sub{color:var(--mute);font-size:13px}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;flex-wrap:wrap;margin:12px -16px 16px;padding:10px 16px;
+background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+nav a{font-size:13px;font-weight:550;padding:6px 12px;border-radius:99px;background:var(--card);color:var(--ink);text-decoration:none;
+border:1px solid var(--line);transition:background .15s,color .15s}nav a:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:28px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:2px 0}
+.kpi .l{font-size:11.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.wrap>.grid:first-of-type>.kpi:first-child{border-top:3px solid var(--acc)}
+.light{display:inline-flex;align-items:center;gap:8px;font-weight:650;font-size:14px;padding:7px 14px;border-radius:99px;
+background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}
+.dot{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 4px rgba(255,255,255,.12)}
+.GREEN{background:#22c55e}.YELLOW{background:#facc15}.RED{background:#f43f5e}
+.bar{height:8px;background:var(--chip);border-radius:99px;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--acc),#22c55e)}
+.order{border-left:4px solid var(--buy);background:linear-gradient(90deg,var(--buy-bg),var(--card) 70%)}
+.order.sell{border-left-color:var(--sell);background:linear-gradient(90deg,var(--sell-bg),var(--card) 70%)}
+.order.warn{border-left-color:var(--warn);background:linear-gradient(90deg,var(--warn-bg),var(--card) 80%)}
+.order h3>span:first-child{margin-right:auto}.order h3{margin:0 0 8px;font-size:18px;letter-spacing:-.01em;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:99px;background:var(--chip);color:var(--ink);white-space:nowrap}
+.order .tag{background:var(--buy);color:#fff}.order.sell .tag{background:var(--sell)}.order.warn .tag{background:var(--warn)}.order .tag[style]{color:var(--warn);border:1px solid var(--warn)}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0;font-variant-numeric:tabular-nums}
+.plan div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.plan b{display:block;font-size:17px;letter-spacing:-.01em}.plan span{font-size:10.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+ul.why{margin:6px 0 0;padding-left:18px}ul.why li{margin:3px 0}ul.why li::marker{color:var(--acc)}
+.tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
 table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
-th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th{color:var(--mute);font-weight:600;font-size:12px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--mute);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em;background:var(--chip)}
+tbody tr:hover td,table tr:hover td{background:color-mix(in srgb,var(--acc) 5%,transparent)}
 td:first-child,th:first-child,td.l,th.l{text-align:left}tr:last-child td{border-bottom:0}
 .pos{color:var(--buy)}.neg{color:var(--sell)}.mute{color:var(--mute)}
-.news a{color:var(--acc);font-size:13px}.stack>*+*{margin-top:12px}
+a{color:var(--acc)}.news a{font-size:13px;text-decoration:none}.news a:hover{text-decoration:underline}.stack>*+*{margin-top:12px}
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;align-items:end}
-label{font-size:12px;color:var(--mute);display:grid;gap:4px;min-width:0}input,select,button{width:100%;min-width:0;font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
-button{background:var(--ink);color:var(--bg);border:0;font-weight:600;cursor:pointer}
+label{font-size:12px;color:var(--mute);display:grid;gap:4px;min-width:0}input,select,button{width:100%;min-width:0;font:inherit;padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--acc);outline-offset:-1px}
+button{background:var(--acc);color:#fff;border:0;font-weight:600;cursor:pointer}button:hover{filter:brightness(1.08)}
 code{background:var(--chip);padding:2px 6px;border-radius:6px;font-size:13px;word-break:break-all}
-.note{font-size:12px;color:var(--mute)}
+.note{font-size:12.5px;color:var(--mute)}
 .flag{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}.flag:last-child{border-bottom:0}
-.vd{font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;white-space:nowrap}.vd.caution{background:var(--sell-bg);color:var(--sell)}.vd.positive{background:var(--buy-bg);color:var(--buy)}.vd.neutral,.vd.few{background:var(--chip);color:var(--mute)}
-.tbl td.stick,.tbl th.stick{position:sticky;left:0;background:var(--card);z-index:1}
+.vd{font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:3px 9px;border-radius:99px;white-space:nowrap}.vd.caution{background:var(--sell-bg);color:var(--sell)}.vd.positive{background:var(--buy-bg);color:var(--buy)}.vd.neutral,.vd.few{background:var(--chip);color:var(--mute)}
+.tbl td.stick,.tbl th.stick{position:sticky;left:0;background:var(--card);z-index:1}.tbl th.stick{background:var(--chip)}
 .st{font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;white-space:nowrap}
 .st.buy{background:var(--buy-bg);color:var(--buy)}.st.hold{background:var(--chip);color:var(--ink)}.st.next{background:var(--warn-bg);color:var(--warn)}
-details.sec{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 14px}
-details.sec>summary{cursor:pointer;padding:12px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between}
-details.sec>summary::after{content:"+";color:var(--mute)}details.sec[open]>summary::after{content:"−"}
-details.sec[open]{padding-bottom:14px}details.sec .tbl,details.sec .card{border-color:var(--line)}
-.headline{font-size:17px;margin:16px 0 0;padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
-@media (max-width:600px){.kpi .v{font-size:20px}}
+details.sec{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 16px;box-shadow:var(--shadow)}
+details.sec>summary{cursor:pointer;padding:14px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .2s;margin-right:4px}
+details.sec[open]>summary::after{transform:rotate(-135deg)}
+details.sec[open]{padding-bottom:16px}details.sec .tbl,details.sec .card{box-shadow:none}
+.headline{font-size:17px;margin:16px 0 0;padding:16px 18px;border-radius:14px;background:var(--acc-bg);border:1px solid color-mix(in srgb,var(--acc) 25%,transparent)}
+.headline b:first-child{color:var(--acc)}
+.foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);text-align:center}
+@media (max-width:600px){nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav a{flex:none}.kpi .v{font-size:22px}header{padding:18px;border-radius:14px}h1{font-size:20px}h2{font-size:17px}}
 """
 
 
@@ -84,7 +111,7 @@ def render(r):
     parts = [f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Habibi Wealth Management</title>
 <style>{CSS}</style></head><body><div class="wrap">
-<header><div><h1>Habibi Wealth Management</h1><div class="sub">Updated {e(r['generated_at'])} · refreshes 9:00 ET + position checks 11:30 / 13:30 / 15:30 ET</div></div>
+<header><div><h1><span class="mark">H</span>Habibi Wealth Management</h1><div class="sub">Updated {e(r['generated_at'])} · refreshes 9:00 ET + position checks 11:30 / 13:30 / 15:30 ET</div></div>
 <div class="light"><span class="dot {e(reg['light'])}"></span>Market {e(reg['light'])}</div></header>
 <nav><a href="#orders">Orders</a><a href="#positions">Positions</a><a href="#log">Log a trade</a></nav>
 <div class="grid">
@@ -183,7 +210,7 @@ def render(r):
     for title, body in (("You vs the system", _tracking(r)), ("Backtest: does this rulebook work?", _backtest(r.get("backtest") or {})),
                         ("How decisions are made", _method(cfg))):
         parts.append(f'<details class="sec"><summary>{title}</summary>{body}</details>')
-    parts.append('<p class="note" style="margin-top:32px">Rules-based signals for personal use, not financial advice. '
+    parts.append('<p class="note foot">Rules-based signals for personal use, not financial advice. '
                  'No strategy guarantees profits; every trade can lose money. Size positions so a stop-out never hurts.</p>')
     parts.append("</div></body></html>")
     return "\n".join(parts)
@@ -491,7 +518,7 @@ def _anomalies(an):
 # ====================================================================== growth engine dashboard
 GROWTH_CSS = """
 .sleeve{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--chip);margin:10px 0 6px}
-.sleeve i{display:block;height:100%}.s-core{background:#6366f1}.s-act{background:#0f7b4a}.s-val{background:#d97706}.s-cash{background:#c9c6bb}
+.sleeve i{display:block;height:100%}.s-core{background:#6366f1}.s-act{background:#0f7b4a}.s-val{background:#d97706}.s-own{background:#0ea5e9}.s-cash{background:#c9c6bb}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute)}.legend b{color:var(--ink)}
 .sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .hold{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
@@ -501,6 +528,19 @@ GROWTH_CSS = """
 .split{font-size:12px;margin-top:8px;padding:8px;border-radius:8px;background:var(--chip)}
 .heat td.h{font-weight:600}.lesson{border-left:4px solid var(--acc)}
 .chk{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.sleeve{height:16px;gap:2px;background:transparent}.sleeve i:first-child{border-radius:99px 0 0 99px}.sleeve i:last-child{border-radius:0 99px 99px 0}
+.hc{display:flex;flex-direction:column;position:relative;overflow:hidden;padding-top:19px}
+.hc::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--line)}
+.hc.up::before{background:var(--buy)}.hc.down::before{background:var(--sell)}
+.hc h3{align-items:center}.hc .big{font-size:24px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:4px 0 8px}
+.hc .big small{font-size:13px;font-weight:600;margin-left:8px}.hc .big .note{font-size:11px;font-weight:400;letter-spacing:0;margin-top:-2px}
+.hc .row{gap:12px;padding:5px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hc .split{background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.tag.t-core{background:var(--acc-bg);color:var(--acc)}.tag.t-dip{background:var(--warn-bg);color:var(--warn)}
+.tag.t-hold{background:var(--buy-bg);color:var(--buy)}.tag.t-sell{background:var(--sell);color:#fff}.tag.t-notice{background:var(--warn);color:#fff}
+.lesson{border-left:4px solid var(--acc);background:linear-gradient(90deg,var(--acc-bg),var(--card) 70%)}
+.heat th{position:sticky;top:0}
+.hold{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.hc .row span:first-child{white-space:nowrap}.hc .row span:last-child{text-align:right}
 """
 
 
@@ -522,7 +562,8 @@ def _holding_card(p):
               f'(beta {split["beta"]}) + stock-specific {split["day_specific_pct"]:+.1f}%. '
               f'This week {split["week_pct"]:+.1f}% (market {split["week_market_pct"]:+.1f}%). '
               f'<b>{e(split["verdict"]).capitalize()}.</b></div>')
-    rows = [("Shares", f'{p["shares"]}'), ("Avg cost → now", f'${p["avg_cost"]} → ${p["price"]}'),
+    shares = f'{p["shares"]}' + (f' ({p["cdr_units"]} CDRs)' if p.get("cdr_units") else "")
+    rows = [("Shares", shares), ("Avg cost → now", f'${p["avg_cost"]} → ${p["price"]}'),
             ("P&amp;L", f'{money(p["pnl"])} ({pct(p["pnl_pct"])})')]
     if p.get("sleeve") != "core":
         rows += [("Emergency stop", f'${p["active_stop"]}' if p.get("active_stop") else "-"),
@@ -533,8 +574,13 @@ def _holding_card(p):
            ("QUALITY DIP" if p.get("sleeve") == "value" and act == "HOLD" else e(act))))
     if p.get("data_warning"):
         sl += f'<div class="split neg"><b>Data warning:</b> {e(p["data_warning"])}</div>'
-    return (f'<div class="card hc {"order " + cls if cls else ""}"><h3><span>{e(p["ticker"])}</span><span class="tag">{tag}</span></h3>'
-            f'{body}<div class="note" style="margin-top:6px">{e(p.get("why"))}</div>{sl}</div>')
+    tcls = ("t-sell" if cls else "t-core" if p.get("sleeve") == "core" else "t-notice" if p.get("on_notice") else
+            "t-dip" if p.get("sleeve") == "value" else "t-hold")
+    trend = "up" if (p.get("pnl") or 0) > 0 else "down" if (p.get("pnl") or 0) < 0 else ""
+    val = (p.get("shares") or 0) * (p.get("price") or 0)
+    big = f'<div class="big">${val:,.2f}<small>{pct(p.get("pnl_pct"))}</small><div class="note">position value · P&amp;L since entry</div></div>' if val else ""
+    return (f'<div class="card hc {trend} {"order " + cls if cls else ""}"><h3><span>{e(p["ticker"])}</span><span class="tag {tcls}">{tag}</span></h3>'
+            f'{big}{body}<div class="note" style="margin-top:6px">{e(p.get("why"))}</div>{sl}</div>')
 
 
 def _growth_order(b, i):
@@ -551,6 +597,9 @@ def _growth_order(b, i):
         cells.append(("Normal week", f'<b>±{b["weekly_move_pct"]}%</b>', "expect this much noise"))
     if b.get("peg") is not None and b.get("kind", "").startswith("value"):
         cells.append(("Value", f'<b>PEG {b["peg"]}</b>', f'{abs(b.get("off_high_pct") or 0):.0f}% below its high' if b.get("off_high_pct") else "second half"))
+    if b.get("pct_below_high") is not None:
+        cells.append(("52-week high", f'<b class={"neg" if b.get("near_high") else ""}>{b["pct_below_high"]:.1f}% below</b>',
+                      "near the high: warning only" if b.get("near_high") else "room below the high"))
     if b.get("quality") is not None and not b.get("etf"):
         cells.append(("Business quality", f'<b>{b["quality"]}/100</b>', "growth, margins, valuation"))
     grid = '<div class="plan">' + "".join(f"<div><span>{k}</span><b>{v}</b>{s}</div>" for k, v, s in cells) + "</div>"
@@ -559,8 +608,10 @@ def _growth_order(b, i):
         extra.append("CDR available")
     if b.get("next_earnings"):
         extra.append(f'earnings {e(b["next_earnings"])}')
-    return (f'<div class="card order"><h3><span>#{i} {head}BUY {e(b["ticker"])} <span class="mute" style="font-weight:400;font-size:14px">'
-            f'{e(b.get("name"))}</span></span><span class="tag">{e(b.get("sector"))}{" · rank #" + str(b["rank"]) if b.get("rank") else ""}</span></h3>'
+    flag = ('<span class="tag" style="background:var(--warn-bg);border-color:var(--warn)">⚠ near 52-week high</span>'
+            if b.get("near_high") else "")
+    return (f'<div class="card order{" warn" if b.get("near_high") else ""}"><h3><span>#{i} {head}BUY {e(b["ticker"])} <span class="mute" style="font-weight:400;font-size:14px">'
+            f'{e(b.get("name"))}</span></span><span class="tag">{e(b.get("sector"))}{" · rank #" + str(b["rank"]) if b.get("rank") else ""}</span>{flag}</h3>'
             + grid + '<b>Why</b><ul class="why">' + "".join(f"<li>{e(x)}</li>" for x in b.get("reason", [])[:4]) + '</ul>'
             + ("<div class=note>" + " · ".join(extra) + "</div>" if extra else "")
             + (f'<ul class="why news">{news}</ul>' if news else "") + '</div>')
@@ -576,10 +627,11 @@ def render_growth(r):
     core_pct, act_pct, cash_pct = (sl.get("core", {}).get("pct", 0), sl.get("active", {}).get("pct", 0),
                                    sl.get("cash", {}).get("pct", 0))
     val_pct, val_tgt = sl.get("value", {}).get("pct", 0), sl.get("value", {}).get("target_pct", 0)
+    own_pct, own_n = sl.get("own", {}).get("pct", 0), sl.get("own", {}).get("n", 0)
     out = [f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Habibi Wealth Management</title>
 <style>{CSS}{GROWTH_CSS}</style></head><body><div class="wrap">
-<header><div><h1>Habibi Wealth Management</h1><div class="sub">Updated {e(r['generated_at'])} · weekly review Mondays · plans Mon/Wed/Fri 9:00 ET · midday alert check</div></div>
+<header><div><h1><span class="mark">H</span>Habibi Wealth Management</h1><div class="sub">Updated {e(r['generated_at'])} · weekly review Mondays · plans Mon/Wed/Fri 9:00 ET · midday alert check</div></div>
 <div class="light"><span class="dot {e(reg['light'])}"></span>Market {e(reg['light'])}</div></header>
 <nav><a href="#orders">This week</a><a href="#holdings">Holdings</a><a href="#reentry">Re-entry</a><a href="#macro">Macro &amp; sectors</a><a href="#learn">Learn</a><a href="#log">Log a trade</a></nav>
 <div class="grid">
@@ -590,9 +642,9 @@ def render_growth(r):
 <div class="sub">S&amp;P 500 {pct(ph.get('spy_return_pct'), 1)} · system = paper account on the same rules, same start · all-time since {e(cfg['start_date'])}: you {pct(acct['return_pct'], 1)}, S&amp;P 500 {pct(bm, 1)}</div></div>
 </div>
 <div class="card" style="margin-top:12px"><b>Where the money is</b> <span class="note">(target {cfg['core']['pct']}% index core / {100 - cfg['core']['pct'] - val_tgt}% weekly picks / {val_tgt}% quality dips)</span>
-<div class="sleeve"><i class="s-core" style="width:{core_pct}%"></i><i class="s-act" style="width:{act_pct}%"></i><i class="s-val" style="width:{val_pct}%"></i><i class="s-cash" style="width:{cash_pct}%"></i></div>
+<div class="sleeve"><i class="s-core" style="width:{core_pct}%"></i><i class="s-act" style="width:{act_pct}%"></i><i class="s-val" style="width:{val_pct}%"></i><i class="s-own" style="width:{own_pct}%"></i><i class="s-cash" style="width:{cash_pct}%"></i></div>
 <div class="legend"><span><i class="sw s-core"></i>Core {e(cfg['core']['ticker'])} <b>{core_pct}%</b></span><span><i class="sw s-act"></i>Active picks <b>{act_pct}%</b>
-({sl.get('active', {}).get('n', 0)} holdings)</span><span><i class="sw s-val"></i>Quality dips <b>{val_pct}%</b> ({sl.get('value', {}).get('n', 0)})</span><span><i class="sw s-cash"></i>Cash <b>{cash_pct}%</b></span>
+({sl.get('active', {}).get('n', 0)} holdings)</span><span><i class="sw s-val"></i>Quality dips <b>{val_pct}%</b> ({sl.get('value', {}).get('n', 0)})</span>{f'<span><i class="sw s-own"></i>Your own picks <b>{own_pct}%</b> ({own_n})</span>' if own_n else ''}<span><i class="sw s-cash"></i>Cash <b>{cash_pct}%</b></span>
 <span>{'Cash deployment starts at the first weekly review' if r.get('preview') else 'Cash deployment: batch ' + str((r.get('deploy') or {}).get('batches_total', 0) - (r.get('deploy') or {}).get('batches_left', 0)) + ' of ' + str((r.get('deploy') or {}).get('batches_total', 0)) + ' done'}</span></div></div>"""]
     checks = "".join(f'<div class="card kpi"><div class="l">{e(c["label"])} · {e(c["date"])}</div><div class="v">{c["progress"]:.0f}%</div>'
                      f'<div class="bar"><i style="width:{c["progress"]:.0f}%"></i></div><div class="sub">goal +{c["goal_pct"]}%</div></div>'
@@ -701,7 +753,7 @@ def render_growth(r):
     if r.get("growth_research"):
         out.append(f'<details class="sec"><summary>Backtest: how these rules did, and how much to trust it</summary>{_growth_research(r["growth_research"])}</details>')
     out.append(_log_form(cfg))
-    out.append('<p class="note" style="margin-top:32px">Rules-based signals for personal use, not financial advice. '
+    out.append('<p class="note foot">Rules-based signals for personal use, not financial advice. '
                'No strategy guarantees profits; every position can lose money.</p></div></body></html>')
     return "\n".join(out)
 

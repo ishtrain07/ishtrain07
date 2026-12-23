@@ -55,7 +55,8 @@
     "rethink_pct": 18,
     "hold_ignores_rsi": false,
     "exit_confirm": 1,
-    "tech_like_max": 3
+    "tech_like_max": 3,
+    "near_high_pct": 5
   },
   "deploy": {
     "batches": 3
