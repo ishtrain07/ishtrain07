@@ -1,0 +1,532 @@
+{
+ "generated_from": "habibi/quality_test.py",
+ "notes": "Fair test of the quality-dip idea, using only company financials known on each test date (research only).\n\nThe live quality-dip part (growth.value_plan) scores stocks on today's Yahoo figures (revenue growth,\nforward P/E), which cannot be tested back in time. Here every figure comes from SEC filings\n(data.sec.gov \"companyfacts\"), and a figure is used only after the date its annual report was filed.\n\nVariants, fixed before the run (monthly decision at the month's last close, filled at the next open,\nup to 5 names at 20% each, unused slots stay in cash):\n\n  Q0 Quality dip (close to the live rules): at least 20% below the 52-week high, revenue growth >= 10%,\n     profitable, return on assets >= 5%, trailing P/E / growth <= 1.5. Sell if revenue shrinks more than\n     5% or the company turns a loss, or at -35% from cost (disaster stop); sell half at +40%.\n  Q1 Q0 + \"the fall has stopped\": also needs the price back above its 50-day average when bought.\n  Q2 Quality only (control): the 5 best by return on assets among names passing the quality rules,\n     no dip needed. Tells us whether the dip adds anything.\n  Q3 Dip only (control): the 5 furthest below their 52-week high among liquid large caps, no quality\n     rules. Tells us whether the quality filter adds anything.\n\nStock list: the same rule-based pool as fair_test.py (150 most-traded large caps on each date).\nLimits: annual reports only (figures can be up to ~15 months old); P/E is trailing, not forward;\nthe pool is today's companies (survivorship); banks and insurers often lack comparable revenue tags.",
+ "period": [
+  "2017-12-26",
+  "2026-12-23"
+ ],
+ "companies_with_sec_data": 222,
+ "missing_sec": [],
+ "baselines": {
+  "SPY": {
+   "total_pct": 214.1,
+   "max_dd_pct": -33.7,
+   "p3m_gain10": 16.1,
+   "p3m_gain20": 0.9,
+   "p3m_loss": 25.9,
+   "med3m": 4.6,
+   "worst3m": -29.8,
+   "p6m_gain10": 42.8,
+   "p6m_gain20": 7.1,
+   "p6m_loss": 22.3,
+   "med6m": 8.2,
+   "worst6m": -24.4,
+   "cagr_pct": 13.6,
+   "by_year": {
+    "2017": -0.1,
+    "2018": -4.6,
+    "2019": 31.2,
+    "2020": 18.3,
+    "2021": 28.7,
+    "2022": -18.2,
+    "2023": 26.2,
+    "2024": 24.9,
+    "2025": 17.7,
+    "2026": 8.6
+   }
+  },
+  "QQQ": {
+   "total_pct": 356.7,
+   "max_dd_pct": -35.1,
+   "p3m_gain10": 27.6,
+   "p3m_gain20": 5.9,
+   "p3m_loss": 28.4,
+   "med3m": 5.4,
+   "worst3m": -23.5,
+   "p6m_gain10": 56.6,
+   "p6m_gain20": 19.3,
+   "p6m_loss": 21.6,
+   "med6m": 11.6,
+   "worst6m": -31.5,
+   "cagr_pct": 18.4,
+   "by_year": {
+    "2017": -0.5,
+    "2018": -0.1,
+    "2019": 39.0,
+    "2020": 48.4,
+    "2021": 27.4,
+    "2022": -32.6,
+    "2023": 54.9,
+    "2024": 25.6,
+    "2025": 20.8,
+    "2026": 10.4
+   }
+  },
+  "equal-weight stock list": {
+   "total_pct": 275.5,
+   "max_dd_pct": -36.4,
+   "p3m_gain10": 19.1,
+   "p3m_gain20": 1.8,
+   "p3m_loss": 25.5,
+   "med3m": 4.6,
+   "worst3m": -32.7,
+   "p6m_gain10": 44.6,
+   "p6m_gain20": 11.5,
+   "p6m_loss": 18.1,
+   "med6m": 8.8,
+   "worst6m": -26.6,
+   "cagr_pct": 15.9,
+   "by_year": {
+    "2017": -0.3,
+    "2018": -3.2,
+    "2019": 33.9,
+    "2020": 23.6,
+    "2021": 27.7,
+    "2022": -15.0,
+    "2023": 31.2,
+    "2024": 19.8,
+    "2025": 19.7,
+    "2026": 15.1
+   }
+  }
+ },
+ "variants": {
+  "Q0": {
+   "cost 0.1%": {
+    "total_pct": 300.7,
+    "max_dd_pct": -38.4,
+    "p3m_gain10": 29.6,
+    "p3m_gain20": 9.5,
+    "p3m_loss": 32.0,
+    "med3m": 4.5,
+    "worst3m": -31.2,
+    "p6m_gain10": 47.8,
+    "p6m_gain20": 23.5,
+    "p6m_loss": 27.3,
+    "med6m": 9.3,
+    "worst6m": -29.7,
+    "trades": 15,
+    "win_rate": 40.0,
+    "exits": {
+     "quality broke": 8,
+     "stop": 7
+    },
+    "cagr_pct": 16.7,
+    "by_year": {
+     "2017": 0.0,
+     "2018": -14.9,
+     "2019": 29.0,
+     "2020": 26.0,
+     "2021": 31.0,
+     "2022": -10.3,
+     "2023": 38.9,
+     "2024": 9.3,
+     "2025": 31.6,
+     "2026": 23.3
+    }
+   },
+   "cost 0.5% (stress)": {
+    "total_pct": 294.8,
+    "max_dd_pct": -38.8,
+    "p3m_gain10": 29.6,
+    "p3m_gain20": 9.4,
+    "p3m_loss": 32.2,
+    "med3m": 4.4,
+    "worst3m": -31.4,
+    "p6m_gain10": 47.7,
+    "p6m_gain20": 23.5,
+    "p6m_loss": 27.6,
+    "med6m": 9.3,
+    "worst6m": -30.0,
+    "trades": 15,
+    "win_rate": 40.0,
+    "exits": {
+     "quality broke": 8,
+     "stop": 7
+    },
+    "cagr_pct": 16.5,
+    "by_year": {
+     "2017": 0.0,
+     "2018": -15.2,
+     "2019": 28.3,
+     "2020": 25.6,
+     "2021": 31.0,
+     "2022": -10.4,
+     "2023": 39.1,
+     "2024": 9.1,
+     "2025": 31.3,
+     "2026": 23.6
+    }
+   },
+   "without the 15 biggest winners, cost 0.1%": {
+    "total_pct": 189.5,
+    "max_dd_pct": -37.7,
+    "p3m_gain10": 24.6,
+    "p3m_gain20": 4.8,
+    "p3m_loss": 30.7,
+    "med3m": 4.4,
+    "worst3m": -28.4,
+    "p6m_gain10": 47.7,
+    "p6m_gain20": 18.0,
+    "p6m_loss": 26.3,
+    "med6m": 9.2,
+    "worst6m": -33.7,
+    "trades": 15,
+    "win_rate": 46.7,
+    "exits": {
+     "quality broke": 9,
+     "stop": 6
+    },
+    "cagr_pct": 12.6,
+    "by_year": {
+     "2017": 0.0,
+     "2018": -14.9,
+     "2019": 30.5,
+     "2020": 29.1,
+     "2021": 20.4,
+     "2022": -6.9,
+     "2023": 40.1,
+     "2024": 14.3,
+     "2025": 21.0,
+     "2026": -7.0
+    }
+   },
+   "verdict": {
+    "checks": {
+     "beats the equal-weight stock list in most years (7 of 10)": true,
+     "beats SPY in most years (7 of 10)": true,
+     "beats SPY per year (CAGR) without its 15 biggest winners": false,
+     "beats SPY per year (CAGR) at 0.5% cost per trade": true
+    },
+    "passes": false
+   }
+  },
+  "Q1": {
+   "cost 0.1%": {
+    "total_pct": 185.3,
+    "max_dd_pct": -40.8,
+    "p3m_gain10": 26.0,
+    "p3m_gain20": 2.9,
+    "p3m_loss": 34.1,
+    "med3m": 3.7,
+    "worst3m": -29.2,
+    "p6m_gain10": 44.3,
+    "p6m_gain20": 16.1,
+    "p6m_loss": 22.4,
+    "med6m": 8.2,
+    "worst6m": -36.6,
+    "trades": 10,
+    "win_rate": 50.0,
+    "exits": {
+     "quality broke": 7,
+     "stop": 3
+    },
+    "cagr_pct": 12.4,
+    "by_year": {
+     "2017": 0.0,
+     "2018": -1.2,
+     "2019": 37.1,
+     "2020": 21.7,
+     "2021": 14.5,
+     "2022": -13.1,
+     "2023": 37.4,
+     "2024": 1.3,
+     "2025": 32.0,
+     "2026": -5.3
+    }
+   },
+   "cost 0.5% (stress)": {
+    "total_pct": 181.1,
+    "max_dd_pct": -41.0,
+    "p3m_gain10": 25.9,
+    "p3m_gain20": 2.8,
+    "p3m_loss": 34.2,
+    "med3m": 3.6,
+    "worst3m": -29.3,
+    "p6m_gain10": 43.9,
+    "p6m_gain20": 16.2,
+    "p6m_loss": 22.6,
+    "med6m": 8.0,
+    "worst6m": -36.8,
+    "trades": 10,
+    "win_rate": 50.0,
+    "exits": {
+     "quality broke": 7,
+     "stop": 3
+    },
+    "cagr_pct": 12.2,
+    "by_year": {
+     "2017": 0.0,
+     "2018": -1.4,
+     "2019": 36.6,
+     "2020": 21.1,
+     "2021": 14.4,
+     "2022": -13.4,
+     "2023": 37.4,
+     "2024": 1.2,
+     "2025": 31.8,
+     "2026": -5.2
+    }
+   },
+   "without the 15 biggest winners, cost 0.1%": {
+    "total_pct": 269.2,
+    "max_dd_pct": -33.6,
+    "p3m_gain10": 26.0,
+    "p3m_gain20": 3.1,
+    "p3m_loss": 30.7,
+    "med3m": 4.0,
+    "worst3m": -21.9,
+    "p6m_gain10": 44.7,
+    "p6m_gain20": 16.7,
+    "p6m_loss": 15.2,
+    "med6m": 8.6,
+    "worst6m": -29.7,
+    "trades": 8,
+    "win_rate": 50.0,
+    "exits": {
+     "quality broke": 6,
+     "stop": 2
+    },
+    "cagr_pct": 15.6,
+    "by_year": {
+     "2017": 0.0,
+     "2018": -1.2,
+     "2019": 40.9,
+     "2020": 26.4,
+     "2021": 16.1,
+     "2022": -11.1,
+     "2023": 40.0,
+     "2024": 13.0,
+     "2025": 26.4,
+     "2026": 1.8
+    }
+   },
+   "verdict": {
+    "checks": {
+     "beats the equal-weight stock list in most years (6 of 10)": true,
+     "beats SPY in most years (7 of 10)": true,
+     "beats SPY per year (CAGR) without its 15 biggest winners": true,
+     "beats SPY per year (CAGR) at 0.5% cost per trade": false
+    },
+    "passes": false
+   }
+  },
+  "Q2": {
+   "cost 0.1%": {
+    "total_pct": 816.4,
+    "max_dd_pct": -40.6,
+    "p3m_gain10": 40.2,
+    "p3m_gain20": 12.8,
+    "p3m_loss": 24.4,
+    "med3m": 7.7,
+    "worst3m": -34.2,
+    "p6m_gain10": 65.8,
+    "p6m_gain20": 39.6,
+    "p6m_loss": 17.9,
+    "med6m": 16.0,
+    "worst6m": -32.1,
+    "trades": 66,
+    "win_rate": 71.2,
+    "exits": {
+     "rotate": 39,
+     "no longer passes": 27
+    },
+    "cagr_pct": 27.9,
+    "by_year": {
+     "2017": 0.0,
+     "2018": 4.3,
+     "2019": 38.4,
+     "2020": 60.8,
+     "2021": 46.4,
+     "2022": -17.7,
+     "2023": 46.8,
+     "2024": 44.3,
+     "2025": 41.2,
+     "2026": 9.5
+    }
+   },
+   "cost 0.5% (stress)": {
+    "total_pct": 734.9,
+    "max_dd_pct": -41.2,
+    "p3m_gain10": 39.6,
+    "p3m_gain20": 12.4,
+    "p3m_loss": 25.0,
+    "med3m": 7.5,
+    "worst3m": -34.6,
+    "p6m_gain10": 64.3,
+    "p6m_gain20": 38.2,
+    "p6m_loss": 18.8,
+    "med6m": 15.3,
+    "worst6m": -32.8,
+    "trades": 66,
+    "win_rate": 71.2,
+    "exits": {
+     "rotate": 39,
+     "no longer passes": 27
+    },
+    "cagr_pct": 26.6,
+    "by_year": {
+     "2017": 0.0,
+     "2018": 2.7,
+     "2019": 36.9,
+     "2020": 59.1,
+     "2021": 45.1,
+     "2022": -19.0,
+     "2023": 45.8,
+     "2024": 43.2,
+     "2025": 39.9,
+     "2026": 8.8
+    }
+   },
+   "without the 15 biggest winners, cost 0.1%": {
+    "total_pct": 522.5,
+    "max_dd_pct": -42.7,
+    "p3m_gain10": 33.8,
+    "p3m_gain20": 10.9,
+    "p3m_loss": 29.3,
+    "med3m": 6.1,
+    "worst3m": -22.1,
+    "p6m_gain10": 56.3,
+    "p6m_gain20": 27.3,
+    "p6m_loss": 21.6,
+    "med6m": 12.8,
+    "worst6m": -30.4,
+    "trades": 60,
+    "win_rate": 76.7,
+    "exits": {
+     "no longer passes": 31,
+     "rotate": 29
+    },
+    "cagr_pct": 22.6,
+    "by_year": {
+     "2017": 0.0,
+     "2018": 10.7,
+     "2019": 54.6,
+     "2020": 35.8,
+     "2021": 22.2,
+     "2022": -23.4,
+     "2023": 36.8,
+     "2024": -14.3,
+     "2025": 58.1,
+     "2026": 54.3
+    }
+   },
+   "verdict": {
+    "checks": {
+     "beats the equal-weight stock list in most years (8 of 10)": true,
+     "beats SPY in most years (10 of 10)": true,
+     "beats SPY per year (CAGR) without its 15 biggest winners": true,
+     "beats SPY per year (CAGR) at 0.5% cost per trade": true
+    },
+    "passes": true
+   }
+  },
+  "Q3": {
+   "cost 0.1%": {
+    "total_pct": 448.3,
+    "max_dd_pct": -48.5,
+    "p3m_gain10": 40.9,
+    "p3m_gain20": 18.6,
+    "p3m_loss": 34.0,
+    "med3m": 6.9,
+    "worst3m": -47.9,
+    "p6m_gain10": 49.9,
+    "p6m_gain20": 34.5,
+    "p6m_loss": 31.5,
+    "med6m": 9.8,
+    "worst6m": -43.2,
+    "trades": 50,
+    "win_rate": 64.0,
+    "exits": {
+     "recovered": 50
+    },
+    "cagr_pct": 20.8,
+    "by_year": {
+     "2017": 0.0,
+     "2018": 7.6,
+     "2019": 31.7,
+     "2020": 10.3,
+     "2021": 65.3,
+     "2022": -21.6,
+     "2023": 115.0,
+     "2024": 23.5,
+     "2025": 24.0,
+     "2026": -17.7
+    }
+   },
+   "cost 0.5% (stress)": {
+    "total_pct": 404.7,
+    "max_dd_pct": -48.7,
+    "p3m_gain10": 40.3,
+    "p3m_gain20": 18.2,
+    "p3m_loss": 34.5,
+    "med3m": 6.6,
+    "worst3m": -48.2,
+    "p6m_gain10": 49.0,
+    "p6m_gain20": 34.0,
+    "p6m_loss": 32.4,
+    "med6m": 9.4,
+    "worst6m": -43.3,
+    "trades": 50,
+    "win_rate": 64.0,
+    "exits": {
+     "recovered": 50
+    },
+    "cagr_pct": 19.7,
+    "by_year": {
+     "2017": 0.0,
+     "2018": 6.9,
+     "2019": 30.8,
+     "2020": 9.0,
+     "2021": 63.2,
+     "2022": -22.2,
+     "2023": 112.7,
+     "2024": 22.1,
+     "2025": 22.8,
+     "2026": -18.2
+    }
+   },
+   "without the 15 biggest winners, cost 0.1%": {
+    "total_pct": 74.1,
+    "max_dd_pct": -66.7,
+    "p3m_gain10": 28.6,
+    "p3m_gain20": 15.5,
+    "p3m_loss": 41.3,
+    "med3m": 3.9,
+    "worst3m": -62.1,
+    "p6m_gain10": 39.8,
+    "p6m_gain20": 23.4,
+    "p6m_loss": 39.2,
+    "med6m": 5.0,
+    "worst6m": -60.2,
+    "trades": 47,
+    "win_rate": 53.2,
+    "exits": {
+     "recovered": 47
+    },
+    "cagr_pct": 6.4,
+    "by_year": {
+     "2017": 0.0,
+     "2018": -17.1,
+     "2019": 19.3,
+     "2020": -29.0,
+     "2021": 51.2,
+     "2022": -28.4,
+     "2023": 78.9,
+     "2024": 32.9,
+     "2025": 17.0,
+     "2026": -17.7
+    }
+   },
+   "verdict": {
+    "checks": {
+     "beats the equal-weight stock list in most years (6 of 10)": true,
+     "beats SPY in most years (6 of 10)": true,
+     "beats SPY per year (CAGR) without its 15 biggest winners": false,
+     "beats SPY per year (CAGR) at 0.5% cost per trade": true
+    },
+    "passes": false
+   }
+  }
+ }
+}
