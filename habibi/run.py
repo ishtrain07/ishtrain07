@@ -349,7 +349,7 @@ def cmd_check(cfg, args):
                    "account": {k: book[k] for k in ("cash", "realized", "unrealized", "market_value", "equity", "return_pct")},
                    "positions": book["open"], "closed": book["closed"], "alerts": alerts,
                    "drawdown_state": dd_state, "drawdown_msg": dd_msg, "record": win_loss(book["closed"]),
-                   "benchmark": benchmark(feats, cfg, live)})
+                   "benchmark": benchmark(feats, cfg, live), "sleeves": growth.sleeve_mix(book, cfg)})
     regime = report.get("regime") or {"light": "YELLOW", "max_new": 0, "risk_mult": 0}
     report["paper"] = run_paper(feats, funds, regime, cfg, today, history, live, execute=not args.dry_run)
     prev = report.get("anomalies") or {}
