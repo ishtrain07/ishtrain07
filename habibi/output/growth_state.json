@@ -28,6 +28,13 @@
     "base": 167.14,
     "anchor": "entry",
     "first_buy": "2026-11-10"
+   },
+   "MU": {
+    "stop": 584.84,
+    "atr": 60.87,
+    "base": 767.45,
+    "anchor": "entry",
+    "first_buy": "2026-12-23"
    }
   },
   "below50": {
