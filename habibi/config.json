@@ -67,7 +67,8 @@
   },
   "paper_growth_capital_usd": 2310,
   "cdr_holdings": {
-    "CRWD": 5
+    "CRWD": 5,
+    "MU": 10
   },
   "value": {
     "pct": 20,
