@@ -349,6 +349,30 @@ def _rank(feats, funds, cfg):
     return sc
 
 
+def near_high(f, px, pct=5.0):
+    """Distance below the 52-week high, in percent (0 = at or above the high), and whether it is within pct."""
+    if f is None or "High" not in f or not len(f):
+        return None, False
+    hi = float(f.High.tail(252).max())
+    if not hi or hi != hi:
+        return None, False
+    below = round(max((1 - px / hi) * 100, 0.0), 1)
+    return below, below <= pct
+
+
+def flag_near_high(orders, feats, pct=5.0):
+    """Warning only: mark buys priced within pct% of their 52-week high. Ranking and sizing are not touched."""
+    for o in orders:
+        below, near = near_high(feats.get(o["ticker"]), float(o["price"]), pct)
+        o["pct_below_high"] = below
+        o["near_high"] = near
+        if near:
+            msg = (f"NEAR 52-WEEK HIGH: {below:.1f}% below its 1-year high (within {pct:g}%). Not a reason to skip, "
+                   "but expect a pullback can come soon; respect the limit price and the stop")
+            o["reason"] = [msg] + [x for x in o.get("reason", []) if not str(x).startswith("NEAR 52-WEEK HIGH")]
+    return orders
+
+
 def growth_plan(feats, funds, regime, cfg, book, today, rebalance, state, key="real", halted=False):
     g = cfg["growth"]
     core_t, core_pct = cfg["core"]["ticker"], cfg["core"]["pct"] / 100
@@ -553,6 +577,7 @@ def growth_plan(feats, funds, regime, cfg, book, today, rebalance, state, key="r
         feats, funds, cfg, sc, held, value_held, equity, book["cash"] + freed - sum(o["dollars"] for o in orders),
         today, exclude=set(sells), offers=st.setdefault("value_offers", {}))
     orders += value_orders
+    flag_near_high(orders, feats, g.get("near_high_pct", 5))
     active_val = sum(p["value"] for p in active_held.values())
     val_val = sum(p["value"] for p in value_held.values())
     sleeves = {"core": {"ticker": core_t, "value": round(core_val, 2), "pct": round(core_val / equity * 100, 1) if equity else 0,

@@ -551,6 +551,9 @@ def _growth_order(b, i):
         cells.append(("Normal week", f'<b>±{b["weekly_move_pct"]}%</b>', "expect this much noise"))
     if b.get("peg") is not None and b.get("kind", "").startswith("value"):
         cells.append(("Value", f'<b>PEG {b["peg"]}</b>', f'{abs(b.get("off_high_pct") or 0):.0f}% below its high' if b.get("off_high_pct") else "second half"))
+    if b.get("pct_below_high") is not None:
+        cells.append(("52-week high", f'<b class={"neg" if b.get("near_high") else ""}>{b["pct_below_high"]:.1f}% below</b>',
+                      "near the high: warning only" if b.get("near_high") else "room below the high"))
     if b.get("quality") is not None and not b.get("etf"):
         cells.append(("Business quality", f'<b>{b["quality"]}/100</b>', "growth, margins, valuation"))
     grid = '<div class="plan">' + "".join(f"<div><span>{k}</span><b>{v}</b>{s}</div>" for k, v, s in cells) + "</div>"
@@ -559,8 +562,10 @@ def _growth_order(b, i):
         extra.append("CDR available")
     if b.get("next_earnings"):
         extra.append(f'earnings {e(b["next_earnings"])}')
-    return (f'<div class="card order"><h3><span>#{i} {head}BUY {e(b["ticker"])} <span class="mute" style="font-weight:400;font-size:14px">'
-            f'{e(b.get("name"))}</span></span><span class="tag">{e(b.get("sector"))}{" · rank #" + str(b["rank"]) if b.get("rank") else ""}</span></h3>'
+    flag = ('<span class="tag" style="background:var(--warn-bg);border-color:var(--warn)">⚠ near 52-week high</span>'
+            if b.get("near_high") else "")
+    return (f'<div class="card order{" warn" if b.get("near_high") else ""}"><h3><span>#{i} {head}BUY {e(b["ticker"])} <span class="mute" style="font-weight:400;font-size:14px">'
+            f'{e(b.get("name"))}</span></span><span class="tag">{e(b.get("sector"))}{" · rank #" + str(b["rank"]) if b.get("rank") else ""}</span>{flag}</h3>'
             + grid + '<b>Why</b><ul class="why">' + "".join(f"<li>{e(x)}</li>" for x in b.get("reason", [])[:4]) + '</ul>'
             + ("<div class=note>" + " · ".join(extra) + "</div>" if extra else "")
             + (f'<ul class="why news">{news}</ul>' if news else "") + '</div>')
