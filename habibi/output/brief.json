@@ -1,22 +1,18 @@
 {
- "date": "2026-12-21",
- "text": "Best week yet: account +5.5% since plan start vs S&P 500 -1.1% (paper -1.5%). Light still RED but close to flipping: S&P 500 727 vs 200-day 732, VIX down to 17.3. Holiday week: early close Thu Dec 24, closed Fri Dec 25; thin trading. Today Anthropic joins the Nasdaq-100 (~$18.7B index-fund buying expected) - index-inclusion days often mark a short-term top, so with ANT +58% on cost we suggest taking half. Weekly review: SELL ALL SNOW (~$295, above the $290 rebound level) and CRWD (#26, near break-even); NVDA sell override stands (probes unchanged; best exit price in weeks). AMD held (+22% this week). VOO core is the only buy.",
+ "date": "2026-12-23",
+ "text": "Holiday week (early close Thu Dec 24, closed Fri Dec 25). Light RED by a hair: S&P 500 731.5 vs its 200-day 731.9; VIX 17.3 - one more up day could turn it. Congress passed the Export Controls Modernization Act (House 331-0) banning licences for the most powerful AI chips to China; Trump hasn't said if he will sign, and China threatened retaliation. S&P also cut Nvidia's credit rating to AA-. Chips fell ~5% Tuesday. NVDA sell stands. AMD held (quality dip, well above its $355.92 stop). Anthropic -7% on profit-taking after its index debut; still ~+40% on cost - take-half suggestion stands. SNOW/CRWD sells stand; both above their rebound levels. VOO catch-up only if Monday's VOO wasn't placed.",
  "cautions": [
   {
-   "ticker": "ANT",
-   "why": "Nasdaq-100 inclusion today; +58% on cost; more lock-up tranches by Feb 2 - take half"
-  },
-  {
    "ticker": "NVDA",
-   "why": "investigations unchanged; sell into the rebound"
+   "why": "export-ban bill + S&P credit downgrade + probes; sell"
   },
   {
    "ticker": "AMD",
-   "why": "+22% week on China-chip hopes; can reverse"
+   "why": "export bill hits China sales; hold but watch the $355.92 stop"
   },
   {
-   "ticker": "ZS",
-   "why": "being acquired by CRWD - skip"
+   "ticker": "ANT",
+   "why": "post-index-debut profit-taking; lock-up release Jan 5"
   }
  ]
 }
