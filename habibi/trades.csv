@@ -6,3 +6,4 @@ date,ticker,side,shares,price,fees,note
 2026-11-19,ANT,BUY,2,98.306,0,own pick - her 2 of 5 shares (Anthropic IPO week; the other 3 are not hers)
 2026-11-24,NVDA,BUY,2,157,0,value - added 2 more shares (her decision; quality-dip position now 4 shares)
 2026-12-23,MU,BUY,0.3017,767.45,0,"own pick - 10 MU CDR (CAD-hedged) @33.34 CAD = 333.40 CAD; logged as USD equivalent (333.40/1.44 FX = $231.53 / MU 767.45)"
+2026-12-23,SPCX,BUY,2,160.42,0,"own pick - 2 SPCX (SpaceX) shares, half of a 924 CAD order = 462 CAD; logged as USD equivalent (462/1.44 FX = $320.83 / 2 shares = 160.42)"
