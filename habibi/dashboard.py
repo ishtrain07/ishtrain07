@@ -42,7 +42,7 @@ background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}
 .order{border-left:4px solid var(--buy);background:linear-gradient(90deg,var(--buy-bg),var(--card) 70%)}
 .order.sell{border-left-color:var(--sell);background:linear-gradient(90deg,var(--sell-bg),var(--card) 70%)}
 .order.warn{border-left-color:var(--warn);background:linear-gradient(90deg,var(--warn-bg),var(--card) 80%)}
-.order h3{margin:0 0 8px;font-size:18px;letter-spacing:-.01em;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.order h3>span:first-child{margin-right:auto}.order h3{margin:0 0 8px;font-size:18px;letter-spacing:-.01em;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .tag{font-size:11px;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:99px;background:var(--chip);color:var(--ink);white-space:nowrap}
 .order .tag{background:var(--buy);color:#fff}.order.sell .tag{background:var(--sell)}.order.warn .tag{background:var(--warn)}.order .tag[style]{color:var(--warn);border:1px solid var(--warn)}
 .plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0;font-variant-numeric:tabular-nums}
