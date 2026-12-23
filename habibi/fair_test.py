@@ -133,6 +133,16 @@ def build_pre(feats, stocks, etfs, top_liquid=None):
         elig &= in_top.fillna(False)
     mom = 0.5 * r126 + 0.3 * r63 + 0.2 * r21
     ram = mom / (atr_ / close)
+    # Step 2 signals (decided before the run):
+    # 12-1 momentum: return from 12 months ago to 1 month ago (skips the last month), per unit of volatility.
+    mom_12_1 = (close.shift(21) / close.shift(252) - 1) / (atr_ / close)
+    # Residual momentum: the part of each stock's daily moves not explained by the S&P 500 (beta from the
+    # prior year), summed over months 12 to 2 and divided by its own volatility (Blitz, Huij & Martens 2011).
+    r = close.pct_change()
+    m = spy.Close.reindex(idx).pct_change()
+    beta = r.rolling(252, min_periods=200).cov(m).div(m.rolling(252, min_periods=200).var(), axis=0)
+    resid = r - beta.shift(1).mul(m, axis=0)
+    resid_mom = resid.shift(21).rolling(231, min_periods=180).sum() / resid.rolling(252, min_periods=200).std()
 
     vix = feats.get("^VIX")
     vixc = vix.Close.reindex(idx).ffill() if vix is not None else pd.Series(18.0, index=idx)
@@ -148,7 +158,8 @@ def build_pre(feats, stocks, etfs, top_liquid=None):
         cols = [t for t in names if live[t]]
         sc = pd.DataFrame({"eligible": elig.loc[d, cols], "rsi": rsi_.loc[d, cols],
                            "risk_adj_mom": ram.loc[d, cols], "Close": close.loc[d, cols],
-                           "atr": atr_.loc[d, cols], "sma50": sma50.loc[d, cols]})
+                           "atr": atr_.loc[d, cols], "sma50": sma50.loc[d, cols],
+                           "mom_12_1": mom_12_1.loc[d, cols], "resid_mom": resid_mom.loc[d, cols]})
         pre[d] = (regime, sc)
     return pre, elig
 
@@ -211,12 +222,17 @@ def verdict(rule, ew, spy, rule_x, spy_full, rule_stress):
     return {"checks": checks, "passes": all(checks.values())}
 
 
+LIVE = dict(BASE, rank_col="risk_adj_mom", hold_rank=8, tech_like_max=3)
+# Step 2: four variants fixed before the run. Everything else stays as the live rules.
 RULES = {
-    "Live rules (T3): risk-adj momentum, top 5, hold top 8, max 3 tech+chips":
-        dict(BASE, rank_col="risk_adj_mom", hold_rank=8, tech_like_max=3),
+    "Live rules (T3): risk-adj momentum, top 5, hold top 8, max 3 tech+chips": LIVE,
     "Old style: top 3, rank-only exits, equal weight":
         dict(BASE, rank_col="risk_adj_mom", top_n=3, hold_rank=5, stop_atr=None, stop_floor=None,
              trend_exit=None, profit_take=None, sizing="equal"),
+    "V1 12-1 momentum (skip last month), weekly review": dict(LIVE, rank_col="mom_12_1"),
+    "V2 residual momentum (vs the S&P 500), weekly review": dict(LIVE, rank_col="resid_mom"),
+    "V3 12-1 momentum, review every 4 weeks, hold top 10": dict(LIVE, rank_col="mom_12_1", review_weeks=4, hold_rank=10),
+    "V4 residual momentum, review every 4 weeks, hold top 10": dict(LIVE, rank_col="resid_mom", review_weeks=4, hold_rank=10),
 }
 
 
