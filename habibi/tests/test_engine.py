@@ -302,6 +302,7 @@ def test_growth_mode(sandbox):
     assert rep["deploy"]["batches_left"] == cfg["deploy"]["batches"] - 1
     assert rep["sector_heat"] and rep["macro_tilts"] and rep["lesson"]["title"]
     assert isinstance(rep["reentry"], list)
+    assert all("near_high" in b and "pct_below_high" in b for b in rep["buys"])  # 52-week-high warning in latest.json
     tech = [t for t in kept + [b["ticker"] for b in active] if run.growth.cap_bucket(t) in run.growth.TECH_LIKE]
     assert len(tech) <= cfg["growth"]["tech_like_max"]
     assert rep["phase"]["checks"][0]["goal_pct"] == cfg["goal"]["low_pct"]
@@ -322,7 +323,7 @@ def test_growth_mode(sandbox):
 
 
 def test_market_vs_stock_split():
-    from habibi import growth
+    from habibi import dashboard, growth
     from habibi.indicators import add_features
     prices = fake_prices(["SPY", "AAPL"])
     # make AAPL = 1.5x SPY's daily moves, then a market-wide -3% day
@@ -349,7 +350,7 @@ def test_growth_preview_before_phase_start_saves_nothing(sandbox):
 
 def test_growth_week_rules():
     """Stale sells from last week are ignored; a rank exit needs two reviews; catch-ups respect a halt."""
-    from habibi import growth
+    from habibi import dashboard, growth
     from habibi.indicators import add_features
     from habibi.portfolio import positions
     from habibi.universe import UNIVERSE
@@ -392,7 +393,7 @@ def test_growth_week_rules():
 
 
 def test_quality_dip_sleeve():
-    from habibi import growth
+    from habibi import dashboard, growth
     from habibi.indicators import add_features
     from habibi.portfolio import positions
     from habibi.universe import UNIVERSE
@@ -454,7 +455,7 @@ def test_quality_dip_sleeve():
 
 
 def test_own_pick_is_tracked_not_traded():
-    from habibi import growth
+    from habibi import dashboard, growth
     from habibi.indicators import add_features
     from habibi.portfolio import positions
     from habibi.universe import UNIVERSE
@@ -485,3 +486,26 @@ def test_sleeve_mix_counts_own_picks_and_cash():
     assert sl["own"] == {"value": 250.0, "pct": 25.0, "n": 1}
     assert sl["cash"]["pct"] == 20.0 and sl["active"]["n"] == 1 and sl["core"]["pct"] == 30.0
     assert sum(sl[k]["pct"] for k in ("core", "active", "value", "own", "cash")) == 100.0
+
+
+def test_near_52_week_high_flag_is_warning_only():
+    from habibi import dashboard, growth
+    idx = pd.bdate_range(end="2026-12-18", periods=300)
+    close = pd.Series(np.linspace(50, 100, 300), index=idx)
+    f = pd.DataFrame({"Close": close, "High": close * 1.0})
+    assert growth.near_high(f, 97.0) == (3.0, True)            # 3% below the high: flagged
+    assert growth.near_high(f, 90.0) == (10.0, False)          # 10% below: not flagged
+    assert growth.near_high(f, 105.0) == (0.0, True)           # live price above the high counts as at the high
+    assert growth.near_high(None, 50.0) == (None, False)
+    orders = [{"ticker": "AAA", "price": 98.0, "reason": ["#1 on momentum"], "dollars": 100, "rank": 1},
+              {"ticker": "BBB", "price": 80.0, "reason": ["#2 on momentum"], "dollars": 200, "rank": 2}]
+    before = [(o["ticker"], o["dollars"], o["rank"]) for o in orders]
+    growth.flag_near_high(orders, {"AAA": f, "BBB": f}, 5)
+    assert [(o["ticker"], o["dollars"], o["rank"]) for o in orders] == before   # order, size, rank unchanged
+    assert orders[0]["near_high"] and orders[0]["pct_below_high"] == 2.0
+    assert orders[0]["reason"][0].startswith("NEAR 52-WEEK HIGH") and len(orders[0]["reason"]) == 2
+    assert not orders[1]["near_high"] and orders[1]["pct_below_high"] == 20.0
+    growth.flag_near_high(orders, {"AAA": f, "BBB": f}, 5)                      # re-flagging does not duplicate
+    assert sum(str(x).startswith("NEAR") for x in orders[0]["reason"]) == 1
+    html = dashboard._growth_order(dict(orders[0], shares=1, limit=99, name="A", sector="Tech"), 1)
+    assert "near 52-week high" in html and "2.0% below" in html
