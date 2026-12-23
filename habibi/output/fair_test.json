@@ -19,7 +19,7 @@
    "avg_eligible_per_day": 97.3,
    "baselines": {
     "SPY": {
-     "total_pct": 214.3,
+     "total_pct": 214.0,
      "max_dd_pct": -33.7,
      "p3m_gain10": 16.1,
      "p3m_gain20": 0.9,
@@ -42,11 +42,11 @@
       "2023": 26.2,
       "2024": 24.9,
       "2025": 17.7,
-      "2026": 8.7
+      "2026": 8.6
      }
     },
     "QQQ": {
-     "total_pct": 356.6,
+     "total_pct": 356.3,
      "max_dd_pct": -35.1,
      "p3m_gain10": 27.6,
      "p3m_gain20": 5.9,
@@ -69,11 +69,11 @@
       "2023": 54.9,
       "2024": 25.6,
       "2025": 20.8,
-      "2026": 10.4
+      "2026": 10.3
      }
     },
     "equal-weight stock list (no costs)": {
-     "total_pct": 570.7,
+     "total_pct": 570.3,
      "max_dd_pct": -32.3,
      "p3m_gain10": 31.9,
      "p3m_gain20": 8.3,
@@ -96,31 +96,31 @@
       "2023": 40.8,
       "2024": 46.9,
       "2025": 29.6,
-      "2026": 12.1
+      "2026": 12.0
      }
     }
    },
    "biggest_winners": {
     "AMD": 4469,
-    "NVDA": 2760,
-    "FTNT": 2147,
-    "CLS": 2070,
-    "PANW": 1935,
+    "NVDA": 2752,
+    "FTNT": 2142,
+    "CLS": 2064,
+    "PANW": 1933,
     "AVGO": 1851,
-    "MU": 1768,
-    "TSLA": 1762,
-    "LLY": 1675,
-    "DELL": 1630,
-    "PWR": 1607,
+    "MU": 1766,
+    "TSLA": 1759,
+    "LLY": 1674,
+    "DELL": 1628,
+    "PWR": 1606,
     "SHOP": 1597,
-    "AXON": 1507,
-    "ANET": 1463,
-    "KLAC": 1365
+    "AXON": 1500,
+    "ANET": 1462,
+    "KLAC": 1367
    },
    "rules": {
     "Live rules (T3): risk-adj momentum, top 5, hold top 8, max 3 tech+chips": {
      "active only, cost 0.1% (as before)": {
-      "total_pct": 517.5,
+      "total_pct": 517.0,
       "max_dd_pct": -28.2,
       "p3m_gain10": 36.7,
       "p3m_gain20": 12.8,
@@ -150,11 +150,11 @@
        "2023": 53.3,
        "2024": 21.3,
        "2025": 48.8,
-       "2026": 10.3
+       "2026": 10.2
       }
      },
      "account 30% SPY + 70% active, cost 0.1%": {
-      "total_pct": 423.4,
+      "total_pct": 422.9,
       "max_dd_pct": -22.1,
       "p3m_gain10": 31.8,
       "p3m_gain20": 8.6,
@@ -177,11 +177,11 @@
        "2023": 45.5,
        "2024": 23.6,
        "2025": 38.9,
-       "2026": 10.1
+       "2026": 10.0
       }
      },
      "active only, cost 0.5% (stress)": {
-      "total_pct": 140.1,
+      "total_pct": 139.9,
       "max_dd_pct": -34.4,
       "p3m_gain10": 29.6,
       "p3m_gain20": 9.6,
@@ -211,7 +211,7 @@
        "2023": 38.9,
        "2024": 3.4,
        "2025": 35.3,
-       "2026": -2.3
+       "2026": -2.4
       }
      },
      "active only, cost 1.6% (CAD->USD FX fee + spread)": {
@@ -245,11 +245,11 @@
        "2023": 5.7,
        "2024": -33.5,
        "2025": 3.9,
-       "2026": -30.1
+       "2026": -30.2
       }
      },
      "active only, without the 15 biggest winners, cost 0.1%": {
-      "total_pct": 226.7,
+      "total_pct": 226.5,
       "max_dd_pct": -27.3,
       "p3m_gain10": 26.9,
       "p3m_gain20": 9.1,
@@ -279,7 +279,7 @@
        "2023": 41.6,
        "2024": 10.9,
        "2025": 35.2,
-       "2026": 14.1
+       "2026": 14.0
       }
      },
      "verdict": {
@@ -326,7 +326,7 @@
       }
      },
      "account 30% SPY + 70% active, cost 0.1%": {
-      "total_pct": 709.4,
+      "total_pct": 709.1,
       "max_dd_pct": -35.5,
       "p3m_gain10": 36.8,
       "p3m_gain20": 20.6,
@@ -457,6 +457,702 @@
       },
       "passes": false
      }
+    },
+    "V1 12-1 momentum (skip last month), weekly review": {
+     "active only, cost 0.1% (as before)": {
+      "total_pct": 172.6,
+      "max_dd_pct": -41.4,
+      "p3m_gain10": 27.5,
+      "p3m_gain20": 13.2,
+      "p3m_loss": 43.4,
+      "med3m": 1.3,
+      "worst3m": -24.0,
+      "p6m_gain10": 33.6,
+      "p6m_gain20": 20.8,
+      "p6m_loss": 36.3,
+      "med6m": 4.5,
+      "worst6m": -39.0,
+      "trades": 557,
+      "win_rate": 46.7,
+      "exits": {
+       "rotate": 213,
+       "stop": 184,
+       "trend": 160
+      },
+      "cagr_pct": 11.8,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -13.2,
+       "2019": 10.1,
+       "2020": 54.4,
+       "2021": -3.5,
+       "2022": -10.5,
+       "2023": 14.1,
+       "2024": 71.5,
+       "2025": 7.1,
+       "2026": 2.0
+      }
+     },
+     "account 30% SPY + 70% active, cost 0.1%": {
+      "total_pct": 201.6,
+      "max_dd_pct": -32.3,
+      "p3m_gain10": 25.0,
+      "p3m_gain20": 9.3,
+      "p3m_loss": 41.2,
+      "med3m": 1.9,
+      "worst3m": -17.4,
+      "p6m_gain10": 34.5,
+      "p6m_gain20": 18.0,
+      "p6m_loss": 28.5,
+      "med6m": 5.5,
+      "worst6m": -29.3,
+      "cagr_pct": 13.1,
+      "by_year": {
+       "2017": -0.0,
+       "2018": -10.6,
+       "2019": 16.2,
+       "2020": 44.3,
+       "2021": 5.6,
+       "2022": -12.6,
+       "2023": 18.0,
+       "2024": 58.0,
+       "2025": 10.9,
+       "2026": 5.4
+      }
+     },
+     "active only, cost 0.5% (stress)": {
+      "total_pct": 17.6,
+      "max_dd_pct": -46.1,
+      "p3m_gain10": 22.5,
+      "p3m_gain20": 10.7,
+      "p3m_loss": 50.0,
+      "med3m": -0.0,
+      "worst3m": -27.7,
+      "p6m_gain10": 26.2,
+      "p6m_gain20": 17.4,
+      "p6m_loss": 50.2,
+      "med6m": -0.1,
+      "worst6m": -44.0,
+      "trades": 557,
+      "win_rate": 45.1,
+      "exits": {
+       "rotate": 213,
+       "stop": 184,
+       "trend": 160
+      },
+      "cagr_pct": 1.8,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -22.8,
+       "2019": 3.9,
+       "2020": 44.2,
+       "2021": -15.2,
+       "2022": -14.7,
+       "2023": 3.4,
+       "2024": 54.6,
+       "2025": -1.7,
+       "2026": -10.6
+      }
+     },
+     "active only, cost 1.6% (CAD->USD FX fee + spread)": {
+      "total_pct": -88.4,
+      "max_dd_pct": -89.2,
+      "p3m_gain10": 15.0,
+      "p3m_gain20": 6.1,
+      "p3m_loss": 65.5,
+      "med3m": -4.9,
+      "worst3m": -37.2,
+      "p6m_gain10": 15.2,
+      "p6m_gain20": 9.8,
+      "p6m_loss": 76.3,
+      "med6m": -9.8,
+      "worst6m": -56.1,
+      "trades": 557,
+      "win_rate": 40.2,
+      "exits": {
+       "rotate": 213,
+       "stop": 184,
+       "trend": 160
+      },
+      "cagr_pct": -21.3,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -44.0,
+       "2019": -11.3,
+       "2020": 19.3,
+       "2021": -40.6,
+       "2022": -25.1,
+       "2023": -21.1,
+       "2024": 15.9,
+       "2025": -22.4,
+       "2026": -37.8
+      }
+     },
+     "active only, without the 15 biggest winners, cost 0.1%": {
+      "total_pct": 89.8,
+      "max_dd_pct": -46.1,
+      "p3m_gain10": 25.7,
+      "p3m_gain20": 7.6,
+      "p3m_loss": 39.6,
+      "med3m": 1.8,
+      "worst3m": -32.6,
+      "p6m_gain10": 33.4,
+      "p6m_gain20": 16.6,
+      "p6m_loss": 34.6,
+      "med6m": 5.1,
+      "worst6m": -45.4,
+      "trades": 574,
+      "win_rate": 45.3,
+      "exits": {
+       "rotate": 222,
+       "stop": 186,
+       "trend": 166
+      },
+      "cagr_pct": 7.4,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -6.3,
+       "2019": 14.0,
+       "2020": 22.0,
+       "2021": -1.3,
+       "2022": -8.2,
+       "2023": 31.2,
+       "2024": 42.2,
+       "2025": 12.6,
+       "2026": -23.4
+      }
+     },
+     "verdict": {
+      "checks": {
+       "beats the equal-weight stock list in most years (4 of 10)": false,
+       "beats SPY in most years (4 of 10)": false,
+       "beats SPY per year (CAGR) without its 15 biggest winners": false,
+       "beats SPY per year (CAGR) at 0.5% cost per trade": false
+      },
+      "passes": false
+     }
+    },
+    "V2 residual momentum (vs the S&P 500), weekly review": {
+     "active only, cost 0.1% (as before)": {
+      "total_pct": 140.0,
+      "max_dd_pct": -40.0,
+      "p3m_gain10": 25.4,
+      "p3m_gain20": 10.3,
+      "p3m_loss": 40.6,
+      "med3m": 0.5,
+      "worst3m": -22.2,
+      "p6m_gain10": 33.1,
+      "p6m_gain20": 23.4,
+      "p6m_loss": 40.9,
+      "med6m": 3.0,
+      "worst6m": -26.9,
+      "trades": 498,
+      "win_rate": 46.6,
+      "exits": {
+       "trend": 186,
+       "rotate": 164,
+       "stop": 148
+      },
+      "cagr_pct": 10.2,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -15.7,
+       "2019": 0.8,
+       "2020": 60.6,
+       "2021": -10.8,
+       "2022": -20.0,
+       "2023": 8.5,
+       "2024": 73.5,
+       "2025": 23.8,
+       "2026": 5.8
+      }
+     },
+     "account 30% SPY + 70% active, cost 0.1%": {
+      "total_pct": 171.3,
+      "max_dd_pct": -28.7,
+      "p3m_gain10": 23.9,
+      "p3m_gain20": 6.6,
+      "p3m_loss": 40.9,
+      "med3m": 1.8,
+      "worst3m": -19.3,
+      "p6m_gain10": 32.7,
+      "p6m_gain20": 20.5,
+      "p6m_loss": 33.5,
+      "med6m": 4.8,
+      "worst6m": -20.6,
+      "cagr_pct": 11.7,
+      "by_year": {
+       "2017": -0.0,
+       "2018": -12.4,
+       "2019": 9.4,
+       "2020": 48.5,
+       "2021": 0.2,
+       "2022": -19.3,
+       "2023": 13.7,
+       "2024": 58.3,
+       "2025": 22.2,
+       "2026": 7.2
+      }
+     },
+     "active only, cost 0.5% (stress)": {
+      "total_pct": 13.6,
+      "max_dd_pct": -52.7,
+      "p3m_gain10": 21.5,
+      "p3m_gain20": 8.0,
+      "p3m_loss": 46.7,
+      "med3m": 0.0,
+      "worst3m": -25.8,
+      "p6m_gain10": 26.8,
+      "p6m_gain20": 18.8,
+      "p6m_loss": 51.9,
+      "med6m": -0.7,
+      "worst6m": -32.7,
+      "trades": 498,
+      "win_rate": 45.0,
+      "exits": {
+       "trend": 186,
+       "rotate": 164,
+       "stop": 148
+      },
+      "cagr_pct": 1.4,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -19.6,
+       "2019": -5.8,
+       "2020": 48.3,
+       "2021": -21.4,
+       "2022": -24.1,
+       "2023": -2.1,
+       "2024": 56.7,
+       "2025": 14.1,
+       "2026": -3.0
+      }
+     },
+     "active only, cost 1.6% (CAD->USD FX fee + spread)": {
+      "total_pct": -85.9,
+      "max_dd_pct": -86.4,
+      "p3m_gain10": 11.7,
+      "p3m_gain20": 3.9,
+      "p3m_loss": 62.4,
+      "med3m": -4.5,
+      "worst3m": -34.8,
+      "p6m_gain10": 14.9,
+      "p6m_gain20": 8.2,
+      "p6m_loss": 71.4,
+      "med6m": -11.3,
+      "worst6m": -46.2,
+      "trades": 499,
+      "win_rate": 39.5,
+      "exits": {
+       "trend": 186,
+       "rotate": 165,
+       "stop": 148
+      },
+      "cagr_pct": -19.6,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -29.5,
+       "2019": -23.9,
+       "2020": 18.9,
+       "2021": -44.3,
+       "2022": -34.4,
+       "2023": -26.3,
+       "2024": 18.1,
+       "2025": -8.8,
+       "2026": -23.7
+      }
+     },
+     "active only, without the 15 biggest winners, cost 0.1%": {
+      "total_pct": 72.4,
+      "max_dd_pct": -37.8,
+      "p3m_gain10": 20.8,
+      "p3m_gain20": 5.8,
+      "p3m_loss": 40.5,
+      "med3m": 0.6,
+      "worst3m": -20.9,
+      "p6m_gain10": 30.6,
+      "p6m_gain20": 17.2,
+      "p6m_loss": 40.0,
+      "med6m": 2.9,
+      "worst6m": -26.6,
+      "trades": 531,
+      "win_rate": 45.2,
+      "exits": {
+       "rotate": 191,
+       "trend": 177,
+       "stop": 163
+      },
+      "cagr_pct": 6.2,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -14.6,
+       "2019": 6.0,
+       "2020": 15.6,
+       "2021": -11.2,
+       "2022": -19.9,
+       "2023": 38.6,
+       "2024": 37.1,
+       "2025": 28.2,
+       "2026": -5.0
+      }
+     },
+     "verdict": {
+      "checks": {
+       "beats the equal-weight stock list in most years (3 of 10)": false,
+       "beats SPY in most years (4 of 10)": false,
+       "beats SPY per year (CAGR) without its 15 biggest winners": false,
+       "beats SPY per year (CAGR) at 0.5% cost per trade": false
+      },
+      "passes": false
+     }
+    },
+    "V3 12-1 momentum, review every 4 weeks, hold top 10": {
+     "active only, cost 0.1% (as before)": {
+      "total_pct": 144.2,
+      "max_dd_pct": -31.7,
+      "p3m_gain10": 22.7,
+      "p3m_gain20": 8.7,
+      "p3m_loss": 40.7,
+      "med3m": 1.9,
+      "worst3m": -19.5,
+      "p6m_gain10": 37.3,
+      "p6m_gain20": 22.1,
+      "p6m_loss": 38.8,
+      "med6m": 3.7,
+      "worst6m": -28.4,
+      "trades": 253,
+      "win_rate": 42.3,
+      "exits": {
+       "stop": 173,
+       "rotate": 63,
+       "trend": 17
+      },
+      "cagr_pct": 10.4,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -19.6,
+       "2019": 11.2,
+       "2020": 4.7,
+       "2021": -15.5,
+       "2022": -2.8,
+       "2023": 8.8,
+       "2024": 52.8,
+       "2025": 76.6,
+       "2026": 8.1
+      }
+     },
+     "account 30% SPY + 70% active, cost 0.1%": {
+      "total_pct": 176.0,
+      "max_dd_pct": -22.5,
+      "p3m_gain10": 20.8,
+      "p3m_gain20": 5.8,
+      "p3m_loss": 36.2,
+      "med3m": 2.6,
+      "worst3m": -16.7,
+      "p6m_gain10": 39.8,
+      "p6m_gain20": 17.3,
+      "p6m_loss": 32.2,
+      "med6m": 6.0,
+      "worst6m": -21.1,
+      "cagr_pct": 12.0,
+      "by_year": {
+       "2017": -0.0,
+       "2018": -15.2,
+       "2019": 17.0,
+       "2020": 9.6,
+       "2021": -3.5,
+       "2022": -7.5,
+       "2023": 14.1,
+       "2024": 44.7,
+       "2025": 58.0,
+       "2026": 9.1
+      }
+     },
+     "active only, cost 0.5% (stress)": {
+      "total_pct": 65.0,
+      "max_dd_pct": -43.8,
+      "p3m_gain10": 19.6,
+      "p3m_gain20": 7.1,
+      "p3m_loss": 44.1,
+      "med3m": 0.9,
+      "worst3m": -21.1,
+      "p6m_gain10": 33.1,
+      "p6m_gain20": 17.6,
+      "p6m_loss": 44.4,
+      "med6m": 2.5,
+      "worst6m": -30.5,
+      "trades": 253,
+      "win_rate": 42.3,
+      "exits": {
+       "stop": 173,
+       "rotate": 63,
+       "trend": 17
+      },
+      "cagr_pct": 5.7,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -23.8,
+       "2019": 7.7,
+       "2020": 1.0,
+       "2021": -20.3,
+       "2022": -3.9,
+       "2023": 4.1,
+       "2024": 43.9,
+       "2025": 69.9,
+       "2026": 2.1
+      }
+     },
+     "active only, cost 1.6% (CAD->USD FX fee + spread)": {
+      "total_pct": -44.2,
+      "max_dd_pct": -68.2,
+      "p3m_gain10": 13.3,
+      "p3m_gain20": 5.4,
+      "p3m_loss": 54.5,
+      "med3m": -1.0,
+      "worst3m": -25.4,
+      "p6m_gain10": 21.3,
+      "p6m_gain20": 11.9,
+      "p6m_loss": 57.0,
+      "med6m": -2.4,
+      "worst6m": -36.6,
+      "trades": 253,
+      "win_rate": 39.5,
+      "exits": {
+       "stop": 173,
+       "rotate": 63,
+       "trend": 17
+      },
+      "cagr_pct": -6.3,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -34.4,
+       "2019": -1.5,
+       "2020": -8.6,
+       "2021": -32.1,
+       "2022": -6.9,
+       "2023": -7.8,
+       "2024": 21.9,
+       "2025": 52.8,
+       "2026": -12.8
+      }
+     },
+     "active only, without the 15 biggest winners, cost 0.1%": {
+      "total_pct": 41.0,
+      "max_dd_pct": -39.0,
+      "p3m_gain10": 18.8,
+      "p3m_gain20": 6.1,
+      "p3m_loss": 46.2,
+      "med3m": 0.2,
+      "worst3m": -26.3,
+      "p6m_gain10": 29.1,
+      "p6m_gain20": 13.4,
+      "p6m_loss": 44.8,
+      "med6m": 1.5,
+      "worst6m": -32.5,
+      "trades": 260,
+      "win_rate": 38.8,
+      "exits": {
+       "stop": 176,
+       "rotate": 68,
+       "trend": 16
+      },
+      "cagr_pct": 3.9,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -15.6,
+       "2019": 17.4,
+       "2020": -10.7,
+       "2021": -18.9,
+       "2022": 0.8,
+       "2023": 7.8,
+       "2024": 26.1,
+       "2025": 48.1,
+       "2026": -3.2
+      }
+     },
+     "verdict": {
+      "checks": {
+       "beats the equal-weight stock list in most years (4 of 10)": false,
+       "beats SPY in most years (4 of 10)": false,
+       "beats SPY per year (CAGR) without its 15 biggest winners": false,
+       "beats SPY per year (CAGR) at 0.5% cost per trade": false
+      },
+      "passes": false
+     }
+    },
+    "V4 residual momentum, review every 4 weeks, hold top 10": {
+     "active only, cost 0.1% (as before)": {
+      "total_pct": 61.9,
+      "max_dd_pct": -33.4,
+      "p3m_gain10": 19.7,
+      "p3m_gain20": 4.8,
+      "p3m_loss": 41.0,
+      "med3m": 0.0,
+      "worst3m": -19.8,
+      "p6m_gain10": 28.9,
+      "p6m_gain20": 14.9,
+      "p6m_loss": 37.4,
+      "med6m": 3.3,
+      "worst6m": -26.2,
+      "trades": 214,
+      "win_rate": 42.5,
+      "exits": {
+       "stop": 136,
+       "rotate": 58,
+       "trend": 20
+      },
+      "cagr_pct": 5.5,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -14.1,
+       "2019": -8.9,
+       "2020": 18.6,
+       "2021": -5.2,
+       "2022": -16.9,
+       "2023": 22.6,
+       "2024": 18.5,
+       "2025": 51.2,
+       "2026": 0.8
+      }
+     },
+     "account 30% SPY + 70% active, cost 0.1%": {
+      "total_pct": 105.8,
+      "max_dd_pct": -22.4,
+      "p3m_gain10": 16.5,
+      "p3m_gain20": 2.1,
+      "p3m_loss": 40.5,
+      "med3m": 1.7,
+      "worst3m": -17.6,
+      "p6m_gain10": 30.6,
+      "p6m_gain20": 12.9,
+      "p6m_loss": 32.3,
+      "med6m": 4.6,
+      "worst6m": -18.8,
+      "cagr_pct": 8.4,
+      "by_year": {
+       "2017": -0.0,
+       "2018": -11.2,
+       "2019": 2.1,
+       "2020": 20.3,
+       "2021": 4.6,
+       "2022": -17.3,
+       "2023": 24.0,
+       "2024": 20.9,
+       "2025": 40.9,
+       "2026": 3.3
+      }
+     },
+     "active only, cost 0.5% (stress)": {
+      "total_pct": 16.7,
+      "max_dd_pct": -43.2,
+      "p3m_gain10": 17.0,
+      "p3m_gain20": 3.7,
+      "p3m_loss": 44.8,
+      "med3m": 0.0,
+      "worst3m": -21.3,
+      "p6m_gain10": 24.7,
+      "p6m_gain20": 12.6,
+      "p6m_loss": 41.8,
+      "med6m": 1.4,
+      "worst6m": -28.6,
+      "trades": 214,
+      "win_rate": 42.1,
+      "exits": {
+       "stop": 136,
+       "rotate": 58,
+       "trend": 20
+      },
+      "cagr_pct": 1.7,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -15.5,
+       "2019": -12.6,
+       "2020": 14.9,
+       "2021": -10.1,
+       "2022": -17.8,
+       "2023": 17.2,
+       "2024": 13.3,
+       "2025": 45.9,
+       "2026": -3.9
+      }
+     },
+     "active only, cost 1.6% (CAD->USD FX fee + spread)": {
+      "total_pct": -53.2,
+      "max_dd_pct": -63.9,
+      "p3m_gain10": 11.7,
+      "p3m_gain20": 1.9,
+      "p3m_loss": 53.8,
+      "med3m": -1.0,
+      "worst3m": -25.8,
+      "p6m_gain10": 15.7,
+      "p6m_gain20": 6.4,
+      "p6m_loss": 60.1,
+      "med6m": -2.6,
+      "worst6m": -34.9,
+      "trades": 213,
+      "win_rate": 40.8,
+      "exits": {
+       "stop": 136,
+       "rotate": 57,
+       "trend": 20
+      },
+      "cagr_pct": -8.1,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -19.4,
+       "2019": -21.9,
+       "2020": 4.7,
+       "2021": -22.4,
+       "2022": -20.4,
+       "2023": 3.5,
+       "2024": 0.0,
+       "2025": 32.0,
+       "2026": -15.9
+      }
+     },
+     "active only, without the 15 biggest winners, cost 0.1%": {
+      "total_pct": 72.0,
+      "max_dd_pct": -41.2,
+      "p3m_gain10": 17.4,
+      "p3m_gain20": 5.8,
+      "p3m_loss": 41.0,
+      "med3m": 0.0,
+      "worst3m": -20.6,
+      "p6m_gain10": 28.6,
+      "p6m_gain20": 17.2,
+      "p6m_loss": 39.8,
+      "med6m": 1.9,
+      "worst6m": -27.0,
+      "trades": 206,
+      "win_rate": 40.8,
+      "exits": {
+       "stop": 139,
+       "rotate": 49,
+       "trend": 18
+      },
+      "cagr_pct": 6.2,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -11.9,
+       "2019": 0.5,
+       "2020": 0.4,
+       "2021": -15.6,
+       "2022": -15.8,
+       "2023": 41.3,
+       "2024": 29.4,
+       "2025": 39.1,
+       "2026": 7.1
+      }
+     },
+     "verdict": {
+      "checks": {
+       "beats the equal-weight stock list in most years (2 of 10)": false,
+       "beats SPY in most years (4 of 10)": false,
+       "beats SPY per year (CAGR) without its 15 biggest winners": false,
+       "beats SPY per year (CAGR) at 0.5% cost per trade": false
+      },
+      "passes": false
+     }
     }
    }
   },
@@ -469,7 +1165,7 @@
    "avg_eligible_per_day": 108.1,
    "baselines": {
     "SPY": {
-     "total_pct": 214.3,
+     "total_pct": 214.0,
      "max_dd_pct": -33.7,
      "p3m_gain10": 16.1,
      "p3m_gain20": 0.9,
@@ -492,11 +1188,11 @@
       "2023": 26.2,
       "2024": 24.9,
       "2025": 17.7,
-      "2026": 8.7
+      "2026": 8.6
      }
     },
     "QQQ": {
-     "total_pct": 356.6,
+     "total_pct": 356.3,
      "max_dd_pct": -35.1,
      "p3m_gain10": 27.6,
      "p3m_gain20": 5.9,
@@ -519,11 +1215,11 @@
       "2023": 54.9,
       "2024": 25.6,
       "2025": 20.8,
-      "2026": 10.4
+      "2026": 10.3
      }
     },
     "equal-weight stock list (no costs)": {
-     "total_pct": 255.6,
+     "total_pct": 255.2,
      "max_dd_pct": -29.7,
      "p3m_gain10": 20.3,
      "p3m_gain20": 2.0,
@@ -535,7 +1231,7 @@
      "p6m_loss": 19.1,
      "med6m": 8.4,
      "worst6m": -20.9,
-     "cagr_pct": 15.2,
+     "cagr_pct": 15.1,
      "by_year": {
       "2017": -0.2,
       "2018": -3.2,
@@ -546,31 +1242,31 @@
       "2023": 23.0,
       "2024": 20.5,
       "2025": 16.3,
-      "2026": 14.3
+      "2026": 14.2
      }
     }
    },
    "biggest_winners": {
     "AMD": 4469,
-    "NVDA": 2760,
-    "FTNT": 2147,
-    "PANW": 1935,
-    "STX": 1855,
+    "NVDA": 2752,
+    "FTNT": 2142,
+    "PANW": 1933,
+    "STX": 1864,
     "AVGO": 1851,
-    "MU": 1768,
-    "TSLA": 1762,
-    "LLY": 1675,
-    "DELL": 1630,
-    "PWR": 1607,
+    "MU": 1766,
+    "TSLA": 1759,
+    "LLY": 1674,
+    "DELL": 1628,
+    "PWR": 1606,
     "SHOP": 1597,
-    "AXON": 1507,
-    "ANET": 1463,
-    "KLAC": 1365
+    "AXON": 1500,
+    "ANET": 1462,
+    "KLAC": 1367
    },
    "rules": {
     "Live rules (T3): risk-adj momentum, top 5, hold top 8, max 3 tech+chips": {
      "active only, cost 0.1% (as before)": {
-      "total_pct": 136.7,
+      "total_pct": 136.5,
       "max_dd_pct": -22.0,
       "p3m_gain10": 19.3,
       "p3m_gain20": 3.6,
@@ -589,7 +1285,7 @@
        "stop": 172,
        "trend": 16
       },
-      "cagr_pct": 10.1,
+      "cagr_pct": 10.0,
       "by_year": {
        "2017": 0.0,
        "2018": -5.2,
@@ -600,11 +1296,11 @@
        "2023": -2.2,
        "2024": 3.0,
        "2025": 40.7,
-       "2026": 3.2
+       "2026": 3.1
       }
      },
      "account 30% SPY + 70% active, cost 0.1%": {
-      "total_pct": 163.7,
+      "total_pct": 163.5,
       "max_dd_pct": -18.3,
       "p3m_gain10": 18.5,
       "p3m_gain20": 1.2,
@@ -627,11 +1323,11 @@
        "2023": 5.8,
        "2024": 9.3,
        "2025": 33.6,
-       "2026": 5.1
+       "2026": 5.0
       }
      },
      "active only, cost 0.5% (stress)": {
-      "total_pct": -13.6,
+      "total_pct": -13.7,
       "max_dd_pct": -47.1,
       "p3m_gain10": 13.0,
       "p3m_gain20": 1.6,
@@ -661,7 +1357,7 @@
        "2023": -14.4,
        "2024": -9.7,
        "2025": 26.6,
-       "2026": -10.9
+       "2026": -11.0
       }
      },
      "active only, cost 1.6% (CAD->USD FX fee + spread)": {
@@ -695,11 +1391,11 @@
        "2023": -40.9,
        "2024": -37.5,
        "2025": -5.3,
-       "2026": -40.6
+       "2026": -40.7
       }
      },
      "active only, without the 15 biggest winners, cost 0.1%": {
-      "total_pct": 91.6,
+      "total_pct": 91.4,
       "max_dd_pct": -26.2,
       "p3m_gain10": 14.5,
       "p3m_gain20": 2.2,
@@ -744,7 +1440,7 @@
     },
     "Old style: top 3, rank-only exits, equal weight": {
      "active only, cost 0.1% (as before)": {
-      "total_pct": 625.2,
+      "total_pct": 624.5,
       "max_dd_pct": -41.8,
       "p3m_gain10": 33.5,
       "p3m_gain20": 23.7,
@@ -761,7 +1457,7 @@
       "exits": {
        "rotate": 369
       },
-      "cagr_pct": 24.7,
+      "cagr_pct": 24.6,
       "by_year": {
        "2017": 0.0,
        "2018": -4.0,
@@ -772,11 +1468,11 @@
        "2023": 38.4,
        "2024": -1.8,
        "2025": 88.2,
-       "2026": 64.5
+       "2026": 64.3
       }
      },
      "account 30% SPY + 70% active, cost 0.1%": {
-      "total_pct": 504.8,
+      "total_pct": 504.3,
       "max_dd_pct": -33.8,
       "p3m_gain10": 31.7,
       "p3m_gain20": 19.0,
@@ -788,7 +1484,7 @@
       "p6m_loss": 28.1,
       "med6m": 7.7,
       "worst6m": -32.7,
-      "cagr_pct": 22.2,
+      "cagr_pct": 22.1,
       "by_year": {
        "2017": -0.0,
        "2018": -4.0,
@@ -799,11 +1495,11 @@
        "2023": 35.8,
        "2024": 6.1,
        "2025": 64.6,
-       "2026": 50.0
+       "2026": 49.9
       }
      },
      "active only, cost 0.5% (stress)": {
-      "total_pct": 186.7,
+      "total_pct": 186.4,
       "max_dd_pct": -46.1,
       "p3m_gain10": 30.2,
       "p3m_gain20": 21.3,
@@ -831,7 +1527,7 @@
        "2023": 24.2,
        "2024": -14.9,
        "2025": 76.0,
-       "2026": 51.4
+       "2026": 51.3
       }
      },
      "active only, cost 1.6% (CAD->USD FX fee + spread)": {
@@ -863,11 +1559,11 @@
        "2023": -7.9,
        "2024": -42.5,
        "2025": 46.7,
-       "2026": 22.0
+       "2026": 21.9
       }
      },
      "active only, without the 15 biggest winners, cost 0.1%": {
-      "total_pct": 240.4,
+      "total_pct": 240.1,
       "max_dd_pct": -36.8,
       "p3m_gain10": 27.9,
       "p3m_gain20": 14.2,
@@ -895,7 +1591,7 @@
        "2023": 6.8,
        "2024": 4.5,
        "2025": 72.9,
-       "2026": 53.6
+       "2026": 53.5
       }
      },
      "verdict": {
@@ -903,6 +1599,702 @@
        "beats the equal-weight stock list in most years (6 of 10)": true,
        "beats SPY in most years (7 of 10)": true,
        "beats SPY per year (CAGR) without its 15 biggest winners": true,
+       "beats SPY per year (CAGR) at 0.5% cost per trade": false
+      },
+      "passes": false
+     }
+    },
+    "V1 12-1 momentum (skip last month), weekly review": {
+     "active only, cost 0.1% (as before)": {
+      "total_pct": 59.1,
+      "max_dd_pct": -39.6,
+      "p3m_gain10": 18.9,
+      "p3m_gain20": 7.1,
+      "p3m_loss": 44.4,
+      "med3m": 0.9,
+      "worst3m": -25.7,
+      "p6m_gain10": 32.3,
+      "p6m_gain20": 16.7,
+      "p6m_loss": 40.1,
+      "med6m": 2.6,
+      "worst6m": -36.5,
+      "trades": 602,
+      "win_rate": 45.5,
+      "exits": {
+       "rotate": 259,
+       "stop": 183,
+       "trend": 160
+      },
+      "cagr_pct": 5.3,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -13.4,
+       "2019": 5.5,
+       "2020": 33.2,
+       "2021": -8.2,
+       "2022": -7.0,
+       "2023": 1.3,
+       "2024": 43.1,
+       "2025": 12.9,
+       "2026": -6.4
+      }
+     },
+     "account 30% SPY + 70% active, cost 0.1%": {
+      "total_pct": 103.6,
+      "max_dd_pct": -30.8,
+      "p3m_gain10": 18.3,
+      "p3m_gain20": 5.3,
+      "p3m_loss": 43.7,
+      "med3m": 1.3,
+      "worst3m": -19.5,
+      "p6m_gain10": 31.8,
+      "p6m_gain20": 15.4,
+      "p6m_loss": 35.0,
+      "med6m": 4.5,
+      "worst6m": -27.7,
+      "cagr_pct": 8.2,
+      "by_year": {
+       "2017": -0.0,
+       "2018": -10.8,
+       "2019": 12.9,
+       "2020": 29.5,
+       "2021": 2.2,
+       "2022": -10.2,
+       "2023": 8.6,
+       "2024": 37.8,
+       "2025": 14.8,
+       "2026": -1.0
+      }
+     },
+     "active only, cost 0.5% (stress)": {
+      "total_pct": -37.1,
+      "max_dd_pct": -51.2,
+      "p3m_gain10": 14.1,
+      "p3m_gain20": 6.1,
+      "p3m_loss": 53.8,
+      "med3m": -0.7,
+      "worst3m": -28.0,
+      "p6m_gain10": 23.9,
+      "p6m_gain20": 11.2,
+      "p6m_loss": 58.7,
+      "med6m": -1.7,
+      "worst6m": -41.8,
+      "trades": 602,
+      "win_rate": 43.9,
+      "exits": {
+       "rotate": 259,
+       "stop": 183,
+       "trend": 160
+      },
+      "cagr_pct": -5.0,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -22.9,
+       "2019": -2.6,
+       "2020": 22.7,
+       "2021": -19.8,
+       "2022": -11.2,
+       "2023": -10.4,
+       "2024": 27.1,
+       "2025": 2.9,
+       "2026": -18.3
+      }
+     },
+     "active only, cost 1.6% (CAD->USD FX fee + spread)": {
+      "total_pct": -95.1,
+      "max_dd_pct": -95.4,
+      "p3m_gain10": 8.1,
+      "p3m_gain20": 2.2,
+      "p3m_loss": 75.8,
+      "med3m": -6.5,
+      "worst3m": -36.0,
+      "p6m_gain10": 5.1,
+      "p6m_gain20": 1.3,
+      "p6m_loss": 81.7,
+      "med6m": -13.2,
+      "worst6m": -54.1,
+      "trades": 602,
+      "win_rate": 38.2,
+      "exits": {
+       "rotate": 259,
+       "stop": 183,
+       "trend": 160
+      },
+      "cagr_pct": -28.5,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -43.7,
+       "2019": -21.8,
+       "2020": -2.1,
+       "2021": -44.5,
+       "2022": -21.8,
+       "2023": -36.1,
+       "2024": -8.4,
+       "2025": -20.4,
+       "2026": -43.8
+      }
+     },
+     "active only, without the 15 biggest winners, cost 0.1%": {
+      "total_pct": 42.3,
+      "max_dd_pct": -41.3,
+      "p3m_gain10": 15.9,
+      "p3m_gain20": 5.0,
+      "p3m_loss": 44.6,
+      "med3m": 0.4,
+      "worst3m": -19.5,
+      "p6m_gain10": 30.2,
+      "p6m_gain20": 9.4,
+      "p6m_loss": 39.7,
+      "med6m": 4.0,
+      "worst6m": -24.8,
+      "trades": 595,
+      "win_rate": 44.4,
+      "exits": {
+       "rotate": 255,
+       "stop": 172,
+       "trend": 168
+      },
+      "cagr_pct": 4.0,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -8.2,
+       "2019": 18.3,
+       "2020": 26.6,
+       "2021": -10.6,
+       "2022": -10.5,
+       "2023": -2.8,
+       "2024": 21.0,
+       "2025": 11.6,
+       "2026": -1.5
+      }
+     },
+     "verdict": {
+      "checks": {
+       "beats the equal-weight stock list in most years (3 of 10)": false,
+       "beats SPY in most years (4 of 10)": false,
+       "beats SPY per year (CAGR) without its 15 biggest winners": false,
+       "beats SPY per year (CAGR) at 0.5% cost per trade": false
+      },
+      "passes": false
+     }
+    },
+    "V2 residual momentum (vs the S&P 500), weekly review": {
+     "active only, cost 0.1% (as before)": {
+      "total_pct": 148.9,
+      "max_dd_pct": -48.1,
+      "p3m_gain10": 19.1,
+      "p3m_gain20": 8.5,
+      "p3m_loss": 35.9,
+      "med3m": 1.8,
+      "worst3m": -21.6,
+      "p6m_gain10": 36.2,
+      "p6m_gain20": 21.1,
+      "p6m_loss": 39.6,
+      "med6m": 3.8,
+      "worst6m": -24.8,
+      "trades": 527,
+      "win_rate": 45.9,
+      "exits": {
+       "rotate": 191,
+       "trend": 188,
+       "stop": 148
+      },
+      "cagr_pct": 10.7,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -15.9,
+       "2019": 9.7,
+       "2020": 57.4,
+       "2021": -20.9,
+       "2022": -14.3,
+       "2023": -3.1,
+       "2024": 38.7,
+       "2025": 25.5,
+       "2026": 49.7
+      }
+     },
+     "account 30% SPY + 70% active, cost 0.1%": {
+      "total_pct": 178.3,
+      "max_dd_pct": -34.3,
+      "p3m_gain10": 18.2,
+      "p3m_gain20": 5.0,
+      "p3m_loss": 39.1,
+      "med3m": 2.4,
+      "worst3m": -20.1,
+      "p6m_gain10": 36.1,
+      "p6m_gain20": 18.2,
+      "p6m_loss": 34.2,
+      "med6m": 4.7,
+      "worst6m": -14.9,
+      "cagr_pct": 12.1,
+      "by_year": {
+       "2017": -0.0,
+       "2018": -12.5,
+       "2019": 15.9,
+       "2020": 46.7,
+       "2021": -7.8,
+       "2022": -15.3,
+       "2023": 5.2,
+       "2024": 34.6,
+       "2025": 23.4,
+       "2026": 37.1
+      }
+     },
+     "active only, cost 0.5% (stress)": {
+      "total_pct": 11.8,
+      "max_dd_pct": -61.0,
+      "p3m_gain10": 14.5,
+      "p3m_gain20": 6.6,
+      "p3m_loss": 44.2,
+      "med3m": 0.0,
+      "worst3m": -24.3,
+      "p6m_gain10": 27.6,
+      "p6m_gain20": 17.0,
+      "p6m_loss": 49.2,
+      "med6m": 0.0,
+      "worst6m": -30.7,
+      "trades": 527,
+      "win_rate": 45.2,
+      "exits": {
+       "rotate": 191,
+       "trend": 188,
+       "stop": 148
+      },
+      "cagr_pct": 1.2,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -19.9,
+       "2019": 0.4,
+       "2020": 45.6,
+       "2021": -31.4,
+       "2022": -18.0,
+       "2023": -14.0,
+       "2024": 28.4,
+       "2025": 14.8,
+       "2026": 33.7
+      }
+     },
+     "active only, cost 1.6% (CAD->USD FX fee + spread)": {
+      "total_pct": -87.6,
+      "max_dd_pct": -88.3,
+      "p3m_gain10": 9.8,
+      "p3m_gain20": 3.3,
+      "p3m_loss": 67.0,
+      "med3m": -4.7,
+      "worst3m": -32.6,
+      "p6m_gain10": 13.4,
+      "p6m_gain20": 6.7,
+      "p6m_loss": 73.0,
+      "med6m": -10.0,
+      "worst6m": -44.5,
+      "trades": 527,
+      "win_rate": 38.1,
+      "exits": {
+       "rotate": 191,
+       "trend": 188,
+       "stop": 148
+      },
+      "cagr_pct": -20.7,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -29.9,
+       "2019": -21.0,
+       "2020": 17.4,
+       "2021": -53.6,
+       "2022": -27.6,
+       "2023": -38.0,
+       "2024": 3.9,
+       "2025": -10.1,
+       "2026": -1.9
+      }
+     },
+     "active only, without the 15 biggest winners, cost 0.1%": {
+      "total_pct": 37.1,
+      "max_dd_pct": -51.1,
+      "p3m_gain10": 15.2,
+      "p3m_gain20": 3.5,
+      "p3m_loss": 40.6,
+      "med3m": 0.4,
+      "worst3m": -21.2,
+      "p6m_gain10": 26.9,
+      "p6m_gain20": 11.3,
+      "p6m_loss": 45.5,
+      "med6m": 0.9,
+      "worst6m": -24.6,
+      "trades": 533,
+      "win_rate": 44.7,
+      "exits": {
+       "trend": 206,
+       "rotate": 175,
+       "stop": 152
+      },
+      "cagr_pct": 3.6,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -15.5,
+       "2019": 8.2,
+       "2020": 23.4,
+       "2021": -16.5,
+       "2022": -18.9,
+       "2023": -9.2,
+       "2024": 12.9,
+       "2025": 28.9,
+       "2026": 35.8
+      }
+     },
+     "verdict": {
+      "checks": {
+       "beats the equal-weight stock list in most years (5 of 10)": false,
+       "beats SPY in most years (6 of 10)": true,
+       "beats SPY per year (CAGR) without its 15 biggest winners": false,
+       "beats SPY per year (CAGR) at 0.5% cost per trade": false
+      },
+      "passes": false
+     }
+    },
+    "V3 12-1 momentum, review every 4 weeks, hold top 10": {
+     "active only, cost 0.1% (as before)": {
+      "total_pct": 117.7,
+      "max_dd_pct": -28.9,
+      "p3m_gain10": 20.1,
+      "p3m_gain20": 6.0,
+      "p3m_loss": 41.5,
+      "med3m": 0.4,
+      "worst3m": -22.3,
+      "p6m_gain10": 31.9,
+      "p6m_gain20": 14.4,
+      "p6m_loss": 37.8,
+      "med6m": 3.3,
+      "worst6m": -22.5,
+      "trades": 250,
+      "win_rate": 44.0,
+      "exits": {
+       "stop": 159,
+       "rotate": 72,
+       "trend": 19
+      },
+      "cagr_pct": 9.0,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -7.7,
+       "2019": 14.4,
+       "2020": 12.7,
+       "2021": -6.2,
+       "2022": -7.3,
+       "2023": 0.6,
+       "2024": 51.3,
+       "2025": 19.6,
+       "2026": 15.6
+      }
+     },
+     "account 30% SPY + 70% active, cost 0.1%": {
+      "total_pct": 152.7,
+      "max_dd_pct": -20.4,
+      "p3m_gain10": 17.8,
+      "p3m_gain20": 2.1,
+      "p3m_loss": 36.4,
+      "med3m": 2.2,
+      "worst3m": -17.3,
+      "p6m_gain10": 35.7,
+      "p6m_gain20": 11.4,
+      "p6m_loss": 29.1,
+      "med6m": 4.8,
+      "worst6m": -16.5,
+      "cagr_pct": 10.9,
+      "by_year": {
+       "2017": -0.0,
+       "2018": -6.8,
+       "2019": 19.4,
+       "2020": 15.7,
+       "2021": 3.5,
+       "2022": -10.6,
+       "2023": 8.1,
+       "2024": 43.3,
+       "2025": 19.8,
+       "2026": 14.4
+      }
+     },
+     "active only, cost 0.5% (stress)": {
+      "total_pct": 47.7,
+      "max_dd_pct": -34.2,
+      "p3m_gain10": 17.7,
+      "p3m_gain20": 4.6,
+      "p3m_loss": 47.5,
+      "med3m": 0.0,
+      "worst3m": -23.4,
+      "p6m_gain10": 25.9,
+      "p6m_gain20": 12.1,
+      "p6m_loss": 44.2,
+      "med6m": 1.1,
+      "worst6m": -24.6,
+      "trades": 250,
+      "win_rate": 43.2,
+      "exits": {
+       "stop": 159,
+       "rotate": 72,
+       "trend": 19
+      },
+      "cagr_pct": 4.4,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -12.4,
+       "2019": 10.3,
+       "2020": 8.7,
+       "2021": -10.9,
+       "2022": -8.4,
+       "2023": -4.5,
+       "2024": 42.8,
+       "2025": 15.1,
+       "2026": 9.9
+      }
+     },
+     "active only, cost 1.6% (CAD->USD FX fee + spread)": {
+      "total_pct": -49.4,
+      "max_dd_pct": -62.1,
+      "p3m_gain10": 11.9,
+      "p3m_gain20": 1.8,
+      "p3m_loss": 60.0,
+      "med3m": -2.4,
+      "worst3m": -26.3,
+      "p6m_gain10": 14.6,
+      "p6m_gain20": 6.5,
+      "p6m_loss": 62.8,
+      "med6m": -4.0,
+      "worst6m": -30.0,
+      "trades": 250,
+      "win_rate": 40.8,
+      "exits": {
+       "stop": 159,
+       "rotate": 72,
+       "trend": 19
+      },
+      "cagr_pct": -7.3,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -24.0,
+       "2019": -0.4,
+       "2020": -1.7,
+       "2021": -22.8,
+       "2022": -11.4,
+       "2023": -17.3,
+       "2024": 21.6,
+       "2025": 3.6,
+       "2026": -4.6
+      }
+     },
+     "active only, without the 15 biggest winners, cost 0.1%": {
+      "total_pct": 53.3,
+      "max_dd_pct": -28.8,
+      "p3m_gain10": 15.0,
+      "p3m_gain20": 2.5,
+      "p3m_loss": 42.4,
+      "med3m": 0.2,
+      "worst3m": -19.5,
+      "p6m_gain10": 25.5,
+      "p6m_gain20": 10.2,
+      "p6m_loss": 43.0,
+      "med6m": 1.2,
+      "worst6m": -28.5,
+      "trades": 253,
+      "win_rate": 42.3,
+      "exits": {
+       "stop": 156,
+       "rotate": 82,
+       "trend": 15
+      },
+      "cagr_pct": 4.9,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -7.2,
+       "2019": 15.0,
+       "2020": 3.6,
+       "2021": -10.7,
+       "2022": -6.4,
+       "2023": 0.4,
+       "2024": 43.3,
+       "2025": 18.7,
+       "2026": -2.7
+      }
+     },
+     "verdict": {
+      "checks": {
+       "beats the equal-weight stock list in most years (5 of 10)": false,
+       "beats SPY in most years (5 of 10)": false,
+       "beats SPY per year (CAGR) without its 15 biggest winners": false,
+       "beats SPY per year (CAGR) at 0.5% cost per trade": false
+      },
+      "passes": false
+     }
+    },
+    "V4 residual momentum, review every 4 weeks, hold top 10": {
+     "active only, cost 0.1% (as before)": {
+      "total_pct": 16.0,
+      "max_dd_pct": -42.9,
+      "p3m_gain10": 11.2,
+      "p3m_gain20": 1.6,
+      "p3m_loss": 40.9,
+      "med3m": 0.0,
+      "worst3m": -18.0,
+      "p6m_gain10": 20.6,
+      "p6m_gain20": 7.1,
+      "p6m_loss": 45.5,
+      "med6m": 0.1,
+      "worst6m": -20.2,
+      "trades": 215,
+      "win_rate": 40.9,
+      "exits": {
+       "stop": 131,
+       "rotate": 61,
+       "trend": 23
+      },
+      "cagr_pct": 1.7,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -12.6,
+       "2019": 4.2,
+       "2020": 20.6,
+       "2021": -14.7,
+       "2022": -13.5,
+       "2023": -12.4,
+       "2024": 27.4,
+       "2025": 15.7,
+       "2026": 10.9
+      }
+     },
+     "account 30% SPY + 70% active, cost 0.1%": {
+      "total_pct": 61.6,
+      "max_dd_pct": -28.8,
+      "p3m_gain10": 10.0,
+      "p3m_gain20": 0.6,
+      "p3m_loss": 38.9,
+      "med3m": 1.6,
+      "worst3m": -16.7,
+      "p6m_gain10": 25.5,
+      "p6m_gain20": 5.1,
+      "p6m_loss": 37.9,
+      "med6m": 1.9,
+      "worst6m": -16.4,
+      "cagr_pct": 5.5,
+      "by_year": {
+       "2017": -0.0,
+       "2018": -10.2,
+       "2019": 11.9,
+       "2020": 21.5,
+       "2021": -3.0,
+       "2022": -14.8,
+       "2023": -1.8,
+       "2024": 26.8,
+       "2025": 16.5,
+       "2026": 10.5
+      }
+     },
+     "active only, cost 0.5% (stress)": {
+      "total_pct": -16.8,
+      "max_dd_pct": -48.9,
+      "p3m_gain10": 9.8,
+      "p3m_gain20": 1.2,
+      "p3m_loss": 47.3,
+      "med3m": 0.0,
+      "worst3m": -19.7,
+      "p6m_gain10": 16.1,
+      "p6m_gain20": 4.9,
+      "p6m_loss": 50.8,
+      "med6m": -0.4,
+      "worst6m": -23.1,
+      "trades": 214,
+      "win_rate": 39.7,
+      "exits": {
+       "stop": 131,
+       "rotate": 61,
+       "trend": 22
+      },
+      "cagr_pct": -2.0,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -14.1,
+       "2019": 0.4,
+       "2020": 16.6,
+       "2021": -19.3,
+       "2022": -14.5,
+       "2023": -16.3,
+       "2024": 21.5,
+       "2025": 11.6,
+       "2026": 5.6
+      }
+     },
+     "active only, cost 1.6% (CAD->USD FX fee + spread)": {
+      "total_pct": -66.8,
+      "max_dd_pct": -69.6,
+      "p3m_gain10": 6.3,
+      "p3m_gain20": 0.5,
+      "p3m_loss": 61.2,
+      "med3m": -2.3,
+      "worst3m": -24.1,
+      "p6m_gain10": 7.4,
+      "p6m_gain20": 0.7,
+      "p6m_loss": 69.4,
+      "med6m": -5.2,
+      "worst6m": -30.5,
+      "trades": 214,
+      "win_rate": 36.4,
+      "exits": {
+       "stop": 131,
+       "rotate": 61,
+       "trend": 22
+      },
+      "cagr_pct": -11.5,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -18.0,
+       "2019": -9.3,
+       "2020": 6.2,
+       "2021": -30.7,
+       "2022": -17.3,
+       "2023": -26.2,
+       "2024": 6.5,
+       "2025": 1.2,
+       "2026": -7.7
+      }
+     },
+     "active only, without the 15 biggest winners, cost 0.1%": {
+      "total_pct": 4.1,
+      "max_dd_pct": -42.4,
+      "p3m_gain10": 8.0,
+      "p3m_gain20": 0.9,
+      "p3m_loss": 45.1,
+      "med3m": 0.0,
+      "worst3m": -17.1,
+      "p6m_gain10": 16.0,
+      "p6m_gain20": 5.0,
+      "p6m_loss": 47.7,
+      "med6m": 0.0,
+      "worst6m": -18.6,
+      "trades": 210,
+      "win_rate": 40.5,
+      "exits": {
+       "stop": 136,
+       "rotate": 57,
+       "trend": 17
+      },
+      "cagr_pct": 0.4,
+      "by_year": {
+       "2017": 0.0,
+       "2018": -12.6,
+       "2019": 4.9,
+       "2020": 4.3,
+       "2021": -13.9,
+       "2022": -12.7,
+       "2023": -9.2,
+       "2024": 20.1,
+       "2025": 15.8,
+       "2026": 14.6
+      }
+     },
+     "verdict": {
+      "checks": {
+       "beats the equal-weight stock list in most years (2 of 10)": false,
+       "beats SPY in most years (5 of 10)": false,
+       "beats SPY per year (CAGR) without its 15 biggest winners": false,
        "beats SPY per year (CAGR) at 0.5% cost per trade": false
       },
       "passes": false
