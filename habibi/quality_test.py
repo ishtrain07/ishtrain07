@@ -165,8 +165,10 @@ def quoted_price(adj_close, splits, d):
 
 
 # ------------------------------------------------------------------ simulation
-def simulate(feats, funds, eligible, dates, variant, cost, splits):
-    held_months = {}
+def simulate(feats, funds, eligible, dates, variant, cost, splits, trim=None, max_months=None):
+    """trim: at each monthly review, cut any holding above this share of the account back to 1/SLOTS.
+    max_months: sell a holding after this many monthly reviews, and don't rebuy it for 12 months."""
+    held_months, pnl, cooldown = {}, {}, {}
     cash, hold, curve, trades, pending = 1.0, {}, [], [], None
     month_ends = {d for d, nxt in zip(dates[:-1], dates[1:]) if d.month != nxt.month}
 
@@ -180,6 +182,7 @@ def simulate(feats, funds, eligible, dates, variant, cost, splits):
         sh = h["sh"] * frac
         cash += sh * price * (1 - cost)
         h["realized"] += sh * price * (1 - cost) - sh * h["entry"]
+        pnl[t] = pnl.get(t, 0.0) + sh * price * (1 - cost) - sh * h["entry"]
         h["sh"] -= sh
         if frac >= 1:
             trades.append({"t": t, "ret": h["realized"] / (h["sh0"] * h["entry"]), "why": why})
@@ -190,6 +193,9 @@ def simulate(feats, funds, eligible, dates, variant, cost, splits):
             for t, why in pending["sell"].items():
                 if t in hold:
                     sell(t, px(t, d, "Open"), why)
+            for t, frac in pending.get("trim", {}).items():
+                if t in hold:
+                    sell(t, px(t, d, "Open"), "trim", frac)
             eq = cash + sum(h["sh"] * px(t, d, "Open") for t, h in hold.items())
             for t in pending["buy"]:
                 if t in hold or len(hold) >= SLOTS:
@@ -200,7 +206,7 @@ def simulate(feats, funds, eligible, dates, variant, cost, splits):
                 o = px(t, d, "Open")
                 cash -= amt
                 hold[t] = {"sh": amt * (1 - cost) / o, "sh0": amt * (1 - cost) / o, "entry": o,
-                           "half": False, "realized": 0.0, "d0": d}
+                           "half": False, "realized": 0.0, "d0": d, "m": 0}
             pending = None
         for t in list(hold):            # daily: disaster stop and half profit-take on the close
             h, c = hold[t], px(t, d)
@@ -214,7 +220,7 @@ def simulate(feats, funds, eligible, dates, variant, cost, splits):
             continue
         el = eligible.loc[d]
         cand, sells = [], {}
-        for t in [t for t in el.index if el[t]]:
+        for t in [t for t in el.index if el[t] and cooldown.get(t, d) <= d]:
             f = feats[t]
             c = float(f.Close.loc[d])
             hi = float(f.Close.loc[:d].tail(252).max())
@@ -232,6 +238,11 @@ def simulate(feats, funds, eligible, dates, variant, cost, splits):
                 cand.append((off, t))
         for t in hold:                   # monthly: exits
             held_months[t] = held_months.get(t, 0) + 1
+            hold[t]["m"] += 1
+            if max_months and hold[t]["m"] >= max_months:
+                sells[t] = "time limit"
+                cooldown[t] = d + pd.Timedelta(days=365)
+                continue
             c = px(t, d)
             m = metrics_on(funds[t], d, quoted_price(c, splits.get(t, pd.Series(dtype=float)), d)) if t in funds else None
             if variant in ("Q0", "Q1") and quality_broken(m):
@@ -247,9 +258,20 @@ def simulate(feats, funds, eligible, dates, variant, cost, splits):
             top = set(ranked[:SLOTS])
             sells.update({t: "rotate" for t in hold if t not in top and t not in sells})
         free = SLOTS - (len(hold) - len(sells))
-        pending = {"sell": sells, "buy": [t for t in ranked if t not in hold][:max(free, 0)]}
+        trims = {}
+        if trim:
+            eq_now = cash + sum(h["sh"] * px(t, d) for t, h in hold.items())
+            for t, h in hold.items():
+                w = h["sh"] * px(t, d) / eq_now
+                if t not in sells and w > trim:
+                    trims[t] = 1 - (1 / SLOTS) / w
+        pending = {"sell": sells, "trim": trims, "buy": [t for t in ranked if t not in hold][:max(free, 0)]}
     eq = pd.Series([e for _, e in curve], index=[d for d, _ in curve])
     eq.attrs["held_months"] = dict(sorted(held_months.items(), key=lambda kv: -kv[1])[:15])
+    last = dates[-1]
+    for t, h in hold.items():           # open positions: count their gain so far
+        pnl[t] = pnl.get(t, 0.0) + h["sh"] * (px(t, last) - h["entry"])
+    eq.attrs["pnl"] = pnl
     return eq, trades
 
 
@@ -271,6 +293,55 @@ def summarize(eq, trades=None):
     out = stats(eq, trades)
     out["cagr_pct"] = cagr(eq)
     out["by_year"] = yearly(eq)
+    return out
+
+
+def _contrib(eq):
+    """Gain or loss per stock, in % of the starting account, biggest first."""
+    p = eq.attrs["pnl"]
+    return {t: round(v * 100, 1) for t, v in sorted(p.items(), key=lambda kv: -abs(kv[1]))[:20]}
+
+
+def q2_stress(feats, funds, elig, dates, splits, winners, ew, spy_s):
+    """Follow-up checks on Q2 (quality only), all at 0.5% cost, decided before the run."""
+    from .fair_test import equal_weight_curve
+    c = 0.005
+
+    def without(names):
+        return elig.drop(columns=[n for n in names if n in elig.columns]).reindex(columns=elig.columns, fill_value=False)
+
+    def run(el=elig, ds=dates, **kw):
+        eq, tr = simulate(feats, funds, el, ds, "Q2", c, splits, **kw)
+        out = summarize(eq, tr)
+        out["contribution_pct_of_start"] = _contrib(eq)
+        out["most_held_months"] = eq.attrs["held_months"]
+        return out
+
+    base = run()
+    held_winners = {t: base["contribution_pct_of_start"].get(t) for t in winners
+                    if t in base["most_held_months"] or t in base["contribution_pct_of_start"]}
+    mid = dates[len(dates) // 2]
+    halves = {}
+    for name, ds in (("first half", [d for d in dates if d <= mid]), ("second half", [d for d in dates if d > mid])):
+        halves[name] = {"period": [str(ds[0].date()), str(ds[-1].date())], "Q2": run(ds=ds),
+                        "SPY": summarize(feats["SPY"].Close.reindex(ds).ffill()),
+                        "equal-weight stock list": summarize(equal_weight_curve(feats, elig, ds))}
+    out = {"note": "Every row at 0.5% cost per trade (the headline 'without winners' check used 0.1%).",
+           "biggest_winners_in_pool": winners,
+           "Q2 base": base,
+           "which of the 15 biggest winners Q2 held, and their gain/loss (% of start)": held_winners,
+           "Q2 without the 15 biggest winners": run(el=without(winners)),
+           "Q2 without LRCX": run(el=without(["LRCX"])),
+           "Q2 without LRCX and the 15 biggest winners": run(el=without(winners + ["LRCX"])),
+           "halves (each starts fresh)": halves,
+           "Q2 + trim any holding above 30% back to 20%": run(trim=0.30),
+           "Q2 + trim, without the 15 biggest winners": run(el=without(winners), trim=0.30),
+           "Q2 + hold any stock at most 24 months (then 12 months off)": run(max_months=24),
+           "Q2 + 24-month limit, without the 15 biggest winners": run(el=without(winners), max_months=24),
+           "SPY": spy_s, "equal-weight stock list": ew}
+    for k, v in out.items():
+        if isinstance(v, dict) and "cagr_pct" in v:
+            print(k, v["cagr_pct"], v["max_dd_pct"], flush=True)
     return out
 
 
@@ -314,6 +385,7 @@ def main():
         res["variants"][v] = row
         print(v, "CAGR", row["cost 0.1%"]["cagr_pct"], "at 0.5%", row["cost 0.5% (stress)"]["cagr_pct"],
               "| SPY", spy_s["cagr_pct"], "EW", ew["cagr_pct"], "| pass", row["verdict"]["passes"], flush=True)
+    res["q2_stress"] = q2_stress(feats, funds, elig, dates, splits, winners, ew, spy_s)
     OUT.mkdir(exist_ok=True)
     (OUT / "quality_test.json").write_text(json.dumps(res, indent=1, default=str))
 
