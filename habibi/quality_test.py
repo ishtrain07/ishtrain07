@@ -17,7 +17,8 @@ up to 5 names at 20% each, unused slots stay in cash):
      rules. Tells us whether the quality filter adds anything.
 
 Stock list: the same rule-based pool as fair_test.py (150 most-traded large caps on each date).
-Limits: annual reports only (figures can be up to ~15 months old); P/E is trailing, not forward;
+Prices used for P/E are put back to how they were quoted at the time (later stock splits undone), since
+filings report the share count of their own date. Limits: annual reports only (figures can be up to ~15 months old); P/E is trailing, not forward;
 the pool is today's companies (survivorship); banks and insurers often lack comparable revenue tags.
 
   python -m habibi.quality_test        # writes habibi/output/quality_test.json
@@ -106,7 +107,12 @@ def known_on(series, d):
 
 
 def metrics_on(f, d, price):
-    """Point-in-time metrics for one company on date d, or None if not enough filed data."""
+    """Point-in-time metrics for one company on date d, or None if not enough filed data.
+
+    price must be the price as quoted on d (NOT adjusted for later stock splits), because the share
+    count comes from filings made at the time. Mixing a split-adjusted price with a pre-split share
+    count makes every company that later split look far cheaper than it was (a look-ahead bias).
+    """
     rev, ni, assets = known_on(f["rev"], d), known_on(f["ni"], d), known_on(f["assets"], d)
     sh = [v for filed, _, v in f["shares"] if filed <= d]
     if len(rev) < 2 or not ni or not assets or not sh:
@@ -133,8 +139,34 @@ def quality_broken(m):
     return m is not None and (m["growth"] < -0.05 or m["ni"] <= 0)
 
 
+# ------------------------------------------------------------------ prices as quoted at the time
+def split_factors(tickers):
+    """{ticker: Series of cumulative split ratio AFTER each date}: quoted price = adjusted price x factor."""
+    import yfinance as yf
+    out = {}
+    for t in tickers:
+        try:
+            sp = yf.Ticker(t).splits
+        except Exception as e:
+            print("splits failed", t, e)
+            sp = None
+        if sp is None or not len(sp):
+            out[t] = pd.Series(dtype=float)
+            continue
+        sp.index = pd.to_datetime(sp.index).tz_localize(None).normalize()
+        out[t] = sp[sp > 0].astype(float)
+    return out
+
+
+def quoted_price(adj_close, splits, d):
+    """Price as quoted on d: undo the splits that happened after d (dividend adjustment is left in)."""
+    later = splits[splits.index > d] if len(splits) else splits
+    return float(adj_close) * (float(np.prod(later.values)) if len(later) else 1.0)
+
+
 # ------------------------------------------------------------------ simulation
-def simulate(feats, funds, eligible, dates, variant, cost):
+def simulate(feats, funds, eligible, dates, variant, cost, splits):
+    held_months = {}
     cash, hold, curve, trades, pending = 1.0, {}, [], [], None
     month_ends = {d for d, nxt in zip(dates[:-1], dates[1:]) if d.month != nxt.month}
 
@@ -187,7 +219,7 @@ def simulate(feats, funds, eligible, dates, variant, cost):
             c = float(f.Close.loc[d])
             hi = float(f.Close.loc[:d].tail(252).max())
             off = c / hi - 1
-            m = metrics_on(funds[t], d, c) if t in funds else None
+            m = metrics_on(funds[t], d, quoted_price(c, splits.get(t, pd.Series(dtype=float)), d)) if t in funds else None
             if variant == "Q3":
                 if off <= -0.20:
                     cand.append((off, t))
@@ -199,8 +231,9 @@ def simulate(feats, funds, eligible, dates, variant, cost):
             elif off <= -0.20 and (variant == "Q0" or c > float(f.sma50.loc[d])):
                 cand.append((off, t))
         for t in hold:                   # monthly: exits
+            held_months[t] = held_months.get(t, 0) + 1
             c = px(t, d)
-            m = metrics_on(funds[t], d, c) if t in funds else None
+            m = metrics_on(funds[t], d, quoted_price(c, splits.get(t, pd.Series(dtype=float)), d)) if t in funds else None
             if variant in ("Q0", "Q1") and quality_broken(m):
                 sells[t] = "quality broke"
             elif variant == "Q2" and not passes_quality(m):
@@ -215,7 +248,9 @@ def simulate(feats, funds, eligible, dates, variant, cost):
             sells.update({t: "rotate" for t in hold if t not in top and t not in sells})
         free = SLOTS - (len(hold) - len(sells))
         pending = {"sell": sells, "buy": [t for t in ranked if t not in hold][:max(free, 0)]}
-    return pd.Series([e for _, e in curve], index=[d for d, _ in curve]), trades
+    eq = pd.Series([e for _, e in curve], index=[d for d, _ in curve])
+    eq.attrs["held_months"] = dict(sorted(held_months.items(), key=lambda kv: -kv[1])[:15])
+    return eq, trades
 
 
 def eligibility(feats, stocks, idx):
@@ -245,6 +280,10 @@ def main():
     feats = {t: add_features(df) for t, df in prices.items()}
     stocks = [t for t in stocks if t in feats]
     funds, missing_sec = fundamentals(stocks)
+    splits = split_factors(stocks)
+    n_split = sum(1 for x in splits.values() if len(x))
+    if n_split < 10:  # AAPL, NVDA, TSLA, AMZN, GOOGL, AVGO, WMT, CMG... all split in this window
+        raise SystemExit(f"only {n_split} companies with split history: split data missing, P/E would be biased")
     idx = feats["SPY"].index
     elig = eligibility(feats, stocks, idx)
     dates = list(idx[MIN_HISTORY:])
@@ -258,15 +297,17 @@ def main():
     winners = sorted(total, key=total.get, reverse=True)[:15]
     res = {"generated_from": "habibi/quality_test.py", "notes": __doc__.split("  python")[0].strip(),
            "period": [str(d0.date()), str(d1.date())], "companies_with_sec_data": len(funds),
-           "missing_sec": missing_sec, "baselines": {"SPY": spy_s, "QQQ": qqq_s, "equal-weight stock list": ew},
+           "missing_sec": missing_sec,
+           "companies_with_splits": sorted(t for t, x in splits.items() if len(x)), "baselines": {"SPY": spy_s, "QQQ": qqq_s, "equal-weight stock list": ew},
            "variants": {}}
     for v in ("Q0", "Q1", "Q2", "Q3"):
         row = {}
         for cname, c in COSTS.items():
-            eq, tr = simulate(feats, funds, elig, dates, v, c)
+            eq, tr = simulate(feats, funds, elig, dates, v, c, splits)
             row[f"cost {cname}"] = summarize(eq, tr)
+            row[f"cost {cname}"]["most_held_months"] = eq.attrs["held_months"]
         eq_x, tr_x = simulate(feats, funds, elig.drop(columns=winners).reindex(columns=elig.columns, fill_value=False),
-                              dates, v, 0.001)
+                              dates, v, 0.001, splits)
         row["without the 15 biggest winners, cost 0.1%"] = summarize(eq_x, tr_x)
         row["verdict"] = verdict(row["cost 0.1%"], ew, spy_s, row["without the 15 biggest winners, cost 0.1%"],
                                  spy_s, row["cost 0.5% (stress)"])
