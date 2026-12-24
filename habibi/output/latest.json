@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 06:07 ET",
+ "generated_at": "2026-12-24 06:14 ET",
  "date": "2026-12-24",
  "mode": "plan",
  "regime": {
@@ -10,24 +10,24 @@
   "spy": 734.44,
   "spy_sma50": 736.98,
   "spy_sma200": 732.49,
-  "vix": 15.58
+  "vix": 15.6
  },
  "macro": [
   {
    "ticker": "ES=F",
    "label": "S&P 500 futures",
-   "last": 7457.0,
-   "d1": 0.21,
-   "d5": 3.62,
-   "m1": 3.32
+   "last": 7458.25,
+   "d1": 0.23,
+   "d5": 3.64,
+   "m1": 3.34
   },
   {
    "ticker": "NQ=F",
    "label": "Nasdaq 100 futures",
-   "last": 28201.0,
-   "d1": 0.21,
-   "d5": 2.98,
-   "m1": 7.33
+   "last": 28215.5,
+   "d1": 0.26,
+   "d5": 3.03,
+   "m1": 7.38
   },
   {
    "ticker": "SPY",
@@ -56,10 +56,10 @@
   {
    "ticker": "^VIX",
    "label": "VIX (fear)",
-   "last": 15.58,
-   "d1": -0.64,
-   "d5": -23.55,
-   "m1": -44.93
+   "last": 15.6,
+   "d1": -0.51,
+   "d5": -23.45,
+   "m1": -44.86
   },
   {
    "ticker": "^TNX",
@@ -72,34 +72,34 @@
   {
    "ticker": "DX-Y.NYB",
    "label": "US Dollar index",
-   "last": 106.25,
-   "d1": -0.11,
-   "d5": 0.19,
-   "m1": 2.35
+   "last": 106.27,
+   "d1": -0.1,
+   "d5": 0.21,
+   "m1": 2.37
   },
   {
    "ticker": "CL=F",
    "label": "WTI crude",
-   "last": 81.02,
-   "d1": -0.33,
-   "d5": -0.6,
-   "m1": -1.26
+   "last": 81.05,
+   "d1": -0.3,
+   "d5": -0.56,
+   "m1": -1.22
   },
   {
    "ticker": "GC=F",
    "label": "Gold",
-   "last": 3663.4,
-   "d1": 1.24,
-   "d5": -1.91,
-   "m1": 2.85
+   "last": 3664.7,
+   "d1": 1.27,
+   "d5": -1.87,
+   "m1": 2.89
   },
   {
    "ticker": "BTC-USD",
    "label": "Bitcoin",
-   "last": 48165.76,
-   "d1": 2.48,
-   "d5": 2.38,
-   "m1": -8.71
+   "last": 48187.79,
+   "d1": 2.53,
+   "d5": 2.43,
+   "m1": -8.67
   },
   {
    "ticker": "^N225",
@@ -128,10 +128,10 @@
   {
    "ticker": "^FTSE",
    "label": "FTSE 100 (UK)",
-   "last": 10948.27,
-   "d1": 0.37,
-   "d5": 3.32,
-   "m1": 5.0
+   "last": 10946.05,
+   "d1": 0.35,
+   "d5": 3.3,
+   "m1": 4.98
   },
   {
    "ticker": "^NSEI",
@@ -163,7 +163,7 @@
   "10Y yield 5.03% (+2.2% over a month): stable, neutral.",
   "Dollar +2.4% over a month: strong dollar is a headwind for multinationals.",
   "Global overnight: Nikkei +0.7%, Hang Seng +0.5%, DAX +1.4%, Nifty 50 -1.0%.",
-  "US futures: S&P 500 futures +0.21%, Nasdaq 100 futures +0.21%.",
+  "US futures: S&P 500 futures +0.23%, Nasdaq 100 futures +0.26%.",
   "Choppy market (below the 50-day or VIX elevated): weekly buys continue at normal size; the ranking already favours steadier names. New buys stop only if the light turns RED."
  ],
  "macro_tilts": [
@@ -11881,7 +11881,7 @@
    "range_hi": 698.99,
    "range_lo_pct": 7.0,
    "range_hi_pct": 14.1,
-   "analyst_target": 641.09,
+   "analyst_target": 641.15,
    "analyst_upside": 4.6,
    "cdr": false
   },
@@ -13014,6 +13014,180 @@
     "review_due": []
    },
    {
+    "book": "earnings-surprise-rule",
+    "about": "Earnings-surprise rule: companies that just beat estimates by 10%+ and kept rising, picked mechanically",
+    "rows": [
+     {
+      "id": "S01",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "RBRK",
+      "name": "Rubrik, Inc.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-11-30, beat by 228.2%, +25.1% since (Dec 23 close $141.25, -1.1% from 52-week high, next earnings 2027-03-11)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S02",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "IESC",
+      "name": "IES Holdings, Inc.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-11-23, beat by 60.1%, +16.3% since (Dec 23 close $181.42, -55.6% from 52-week high, next earnings 2027-01-29)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S03",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "AAON",
+      "name": "AAON, Inc.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-11-09, beat by 43.5%, +54.8% since (Dec 23 close $88.39, -41.1% from 52-week high, next earnings 2027-03-01)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S04",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "POWL",
+      "name": "Powell Industries, Inc.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-11-16, beat by 43.4%, +18.6% since (Dec 23 close $169.16, -48.4% from 52-week high, next earnings 2027-02-02)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S05",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-11-09, beat by 39.2%, +18.6% since (Dec 23 close $36.8, -6.5% from 52-week high, next earnings 2027-02-23)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S06",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "TGTX",
+      "name": "TG Therapeutics, Inc.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-11-09, beat by 35.9%, +10.4% since (Dec 23 close $66.03, -7.9% from 52-week high, next earnings 2027-03-01)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S07",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "AGX",
+      "name": "Argan, Inc.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-12-03, beat by 35.9%, +18.8% since (Dec 23 close $380.43, -52.7% from 52-week high, next earnings 2027-03-25)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S08",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "TTD",
+      "name": "The Trade Desk, Inc.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-11-09, beat by 30.0%, +16.2% since (Dec 23 close $15.02, -63.3% from 52-week high, next earnings 2027-02-25)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S09",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "IOT",
+      "name": "Samsara Inc.",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-12-03, beat by 27.3%, +3.6% since (Dec 23 close $42.74, -5.7% from 52-week high, next earnings 2027-03-04)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "S10",
+      "book": "earnings-surprise-rule",
+      "added": "2026-12-24",
+      "ticker": "ANF",
+      "name": "Abercrombie & Fitch Company",
+      "sector": "",
+      "why": "Rule: reported in the last 45 days, beat the EPS estimate by >= 10%, and the price is up since the report; top 10 by size of the beat. Reported 2026-11-24, beat by 21.4%, +34.2% since (Dec 23 close $188.43, -2.6% from 52-week high, next earnings 2027-03-03)",
+      "catch": "Post-earnings drift is a known effect but weaker than it used to be; next report can reverse it. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     }
+    ],
+    "summary": {
+     "n": 0
+    },
+    "curve": null,
+    "verdict": "waiting",
+    "verdict_line": "No prices yet.",
+    "open": 10,
+    "review_due": []
+   },
+   {
     "book": "engine-top10",
     "about": "Engine top 10: the Habibi engine's own momentum ranking, frozen on the add date",
     "rows": [
@@ -13344,6 +13518,180 @@
     "verdict_line": "No prices yet.",
     "open": 9,
     "review_due": []
+   },
+   {
+    "book": "small-growth-rule",
+    "about": "Under-the-radar growth rule: smaller companies ($1-15B) with sales growing 20%+ a year, picked mechanically",
+    "rows": [
+     {
+      "id": "G01",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "STRL",
+      "name": "Sterling Infrastructure, Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +127%, market value $9.1B (Dec 23 close $298.25, -70.3% from 52-week high, next earnings 2027-02-24)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G02",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "ONTO",
+      "name": "Onto Innovation Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +88%, market value $8.4B (Dec 23 close $171.42, -55.6% from 52-week high, next earnings 2027-02-18)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G03",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "AAON",
+      "name": "AAON, Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +84%, market value $7.3B (Dec 23 close $88.39, -41.1% from 52-week high, next earnings 2027-03-01)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G04",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "OSCR",
+      "name": "Oscar Health, Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +72%, market value $8.1B (Dec 23 close $26.08, -32.3% from 52-week high, next earnings 2027-02-10)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G05",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "AGX",
+      "name": "Argan, Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +64%, market value $5.3B (Dec 23 close $380.43, -52.7% from 52-week high, next earnings 2027-03-25)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G06",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "CORT",
+      "name": "Corcept Therapeutics Incorporat",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +64%, market value $8.8B (Dec 23 close $80.07, -36.6% from 52-week high, next earnings 2027-02-24)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G07",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "TGTX",
+      "name": "TG Therapeutics, Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +61%, market value $10.0B (Dec 23 close $66.03, -7.9% from 52-week high, next earnings 2027-03-01)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G08",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "PLMR",
+      "name": "Palomar Holdings, Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +58%, market value $4.6B (Dec 23 close $173.29, -0.8% from 52-week high, next earnings 2027-02-11)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G09",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "IESC",
+      "name": "IES Holdings, Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +55%, market value $7.2B (Dec 23 close $181.42, -55.6% from 52-week high, next earnings 2027-01-29)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     },
+     {
+      "id": "G10",
+      "book": "small-growth-rule",
+      "added": "2026-12-24",
+      "ticker": "ELF",
+      "name": "e.l.f. Beauty, Inc.",
+      "sector": "",
+      "why": "Rule: market value $1-15B, revenue growth >= 20%, profitable, forward P/E <= 40; top 10 by sales growth from a 90-name small/mid-cap list. Revenue +51%, market value $5.8B (Dec 23 close $97.26, -24.2% from 52-week high, next earnings 2027-02-03)",
+      "catch": "Half of these are AI data-centre builders that already fell 40-70%; small companies swing hard. Mechanical, no news check. Rebuilt every quarter.",
+      "source": "habibi/output/sandbox_screen.json",
+      "review_by": "2027-03-24",
+      "dropped_on": "",
+      "drop_reason": "",
+      "status": "waiting",
+      "note": "entry is the close on the day it was added"
+     }
+    ],
+    "summary": {
+     "n": 0
+    },
+    "curve": null,
+    "verdict": "waiting",
+    "verdict_line": "No prices yet.",
+    "open": 10,
+    "review_due": []
    }
   ],
   "real": [
@@ -13394,6 +13742,18 @@
     "bench_pct": -1.74,
     "vs_bench_pts": -14.01,
     "pnl_usd": -52.66
+   },
+   {
+    "date": "2026-11-19",
+    "ticker": "ANT",
+    "status": "no price data",
+    "entry": 98.31,
+    "last": null,
+    "invested_usd": 196.61,
+    "net_pct": null,
+    "bench_pct": null,
+    "vs_bench_pts": null,
+    "pnl_usd": null
    },
    {
     "date": "2026-11-24",
