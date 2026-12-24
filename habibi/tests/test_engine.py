@@ -509,3 +509,16 @@ def test_near_52_week_high_flag_is_warning_only():
     assert sum(str(x).startswith("NEAR") for x in orders[0]["reason"]) == 1
     html = dashboard._growth_order(dict(orders[0], shares=1, limit=99, name="A", sector="Tech"), 1)
     assert "near 52-week high" in html and "2.0% below" in html
+
+
+def test_dashboard_has_plan_tab():
+    from habibi import dashboard
+    page = ('<html><head><style></style></head><body><div class="wrap"><header>H</header><nav></nav>'
+            '<p>today</p></div></body></html>')
+    plan = {"title": "2027 plan", "parts": [{"name": "Base", "pct": 60, "color": "#000"}, {"name": "Picks", "pct": 40, "color": "#fff"}],
+            "keep": [{"ticker": "NVDA", "name": "Nvidia", "note": "kept"}],
+            "ideas": [{"ticker": "ICE", "name": "ICE", "sector": "Financials", "theme": "Diversifier", "thesis": "t", "trigger": "x"}]}
+    out = dashboard._with_tabs(page, {"positions": [], "watch": []}, plan)
+    assert 'id="pane-today"' in out and 'id="pane-plan"' in out and "<p>today</p>" in out
+    assert "NVDA" in out and "ICE" in out and out.endswith("</div></body></html>")
+    assert dashboard._with_tabs("<p>no header</p>", {}, plan) == "<p>no header</p>"
