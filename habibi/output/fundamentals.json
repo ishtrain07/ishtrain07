@@ -14,7 +14,7 @@
  },
  "MSFT": {
   "name": "Microsoft Corporation",
-  "forward_pe": 19.013987,
+  "forward_pe": 18.995113,
   "trailing_pe": 24.01931,
   "revenue_growth": 0.188,
   "earnings_growth": 0.323,
@@ -41,7 +41,7 @@
  "AMZN": {
   "name": "Amazon.com, Inc.",
   "forward_pe": 24.995996,
-  "trailing_pe": 22.088924,
+  "trailing_pe": 22.124695,
   "revenue_growth": 0.121,
   "earnings_growth": -0.031,
   "profit_margin": 0.16900998,
@@ -53,8 +53,8 @@
  },
  "GOOGL": {
   "name": "Alphabet Inc.",
-  "forward_pe": 18.712835,
-  "trailing_pe": 15.129118,
+  "forward_pe": 18.795473,
+  "trailing_pe": 14.972582,
   "revenue_growth": 0.247,
   "earnings_growth": -0.262,
   "profit_margin": 0.50031,
@@ -79,8 +79,8 @@
  },
  "TSLA": {
   "name": "Tesla, Inc.",
-  "forward_pe": 181.99622,
-  "trailing_pe": 437.8,
+  "forward_pe": 182.39049,
+  "trailing_pe": 432.98898,
   "revenue_growth": -0.002,
   "earnings_growth": -0.436,
   "profit_margin": 0.031070001,
@@ -105,7 +105,7 @@
  },
  "CRM": {
   "name": "Salesforce, Inc.",
-  "forward_pe": 9.550843,
+  "forward_pe": 9.552973,
   "trailing_pe": 13.7076645,
   "revenue_growth": 0.134,
   "earnings_growth": 0.128,
@@ -131,7 +131,7 @@
  },
  "NOW": {
   "name": "ServiceNow, Inc.",
-  "forward_pe": 16.249098,
+  "forward_pe": 16.313227,
   "trailing_pe": 56.172665,
   "revenue_growth": 0.205,
   "earnings_growth": -0.442,
@@ -157,8 +157,8 @@
  },
  "PLTR": {
   "name": "Palantir Technologies Inc.",
-  "forward_pe": 80.98903,
-  "trailing_pe": 136.73027,
+  "forward_pe": 81.66529,
+  "trailing_pe": 139.48322,
   "revenue_growth": 0.959,
   "earnings_growth": 1.444,
   "profit_margin": 0.50343,
@@ -210,7 +210,7 @@
  "ANET": {
   "name": "Arista Networks, Inc.",
   "forward_pe": 38.219635,
-  "trailing_pe": 60.3724,
+  "trailing_pe": 62.152817,
   "revenue_growth": 0.585,
   "earnings_growth": 0.821,
   "profit_margin": 0.39966,
@@ -248,7 +248,7 @@
  },
  "NET": {
   "name": "Cloudflare, Inc.",
-  "forward_pe": 203.6688,
+  "forward_pe": 211.53413,
   "trailing_pe": null,
   "revenue_growth": 0.392,
   "earnings_growth": null,
@@ -261,7 +261,7 @@
  },
  "ZS": {
   "name": "Zscaler, Inc.",
-  "forward_pe": 50.484207,
+  "forward_pe": 50.495033,
   "trailing_pe": null,
   "revenue_growth": 0.205,
   "earnings_growth": null,
@@ -301,7 +301,7 @@
  "DELL": {
   "name": "Dell Technologies Inc.",
   "forward_pe": 10.32835,
-  "trailing_pe": 15.510318,
+  "trailing_pe": 15.019567,
   "revenue_growth": 1.034,
   "earnings_growth": 2.868,
   "profit_margin": 0.08655,
@@ -313,7 +313,7 @@
  },
  "FTNT": {
   "name": "Fortinet, Inc.",
-  "forward_pe": 51.086758,
+  "forward_pe": 51.11216,
   "trailing_pe": 65.16667,
   "revenue_growth": 0.205,
   "earnings_growth": 0.387,
@@ -365,7 +365,7 @@
  },
  "AMD": {
   "name": "Advanced Micro Devices, Inc.",
-  "forward_pe": 27.641853,
+  "forward_pe": 27.696005,
   "trailing_pe": 104.192314,
   "revenue_growth": 0.447,
   "earnings_growth": 0.938,
@@ -430,7 +430,7 @@
  },
  "LRCX": {
   "name": "Lam Research Corporation",
-  "forward_pe": 14.771357,
+  "forward_pe": 14.797039,
   "trailing_pe": 27.016394,
   "revenue_growth": 0.544,
   "earnings_growth": 0.766,
@@ -456,8 +456,8 @@
  },
  "KLAC": {
   "name": "KLA Corporation",
-  "forward_pe": 19.942799,
-  "trailing_pe": 34.880894,
+  "forward_pe": 19.77033,
+  "trailing_pe": 35.319096,
   "revenue_growth": 0.289,
   "earnings_growth": 0.388,
   "profit_margin": 0.3625,
@@ -469,8 +469,8 @@
  },
  "MRVL": {
   "name": "Marvell Technology, Inc.",
-  "forward_pe": 18.991703,
-  "trailing_pe": 103.50943,
+  "forward_pe": 19.019245,
+  "trailing_pe": 102.8625,
   "revenue_growth": 0.521,
   "earnings_growth": -0.659,
   "profit_margin": 0.13595,
@@ -482,13 +482,13 @@
  },
  "ASML": {
   "name": "ASML Holding N.V. - New York Re",
-  "forward_pe": 21.323528,
-  "trailing_pe": 33.687313,
+  "forward_pe": 21.306631,
+  "trailing_pe": 33.963924,
   "revenue_growth": 0.552,
   "earnings_growth": 1.359,
   "profit_margin": 0.34135,
   "market_cap": 526099054592,
-  "target_mean": 1965.9807,
+  "target_mean": 1965.7708,
   "recommendation": "strong_buy",
   "quote_type": "EQUITY",
   "next_earnings": "2027-01-27"
@@ -508,8 +508,8 @@
  },
  "UBER": {
   "name": "Uber Technologies, Inc.",
-  "forward_pe": 13.902514,
-  "trailing_pe": 36.87952,
+  "forward_pe": 13.9022,
+  "trailing_pe": 36.011765,
   "revenue_growth": 0.096,
   "earnings_growth": -0.92,
   "profit_margin": 0.061300002,
@@ -522,12 +522,12 @@
  "SPOT": {
   "name": "Spotify Technology S.A.",
   "forward_pe": 35.68369,
-  "trailing_pe": 37.00121,
+  "trailing_pe": 36.889824,
   "revenue_growth": 0.163,
   "earnings_growth": -0.245,
   "profit_margin": 0.15726,
   "market_cap": 125933666304,
-  "target_mean": 640.9491,
+  "target_mean": 640.8806,
   "recommendation": "buy",
   "quote_type": "EQUITY",
   "next_earnings": "2027-02-09"
@@ -561,7 +561,7 @@
  "COST": {
   "name": "Costco Wholesale Corporation",
   "forward_pe": 41.75542,
-  "trailing_pe": 46.763626,
+  "trailing_pe": 47.74498,
   "revenue_growth": 0.126,
   "earnings_growth": 0.258,
   "profit_margin": 0.03125,
@@ -573,8 +573,8 @@
  },
  "WMT": {
   "name": "Walmart Inc.",
-  "forward_pe": 38.228146,
-  "trailing_pe": 46.90114,
+  "forward_pe": 38.20896,
+  "trailing_pe": 44.692028,
   "revenue_growth": 0.052,
   "earnings_growth": -0.195,
   "profit_margin": 0.02802,
@@ -586,8 +586,8 @@
  },
  "HD": {
   "name": "Home Depot, Inc. (The)",
-  "forward_pe": 21.156107,
-  "trailing_pe": 23.014584,
+  "forward_pe": 21.129927,
+  "trailing_pe": 23.256842,
   "revenue_growth": 0.049,
   "earnings_growth": 0.028,
   "profit_margin": 0.08375,
@@ -599,7 +599,7 @@
  },
  "NKE": {
   "name": "Nike, Inc.",
-  "forward_pe": 25.641024,
+  "forward_pe": 25.75144,
   "trailing_pe": 18.544943,
   "revenue_growth": -0.113,
   "earnings_growth": -0.311,
@@ -612,7 +612,7 @@
  },
  "CMG": {
   "name": "Chipotle Mexican Grill, Inc.",
-  "forward_pe": 27.9149,
+  "forward_pe": 28.000998,
   "trailing_pe": 34.61682,
   "revenue_growth": 0.096,
   "earnings_growth": -0.062,
@@ -631,7 +631,7 @@
   "earnings_growth": -0.275,
   "profit_margin": 0.13108,
   "market_cap": 9420214272,
-  "target_mean": 42.66137,
+  "target_mean": 42.66679,
   "recommendation": "buy",
   "quote_type": "EQUITY",
   "next_earnings": "2027-03-02"
@@ -639,7 +639,7 @@
  "DECK": {
   "name": "Deckers Outdoor Corporation",
   "forward_pe": 9.227406,
-  "trailing_pe": 10.035953,
+  "trailing_pe": 9.813803,
   "revenue_growth": 0.035,
   "earnings_growth": 0.27,
   "profit_margin": 0.19003001,
@@ -665,7 +665,7 @@
  "ABNB": {
   "name": "Airbnb, Inc.",
   "forward_pe": 28.959768,
-  "trailing_pe": 34.25373,
+  "trailing_pe": 34.57627,
   "revenue_growth": 0.189,
   "earnings_growth": 0.427,
   "profit_margin": 0.23017,
@@ -703,7 +703,7 @@
  },
  "GS": {
   "name": "Goldman Sachs Group, Inc. (The)",
-  "forward_pe": 10.994969,
+  "forward_pe": 10.968916,
   "trailing_pe": 11.726958,
   "revenue_growth": 0.233,
   "earnings_growth": 0.388,
@@ -716,8 +716,8 @@
  },
  "MS": {
   "name": "Morgan Stanley",
-  "forward_pe": 12.311523,
-  "trailing_pe": 13.300555,
+  "forward_pe": 12.338023,
+  "trailing_pe": 13.268987,
   "revenue_growth": 0.108,
   "earnings_growth": 0.082,
   "profit_margin": 0.25634,
@@ -729,8 +729,8 @@
  },
  "V": {
   "name": "Visa Inc.",
-  "forward_pe": 25.726423,
-  "trailing_pe": 35.775974,
+  "forward_pe": 25.699318,
+  "trailing_pe": 35.402412,
   "revenue_growth": 0.132,
   "earnings_growth": 0.219,
   "profit_margin": 0.51203996,
@@ -794,7 +794,7 @@
  },
  "SOFI": {
   "name": "SoFi Technologies, Inc.",
-  "forward_pe": 14.789413,
+  "forward_pe": 14.823853,
   "trailing_pe": 24.190908,
   "revenue_growth": 0.439,
   "earnings_growth": 0.644,
@@ -820,7 +820,7 @@
  },
  "BX": {
   "name": "Blackstone Inc.",
-  "forward_pe": 15.4272375,
+  "forward_pe": 15.4264,
   "trailing_pe": 25.287306,
   "revenue_growth": -0.005,
   "earnings_growth": 0.037,
@@ -846,7 +846,7 @@
  },
  "ISRG": {
   "name": "Intuitive Surgical, Inc.",
-  "forward_pe": 34.96916,
+  "forward_pe": 34.94693,
   "trailing_pe": 52.720673,
   "revenue_growth": 0.217,
   "earnings_growth": -0.236,
@@ -872,8 +872,8 @@
  },
  "ABBV": {
   "name": "AbbVie Inc.",
-  "forward_pe": 17.920784,
-  "trailing_pe": 49.955322,
+  "forward_pe": 17.908566,
+  "trailing_pe": 50.388214,
   "revenue_growth": 0.103,
   "earnings_growth": 22.821,
   "profit_margin": 0.15666,
@@ -924,7 +924,7 @@
  },
  "GEV": {
   "name": "GE Vernova Inc.",
-  "forward_pe": 30.717731,
+  "forward_pe": 30.832987,
   "trailing_pe": 21.390654,
   "revenue_growth": 0.268,
   "earnings_growth": 1.933,
@@ -950,8 +950,8 @@
  },
  "VRT": {
   "name": "Vertiv Holdings, LLC",
-  "forward_pe": 18.83157,
-  "trailing_pe": 37.544178,
+  "forward_pe": 18.935839,
+  "trailing_pe": 34.947666,
   "revenue_growth": 0.612,
   "earnings_growth": 0.912,
   "profit_margin": 0.15995,
@@ -964,7 +964,7 @@
  "AXON": {
   "name": "Axon Enterprise, Inc.",
   "forward_pe": 45.43511,
-  "trailing_pe": 133.73186,
+  "trailing_pe": 140.84053,
   "revenue_growth": 0.279,
   "earnings_growth": null,
   "profit_margin": 0.07565,
@@ -990,7 +990,7 @@
  "RTX": {
   "name": "RTX Corporation",
   "forward_pe": 25.867317,
-  "trailing_pe": 34.047153,
+  "trailing_pe": 33.183834,
   "revenue_growth": 0.111,
   "earnings_growth": 0.34,
   "profit_margin": 0.08754,
@@ -1015,7 +1015,7 @@
  },
  "CEG": {
   "name": "Constellation Energy Corporatio",
-  "forward_pe": 21.047173,
+  "forward_pe": 21.050209,
   "trailing_pe": 22.64148,
   "revenue_growth": 0.454,
   "earnings_growth": 0.745,
@@ -1029,7 +1029,7 @@
  "VST": {
   "name": "Vistra Corp.",
   "forward_pe": 15.0410795,
-  "trailing_pe": 19.98919,
+  "trailing_pe": 19.93531,
   "revenue_growth": 0.277,
   "earnings_growth": 0.846,
   "profit_margin": 0.13148,
@@ -1041,7 +1041,7 @@
  },
  "NRG": {
   "name": "NRG Energy, Inc.",
-  "forward_pe": 11.248513,
+  "forward_pe": 11.356092,
   "trailing_pe": 19.019232,
   "revenue_growth": 0.24,
   "earnings_growth": 2.754,
@@ -1067,8 +1067,8 @@
  },
  "CVX": {
   "name": "Chevron Corporation",
-  "forward_pe": 12.828481,
-  "trailing_pe": 15.308371,
+  "forward_pe": 12.828488,
+  "trailing_pe": 15.010798,
   "revenue_growth": 0.348,
   "earnings_growth": 1.78,
   "profit_margin": 0.11873999,
@@ -1119,7 +1119,7 @@
  },
  "F": {
   "name": "Ford Motor Company",
-  "forward_pe": 6.8027945,
+  "forward_pe": 6.7480288,
   "trailing_pe": null,
   "revenue_growth": -0.02,
   "earnings_growth": -0.167,
@@ -1132,8 +1132,8 @@
  },
  "GM": {
   "name": "General Motors Company",
-  "forward_pe": 6.086555,
-  "trailing_pe": 19.444206,
+  "forward_pe": 6.1324325,
+  "trailing_pe": 19.827133,
   "revenue_growth": 0.029,
   "earnings_growth": 1.763,
   "profit_margin": 0.021170001,
@@ -1146,7 +1146,7 @@
  "BAC": {
   "name": "Bank of America Corporation",
   "forward_pe": 9.102769,
-  "trailing_pe": 11.19093,
+  "trailing_pe": 11.271635,
   "revenue_growth": 0.034,
   "earnings_growth": -0.125,
   "profit_margin": 0.28064,
@@ -1172,7 +1172,7 @@
  "C": {
   "name": "Citigroup, Inc.",
   "forward_pe": 8.486473,
-  "trailing_pe": 10.865498,
+  "trailing_pe": 10.88672,
   "revenue_growth": 0.08,
   "earnings_growth": 0.534,
   "profit_margin": 0.23208,
@@ -1197,8 +1197,8 @@
  },
  "PFE": {
   "name": "Pfizer, Inc.",
-  "forward_pe": 9.186293,
-  "trailing_pe": 37.785717,
+  "forward_pe": 8.98346,
+  "trailing_pe": 38.333336,
   "revenue_growth": -0.004,
   "earnings_growth": -0.097,
   "profit_margin": 0.06339,
@@ -1236,8 +1236,8 @@
  },
  "CCL": {
   "name": "Carnival Corporation Ltd.",
-  "forward_pe": 9.891294,
-  "trailing_pe": 12.561983,
+  "forward_pe": 9.902021,
+  "trailing_pe": 14.339623,
   "revenue_growth": 0.021,
   "earnings_growth": -0.394,
   "profit_margin": 0.10722999,
@@ -1250,7 +1250,7 @@
  "AFRM": {
   "name": "Affirm Holdings, Inc.",
   "forward_pe": 14.128783,
-  "trailing_pe": 11.9982605,
+  "trailing_pe": 11.956672,
   "revenue_growth": 0.352,
   "earnings_growth": 1.014,
   "profit_margin": 0.43862,
@@ -1263,7 +1263,7 @@
  "SMCI": {
   "name": "Super Micro Computer, Inc.",
   "forward_pe": 3.9452503,
-  "trailing_pe": 5.9694986,
+  "trailing_pe": 5.780591,
   "revenue_growth": 2.975,
   "earnings_growth": 5.813,
   "profit_margin": 0.067719996,
@@ -1288,7 +1288,7 @@
  },
  "ALAB": {
   "name": "Astera Labs, Inc.",
-  "forward_pe": 29.302475,
+  "forward_pe": 29.19299,
   "trailing_pe": 83.78261,
   "revenue_growth": 1.537,
   "earnings_growth": 0.98,
@@ -1301,8 +1301,8 @@
  },
  "CIEN": {
   "name": "Ciena Corporation",
-  "forward_pe": 14.8122,
-  "trailing_pe": 51.0,
+  "forward_pe": 14.929977,
+  "trailing_pe": 47.225475,
   "revenue_growth": 0.33,
   "earnings_growth": 10.296,
   "profit_margin": 0.13123,
@@ -1314,7 +1314,7 @@
  },
  "NBIS": {
   "name": "Nebius Group N.V.",
-  "forward_pe": -32.661102,
+  "forward_pe": -32.793823,
   "trailing_pe": null,
   "revenue_growth": 5.713,
   "earnings_growth": null,
@@ -1367,7 +1367,7 @@
  "TOST": {
   "name": "Toast, Inc.",
   "forward_pe": 19.375986,
-  "trailing_pe": 36.612904,
+  "trailing_pe": 37.833332,
   "revenue_growth": 0.213,
   "earnings_growth": 0.802,
   "profit_margin": 0.0769,
@@ -1380,7 +1380,7 @@
  "CLS": {
   "name": "Celestica, Inc.",
   "forward_pe": 10.210029,
-  "trailing_pe": 23.072948,
+  "trailing_pe": 21.483961,
   "revenue_growth": 0.825,
   "earnings_growth": 0.411,
   "profit_margin": 0.06834,
@@ -1398,15 +1398,15 @@
   "earnings_growth": -0.158,
   "profit_margin": 0.33921,
   "market_cap": 172947750912,
-  "target_mean": 44.829327,
+  "target_mean": 44.834774,
   "recommendation": "hold",
   "quote_type": "EQUITY",
   "next_earnings": "2027-02-03"
  },
  "ON": {
   "name": "ON Semiconductor Corporation",
-  "forward_pe": 14.651458,
-  "trailing_pe": 42.26829,
+  "forward_pe": 14.64078,
+  "trailing_pe": 41.01775,
   "revenue_growth": 0.111,
   "earnings_growth": 0.261,
   "profit_margin": 0.10819,
@@ -1419,7 +1419,7 @@
  "BSX": {
   "name": "Boston Scientific Corporation",
   "forward_pe": 14.857887,
-  "trailing_pe": 19.632912,
+  "trailing_pe": 19.468618,
   "revenue_growth": 0.014,
   "earnings_growth": -0.215,
   "profit_margin": 0.16621,
@@ -1431,8 +1431,8 @@
  },
  "SYK": {
   "name": "Stryker Corporation",
-  "forward_pe": 18.151455,
-  "trailing_pe": 31.396387,
+  "forward_pe": 18.150007,
+  "trailing_pe": 32.288525,
   "revenue_growth": 0.076,
   "earnings_growth": -0.117,
   "profit_margin": 0.13776,
@@ -1444,7 +1444,7 @@
  },
  "TMO": {
   "name": "Thermo Fisher Scientific Inc",
-  "forward_pe": 25.90707,
+  "forward_pe": 25.903965,
   "trailing_pe": 37.963085,
   "revenue_growth": 0.091,
   "earnings_growth": 0.087,
@@ -1458,7 +1458,7 @@
  "MCK": {
   "name": "McKesson Corporation",
   "forward_pe": 20.673302,
-  "trailing_pe": 28.02373,
+  "trailing_pe": 28.308493,
   "revenue_growth": 0.076,
   "earnings_growth": 0.17,
   "profit_margin": 0.01122,
@@ -1496,8 +1496,8 @@
  },
  "HWM": {
   "name": "Howmet Aerospace Inc.",
-  "forward_pe": 37.252514,
-  "trailing_pe": 48.267056,
+  "forward_pe": 37.164616,
+  "trailing_pe": 48.646362,
   "revenue_growth": 0.294,
   "earnings_growth": 0.495,
   "profit_margin": 0.21098,
@@ -1588,7 +1588,7 @@
  "KKR": {
   "name": "KKR & Co. Inc.",
   "forward_pe": 12.968106,
-  "trailing_pe": 27.272726,
+  "trailing_pe": 26.420454,
   "revenue_growth": -0.283,
   "earnings_growth": 0.322,
   "profit_margin": 0.14328,
@@ -1600,7 +1600,7 @@
  },
  "APO": {
   "name": "Apollo Global Management, Inc. ",
-  "forward_pe": 10.994766,
+  "forward_pe": 10.990755,
   "trailing_pe": null,
   "revenue_growth": -0.523,
   "earnings_growth": null,
@@ -1614,7 +1614,7 @@
  "SCHW": {
   "name": "Charles Schwab Corporation (The",
   "forward_pe": 12.333636,
-  "trailing_pe": 16.407917,
+  "trailing_pe": 16.18506,
   "revenue_growth": 0.169,
   "earnings_growth": 0.286,
   "profit_margin": 0.39333,
@@ -1679,7 +1679,7 @@
  "TJX": {
   "name": "TJX Companies, Inc. (The)",
   "forward_pe": 24.38284,
-  "trailing_pe": 25.215971,
+  "trailing_pe": 25.307835,
   "revenue_growth": 0.055,
   "earnings_growth": 0.086,
   "profit_margin": 0.097600006,
@@ -1757,7 +1757,7 @@
  "COP": {
   "name": "ConocoPhillips",
   "forward_pe": 12.226877,
-  "trailing_pe": 14.264489,
+  "trailing_pe": 13.955669,
   "revenue_growth": 0.293,
   "earnings_growth": 1.419,
   "profit_margin": 0.16758,
@@ -1769,8 +1769,8 @@
  },
  "EOG": {
   "name": "EOG Resources, Inc.",
-  "forward_pe": 8.604533,
-  "trailing_pe": 9.449322,
+  "forward_pe": 8.827595,
+  "trailing_pe": 9.269791,
   "revenue_growth": 0.427,
   "earnings_growth": 0.974,
   "profit_margin": 0.28059,
@@ -1782,8 +1782,8 @@
  },
  "SLB": {
   "name": "SLB Limited",
-  "forward_pe": 15.132088,
-  "trailing_pe": 21.774647,
+  "forward_pe": 15.067443,
+  "trailing_pe": 22.514565,
   "revenue_growth": 0.058,
   "earnings_growth": -0.02,
   "profit_margin": 0.08396,
@@ -1795,7 +1795,7 @@
  },
  "NEM": {
   "name": "Newmont Corporation",
-  "forward_pe": 10.8363495,
+  "forward_pe": 10.847439,
   "trailing_pe": 12.505801,
   "revenue_growth": 0.152,
   "earnings_growth": 0.407,
@@ -1821,7 +1821,7 @@
  },
  "SCCO": {
   "name": "Southern Copper Corporation",
-  "forward_pe": 19.313406,
+  "forward_pe": 19.045637,
   "trailing_pe": 19.133156,
   "revenue_growth": 0.391,
   "earnings_growth": 0.627,
@@ -1834,8 +1834,8 @@
  },
  "NEE": {
   "name": "NextEra Energy, Inc.",
-  "forward_pe": 19.110392,
-  "trailing_pe": 15.132246,
+  "forward_pe": 19.11608,
+  "trailing_pe": 15.050449,
   "revenue_growth": 0.016,
   "earnings_growth": 0.932,
   "profit_margin": 0.40370998,
@@ -1848,7 +1848,7 @@
  "SO": {
   "name": "Southern Company (The)",
   "forward_pe": 18.85928,
-  "trailing_pe": 21.331049,
+  "trailing_pe": 21.527649,
   "revenue_growth": 0.13,
   "earnings_growth": 0.143,
   "profit_margin": 0.16003999,
@@ -1860,8 +1860,8 @@
  },
  "TMUS": {
   "name": "T-Mobile US, Inc.",
-  "forward_pe": 11.915525,
-  "trailing_pe": 16.343298,
+  "forward_pe": 11.791176,
+  "trailing_pe": 16.697536,
   "revenue_growth": 0.074,
   "earnings_growth": 0.336,
   "profit_margin": 0.120459996,
@@ -1978,7 +1978,7 @@
  "XLC": {
   "name": "State Street Communication Serv",
   "forward_pe": null,
-  "trailing_pe": 16.851034,
+  "trailing_pe": 18.524563,
   "revenue_growth": null,
   "earnings_growth": null,
   "profit_margin": null,
@@ -2069,7 +2069,7 @@
  "SMH": {
   "name": "VanEck Semiconductor ETF",
   "forward_pe": null,
-  "trailing_pe": 29.367826,
+  "trailing_pe": 24.386942,
   "revenue_growth": null,
   "earnings_growth": null,
   "profit_margin": null,
