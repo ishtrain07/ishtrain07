@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 05:52 ET",
+ "generated_at": "2026-12-24 06:05 ET",
  "date": "2026-12-24",
  "mode": "plan",
  "regime": {
@@ -10,24 +10,24 @@
   "spy": 734.44,
   "spy_sma50": 736.98,
   "spy_sma200": 732.49,
-  "vix": 15.61
+  "vix": 15.58
  },
  "macro": [
   {
    "ticker": "ES=F",
    "label": "S&P 500 futures",
-   "last": 7458.0,
-   "d1": 0.22,
-   "d5": 3.64,
-   "m1": 3.33
+   "last": 7456.5,
+   "d1": 0.2,
+   "d5": 3.62,
+   "m1": 3.31
   },
   {
    "ticker": "NQ=F",
    "label": "Nasdaq 100 futures",
-   "last": 28212.75,
-   "d1": 0.25,
-   "d5": 3.02,
-   "m1": 7.37
+   "last": 28202.0,
+   "d1": 0.21,
+   "d5": 2.98,
+   "m1": 7.33
   },
   {
    "ticker": "SPY",
@@ -56,10 +56,10 @@
   {
    "ticker": "^VIX",
    "label": "VIX (fear)",
-   "last": 15.61,
-   "d1": -0.45,
-   "d5": -23.41,
-   "m1": -44.82
+   "last": 15.58,
+   "d1": -0.64,
+   "d5": -23.55,
+   "m1": -44.93
   },
   {
    "ticker": "^TNX",
@@ -72,34 +72,34 @@
   {
    "ticker": "DX-Y.NYB",
    "label": "US Dollar index",
-   "last": 106.26,
-   "d1": -0.11,
-   "d5": 0.2,
-   "m1": 2.36
+   "last": 106.28,
+   "d1": -0.09,
+   "d5": 0.21,
+   "m1": 2.38
   },
   {
    "ticker": "CL=F",
    "label": "WTI crude",
-   "last": 81.09,
-   "d1": -0.25,
-   "d5": -0.52,
-   "m1": -1.17
+   "last": 80.99,
+   "d1": -0.37,
+   "d5": -0.64,
+   "m1": -1.29
   },
   {
    "ticker": "GC=F",
    "label": "Gold",
-   "last": 3662.2,
-   "d1": 1.2,
-   "d5": -1.94,
-   "m1": 2.82
+   "last": 3663.0,
+   "d1": 1.23,
+   "d5": -1.92,
+   "m1": 2.84
   },
   {
    "ticker": "BTC-USD",
    "label": "Bitcoin",
-   "last": 48301.16,
-   "d1": 2.77,
-   "d5": 2.67,
-   "m1": -8.45
+   "last": 48171.26,
+   "d1": 2.49,
+   "d5": 2.39,
+   "m1": -8.7
   },
   {
    "ticker": "^N225",
@@ -128,10 +128,10 @@
   {
    "ticker": "^FTSE",
    "label": "FTSE 100 (UK)",
-   "last": 10944.86,
-   "d1": 0.34,
-   "d5": 3.29,
-   "m1": 4.97
+   "last": 10948.95,
+   "d1": 0.38,
+   "d5": 3.33,
+   "m1": 5.01
   },
   {
    "ticker": "^NSEI",
@@ -145,9 +145,9 @@
    "ticker": "USDCAD=X",
    "label": "USD/CAD",
    "last": 1.44,
-   "d1": 0.12,
+   "d1": 0.11,
    "d5": -0.84,
-   "m1": 0.61
+   "m1": 0.6
   },
   {
    "ticker": "USDINR=X",
@@ -163,7 +163,7 @@
   "10Y yield 5.03% (+2.2% over a month): stable, neutral.",
   "Dollar +2.4% over a month: strong dollar is a headwind for multinationals.",
   "Global overnight: Nikkei +0.7%, Hang Seng +0.5%, DAX +1.4%, Nifty 50 -1.0%.",
-  "US futures: S&P 500 futures +0.22%, Nasdaq 100 futures +0.25%.",
+  "US futures: S&P 500 futures +0.20%, Nasdaq 100 futures +0.21%.",
   "Choppy market (below the 50-day or VIX elevated): weekly buys continue at normal size; the ranking already favours steadier names. New buys stop only if the light turns RED."
  ],
  "macro_tilts": [
@@ -11353,6 +11353,17 @@
    "take_profit_rule": "At each check, if the account is up, withdraw half of the gain above +5%; the rest keeps compounding."
   },
   "paper_growth_capital_usd": 2310,
+  "tracker": {
+   "name": "VOO 70% / SPMO 30%",
+   "start": "2027-01-04",
+   "mix": {
+    "VOO": 70,
+    "SPMO": 30
+   },
+   "bench": "VOO",
+   "stop_gap_pct": 5,
+   "review_after_months": 12
+  },
   "cdr_holdings": {
    "CRWD": 5,
    "MU": 10
@@ -11881,7 +11892,7 @@
    "range_hi": 698.99,
    "range_lo_pct": 7.0,
    "range_hi_pct": 14.1,
-   "analyst_target": 641.15,
+   "analyst_target": 641.09,
    "analyst_upside": 4.6,
    "cdr": false
   },
@@ -12796,5 +12807,19 @@
    "The market's 'fear gauge'. Below 20 is calm; above 28 is stressed."
   ]
  ],
- "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+ "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)",
+ "tracker": {
+  "name": "VOO 70% / SPMO 30%",
+  "start": "2027-01-04",
+  "bench": "VOO",
+  "mix": {
+   "VOO": 70,
+   "SPMO": 30
+  },
+  "stop_gap_pct": 5,
+  "review_after_months": 12,
+  "review_date": "2028-01-04",
+  "status": "waiting",
+  "message": "Paper tracking starts 2027-01-04. No money is involved."
+ }
 }
