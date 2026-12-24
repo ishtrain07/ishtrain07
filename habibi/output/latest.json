@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 04:50 ET",
+ "generated_at": "2026-12-24 05:52 ET",
  "date": "2026-12-24",
  "mode": "plan",
  "regime": {
@@ -16,18 +16,18 @@
   {
    "ticker": "ES=F",
    "label": "S&P 500 futures",
-   "last": 7455.75,
-   "d1": 0.19,
-   "d5": 3.61,
-   "m1": 3.3
+   "last": 7458.0,
+   "d1": 0.22,
+   "d5": 3.64,
+   "m1": 3.33
   },
   {
    "ticker": "NQ=F",
    "label": "Nasdaq 100 futures",
-   "last": 28190.75,
-   "d1": 0.17,
-   "d5": 2.94,
-   "m1": 7.29
+   "last": 28212.75,
+   "d1": 0.25,
+   "d5": 3.02,
+   "m1": 7.37
   },
   {
    "ticker": "SPY",
@@ -72,34 +72,34 @@
   {
    "ticker": "DX-Y.NYB",
    "label": "US Dollar index",
-   "last": 106.35,
-   "d1": -0.02,
-   "d5": 0.28,
-   "m1": 2.45
+   "last": 106.26,
+   "d1": -0.11,
+   "d5": 0.2,
+   "m1": 2.36
   },
   {
    "ticker": "CL=F",
    "label": "WTI crude",
-   "last": 80.77,
-   "d1": -0.64,
-   "d5": -0.91,
-   "m1": -1.56
+   "last": 81.09,
+   "d1": -0.25,
+   "d5": -0.52,
+   "m1": -1.17
   },
   {
    "ticker": "GC=F",
    "label": "Gold",
-   "last": 3666.5,
-   "d1": 1.32,
-   "d5": -1.82,
-   "m1": 2.94
+   "last": 3662.2,
+   "d1": 1.2,
+   "d5": -1.94,
+   "m1": 2.82
   },
   {
    "ticker": "BTC-USD",
    "label": "Bitcoin",
-   "last": 48220.86,
-   "d1": 2.6,
-   "d5": 2.5,
-   "m1": -8.6
+   "last": 48301.16,
+   "d1": 2.77,
+   "d5": 2.67,
+   "m1": -8.45
   },
   {
    "ticker": "^N225",
@@ -128,42 +128,42 @@
   {
    "ticker": "^FTSE",
    "label": "FTSE 100 (UK)",
-   "last": 10947.99,
-   "d1": 0.37,
-   "d5": 3.32,
-   "m1": 5.0
+   "last": 10944.86,
+   "d1": 0.34,
+   "d5": 3.29,
+   "m1": 4.97
   },
   {
    "ticker": "^NSEI",
    "label": "Nifty 50 (India)",
-   "last": 25269.05,
-   "d1": -1.01,
-   "d5": -1.52,
-   "m1": -2.13
+   "last": 25280.4,
+   "d1": -0.96,
+   "d5": -1.48,
+   "m1": -2.09
   },
   {
    "ticker": "USDCAD=X",
    "label": "USD/CAD",
    "last": 1.44,
-   "d1": 0.13,
-   "d5": -0.82,
-   "m1": 0.62
+   "d1": 0.12,
+   "d5": -0.84,
+   "m1": 0.61
   },
   {
    "ticker": "USDINR=X",
    "label": "USD/INR",
-   "last": 92.9,
-   "d1": 0.17,
-   "d5": 0.88,
-   "m1": 0.1
+   "last": 92.92,
+   "d1": 0.19,
+   "d5": 0.9,
+   "m1": 0.12
   }
  ],
  "macro_read": [
   "VIX 15.6: calm, dips tend to get bought.",
   "10Y yield 5.03% (+2.2% over a month): stable, neutral.",
-  "Dollar +2.5% over a month: strong dollar is a headwind for multinationals.",
+  "Dollar +2.4% over a month: strong dollar is a headwind for multinationals.",
   "Global overnight: Nikkei +0.7%, Hang Seng +0.5%, DAX +1.4%, Nifty 50 -1.0%.",
-  "US futures: S&P 500 futures +0.19%, Nasdaq 100 futures +0.17%.",
+  "US futures: S&P 500 futures +0.22%, Nasdaq 100 futures +0.25%.",
   "Choppy market (below the 50-day or VIX elevated): weekly buys continue at normal size; the ranking already favours steadier names. New buys stop only if the light turns RED."
  ],
  "macro_tilts": [
@@ -11410,6 +11410,11 @@
    "weekly_move_pct": 4.2,
    "news": [
     {
+     "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
+     "url": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/",
+     "source": "Motley Fool"
+    },
+    {
      "title": "Prediction: One of the Stock Market's Biggest Underperformers Will Become One of Its Biggest Winners in 2027",
      "url": "https://www.fool.com/investing/2026/12/23/prediction-one-of-stock-market-biggest-underperformers-will-become-one-of-biggest-winners-2027/",
      "source": "Motley Fool"
@@ -11418,11 +11423,6 @@
      "title": "Earned Interest: Gen Z Knows What Its Time Is Worth",
      "url": "https://www.etf.com/sections/podcasts/earned-interest-gen-z-knows-what-its-time-worth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
      "source": "etf.com"
-    },
-    {
-     "title": "Vanguard's overlooked ETF races ahead of VOO but hides a risk",
-     "url": "https://www.thestreet.com/investing/vanguard-vtv-beats-voo-risk",
-     "source": "TheStreet"
     }
    ],
    "pct_below_high": 5.7,
@@ -11599,7 +11599,7 @@
    "setup": "none",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 50.495033,
+   "fwd_pe": 50.484207,
    "next_earnings": "2027-02-25",
    "range_lo": 321.29,
    "range_hi": 355.33,
@@ -11668,7 +11668,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 25.699318,
+   "fwd_pe": 25.726423,
    "next_earnings": "2027-01-26",
    "range_lo": 458.12,
    "range_hi": 475.47,
@@ -11691,7 +11691,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 81.66529,
+   "fwd_pe": 80.98903,
    "next_earnings": "2027-02-01",
    "range_lo": 226.5,
    "range_hi": 245.17,
@@ -11783,7 +11783,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 25.903965,
+   "fwd_pe": 25.90707,
    "next_earnings": "2027-01-28",
    "range_lo": 762.27,
    "range_hi": 804.77,
@@ -11881,7 +11881,7 @@
    "range_hi": 698.99,
    "range_lo_pct": 7.0,
    "range_hi_pct": 14.1,
-   "analyst_target": 640.88,
+   "analyst_target": 641.15,
    "analyst_upside": 4.6,
    "cdr": false
   },
@@ -11898,7 +11898,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 211.53413,
+   "fwd_pe": 203.6688,
    "next_earnings": "2027-02-09",
    "range_lo": 448.28,
    "range_hi": 501.19,
@@ -12013,7 +12013,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 51.11216,
+   "fwd_pe": 51.086758,
    "next_earnings": "2027-02-04",
    "range_lo": 219.82,
    "range_hi": 240.22,
@@ -12082,7 +12082,7 @@
    "setup": "pullback",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 17.908566,
+   "fwd_pe": 17.920784,
    "next_earnings": "2027-02-03",
    "range_lo": 304.93,
    "range_hi": 319.12,
@@ -12243,7 +12243,7 @@
    "setup": "none",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 12.828488,
+   "fwd_pe": 12.828481,
    "next_earnings": "2027-01-29",
    "range_lo": 218.25,
    "range_hi": 227.99,
@@ -12335,7 +12335,7 @@
    "setup": "none",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 9.902021,
+   "fwd_pe": 9.891294,
    "next_earnings": "2027-03-29",
    "range_lo": 32.71,
    "range_hi": 35.02,
@@ -12533,7 +12533,7 @@
    "price": 487.62,
    "off_high_pct": -26.0,
    "revenue_growth_pct": 44.7,
-   "fwd_pe": 27.7,
+   "fwd_pe": 27.6,
    "peg": 0.62,
    "analyst_upside_pct": 31.9,
    "quality": 90,
@@ -12595,7 +12595,7 @@
    "revenue_growth_pct": 55.2,
    "fwd_pe": 21.3,
    "peg": 0.39,
-   "analyst_upside_pct": 44.0,
+   "analyst_upside_pct": 44.1,
    "quality": 90,
    "quality_notes": [
     "revenue +55% y/y",
@@ -12693,7 +12693,7 @@
    "price": 143.69,
    "off_high_pct": -34.3,
    "revenue_growth_pct": 39.1,
-   "fwd_pe": 19.0,
+   "fwd_pe": 19.3,
    "peg": 0.49,
    "analyst_upside_pct": 17.6,
    "quality": 90,
@@ -12713,7 +12713,7 @@
    "price": 186.97,
    "off_high_pct": -50.7,
    "revenue_growth_pct": 61.2,
-   "fwd_pe": 18.9,
+   "fwd_pe": 18.8,
    "peg": 0.31,
    "analyst_upside_pct": 64.1,
    "quality": 90,
