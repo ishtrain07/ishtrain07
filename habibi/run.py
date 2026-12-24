@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import adaptive, anomalies, data, growth, notify
+from . import adaptive, anomalies, data, growth, notify, tracker
 from .paper import PATH as PAPER_PATH, run_paper, win_loss
 from .backtest import run_backtest
 from .dashboard import render
@@ -444,6 +444,24 @@ def _growth_extras(report, feats, cfg, today, state, book):
     report["cad_core"] = growth.CAD_HEDGED_CORE
 
 
+def _add_tracker_prices(prices, cfg):
+    """Fetch the paper tracker's funds separately (2 years) so the engine's own download is unchanged."""
+    need = [t for t in tracker.tickers(cfg) if t not in prices]
+    if need:
+        try:
+            prices.update(data.download_prices(need, period="2y"))
+        except Exception as e:  # the tracker is optional; never let it break a run
+            print(f"tracker prices unavailable: {e}")
+
+
+def _safe_track(feats, cfg, today, live=None):
+    try:
+        return tracker.track(feats, cfg, today, live)
+    except Exception as e:  # optional paper line: report the problem, keep the run going
+        print(f"tracker failed: {e}")
+        return None
+
+
 def cmd_plan_growth(cfg, args):
     now = dt.datetime.now(ET)
     today = now.date()
@@ -452,6 +470,7 @@ def cmd_plan_growth(cfg, args):
                      | set(load_trades(ROOT / "trades.csv").get("ticker", []))
                      | (set(load_trades(growth_paper_path()).get("ticker", [])) if growth_paper_path().exists() else set()))
     prices = data.download_prices(tickers, period="2y")
+    _add_tracker_prices(prices, cfg)
     if "SPY" not in prices:
         sys.exit("SPY data unavailable - aborting")
     feats = build_features(prices)
@@ -527,6 +546,7 @@ def cmd_plan_growth(cfg, args):
         "plan_week": "W%d-%02d" % today.isocalendar()[:2],
     }
     _growth_extras(report, feats, cfg, today, state, book)
+    report["tracker"] = _safe_track(feats, cfg, today)
     if not preview:
         save_history(today, plan, regime)
         save_growth_state(state)
@@ -573,6 +593,7 @@ def cmd_check_growth(cfg, args):
     pt = load_trades(growth_paper_path()) if growth_paper_path().exists() else trades.iloc[0:0]
     held = sorted((set(trades.ticker) if not trades.empty else set()) | (set(pt.ticker) if not pt.empty else set()))
     prices = data.download_prices(sorted(set(held) | {"SPY", cfg["core"]["ticker"]}), period="1y")
+    _add_tracker_prices(prices, cfg)
     feats = build_features(prices)
     state = load_growth_state()
     preview = args.dry_run or today < dt.date.fromisoformat(cfg["phase_start"])
@@ -585,7 +606,7 @@ def cmd_check_growth(cfg, args):
                        "stale_note": "No weekly review has run yet this week; orders will appear after Monday's review."})
     history = load_history()
     book = positions(trades, feats, history, cfg)
-    live = data.latest_prices(sorted(set(held) | {"SPY"}))
+    live = data.latest_prices(sorted(set(held) | {"SPY"} | set(tracker.tickers(cfg))))
     funds = json.loads((OUT / "fundamentals.json").read_text()) if (OUT / "fundamentals.json").exists() else {}
     alerts = growth.evaluate_growth(book, feats, live, funds, cfg, today, state, "real")
     dd_state, dd_msg = growth_dd(book, cfg, state)
@@ -604,6 +625,7 @@ def cmd_check_growth(cfg, args):
     spy_px = float(live.get("SPY", feats["SPY"].Close.iloc[-1]))
     _growth_extras(report, feats, cfg, today, state, book)
     report["phase"] = growth.checkpoints(cfg, book["equity"], state, spy_px)
+    report["tracker"] = _safe_track(feats, cfg, today, live) or report.get("tracker")
     if not preview:
         save_growth_state(state)
     write_outputs(report)
