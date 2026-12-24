@@ -17,6 +17,7 @@ on:
     paths:
       - "habibi/trades.csv"
       - "habibi/config.json"
+      - "habibi/plan_2027.json"
       - "habibi/*.py"
       - ".github/workflows/habibi.yml"
 
