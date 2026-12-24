@@ -31,6 +31,8 @@ BOOKS = {
     "claude": "Claude's picks: judgment calls, checked by hand (price, 52-week high, earnings, news, overlap)",
     "quality-dip-rule": "Quality-dip rule: profitable, growing companies at least 20% below their high, picked mechanically",
     "engine-top10": "Engine top 10: the Habibi engine's own momentum ranking, frozen on the add date",
+    "small-growth-rule": "Under-the-radar growth rule: smaller companies ($1-15B) with sales growing 20%+ a year, picked mechanically",
+    "earnings-surprise-rule": "Earnings-surprise rule: companies that just beat estimates by 10%+ and kept rising, picked mechanically",
 }
 
 
@@ -114,7 +116,10 @@ def score_real(trades, prices, today, cfg):
     rows = []
     for _, t in trades[trades.side == "BUY"].iterrows():
         c = _closes(prices, t.ticker)
-        if c is None:
+        if c is None:   # keep it visible rather than silently leaving it out of the comparison
+            rows.append({"date": t.date.isoformat(), "ticker": t.ticker, "status": "no price data", "entry": round(float(t.price), 2),
+                         "last": None, "invested_usd": round(float(t.shares) * float(t.price), 2), "net_pct": None,
+                         "bench_pct": None, "vs_bench_pts": None, "pnl_usd": None})
             continue
         sold = t.ticker in sells.index and sells.loc[t.ticker, "shares"] >= trades[(trades.side == "BUY") & (trades.ticker == t.ticker)].shares.sum() - 1e-9
         if sold:

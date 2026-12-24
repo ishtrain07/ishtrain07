@@ -982,8 +982,10 @@ SANDBOX_CSS = """
 .sb-picks .meta{display:flex;gap:6px;flex-wrap:wrap}.sb-picks .catch{font-size:13px;padding:8px 10px;border-radius:10px;background:var(--warn-bg)}
 """
 
-BOOK_TITLES = {"claude": "Claude's 10 picks", "quality-dip-rule": "Quality-dip rule", "engine-top10": "Engine top 10"}
-BOOK_COLORS = {"claude": "#4f46e5", "quality-dip-rule": "#d97706", "engine-top10": "#0891b2", "bench": "#94a3b8"}
+BOOK_TITLES = {"claude": "Claude's 10 picks", "quality-dip-rule": "Quality-dip rule", "engine-top10": "Engine top 10",
+               "small-growth-rule": "Under-the-radar growth", "earnings-surprise-rule": "Earnings surprise"}
+BOOK_COLORS = {"claude": "#4f46e5", "quality-dip-rule": "#d97706", "engine-top10": "#0891b2", "small-growth-rule": "#16a34a",
+               "earnings-surprise-rule": "#db2777", "bench": "#94a3b8"}
 
 
 def _sb_cell(x, pts=False):
@@ -1030,7 +1032,7 @@ def _sandbox_tab(sb):
     need = w["min_edge_pts"] + w["per_extra_book_pts"] * max(0, n_books - 1)
     out = [f'<h2 id="sandbox-top">Paper trading: Claude\'s sandbox</h2><div class="card">'
            '<div style="font-size:17px;margin-bottom:8px">Pretend money, real prices. Claude keeps its own stock ideas here, '
-           'next to two simple rules, and scores them against the S&amp;P 500 and against the real buys. '
+           'next to four simple rules, and scores them against the S&amp;P 500 and against the real buys. '
            'An idea only graduates to a real suggestion if it passes a rule that was written down before any result came in.</div>'
            f'<div class="note">Started {e(sb.get("started"))} · prices as of {e(sb.get("as_of") or "the next close")} · '
            f'${st["stake_usd"]:,} of paper money per pick · {st["cost_pct_each_way"]}% cost on every paper buy and sell · '
@@ -1090,8 +1092,8 @@ def _sandbox_tab(sb):
                        f'<th>After costs</th><th>vs S&amp;P</th><th class="l">Status</th></tr>{trs}</table></div></details>')
     real = sb.get("real") or []
     if real:
-        trs = "".join(f'<tr><td class="l"><b>{e(x["ticker"])}</b></td><td>{e(x["date"])}</td><td>${x["entry"]}</td><td>${x["last"]}</td>'
-                      + _sb_cell(x["net_pct"]) + _sb_cell(x.get("bench_pct")) + _sb_cell(x.get("vs_bench_pts"), True)
+        trs = "".join(f'<tr><td class="l"><b>{e(x["ticker"])}</b></td><td>{e(x["date"])}</td><td>${x["entry"]}</td><td>{"$" + str(x["last"]) if x.get("last") is not None else "-"}</td>'
+                      + _sb_cell(x.get("net_pct")) + _sb_cell(x.get("bench_pct")) + _sb_cell(x.get("vs_bench_pts"), True)
                       + f'<td class="l">{e(x["status"])}</td></tr>' for x in real)
         out.append('<details class="sec" id="sandbox-real"><summary>Your real buys, scored the same way</summary><div class="tbl"><table class="sb-tbl">'
                    '<tr><th class="l">Ticker</th><th>Bought</th><th>Fill</th><th>Now</th><th>Return</th><th>S&amp;P same dates</th><th>Edge</th><th class="l">Status</th></tr>'
@@ -1099,7 +1101,7 @@ def _sandbox_tab(sb):
     out.append('<div class="card" style="margin-top:12px"><b>How it stays fresh and honest</b><ul class="why">'
                '<li>Each pick has a dated reason, the catch, and a source. Picks are reviewed by their review date: kept with a new dated reason, or dropped.</li>'
                '<li>A replacement is a new line with a new entry price, so nothing is ever re-dated.</li>'
-               '<li>The two rule books are rebuilt every quarter from the same rules, so they test the rule, not hindsight.</li>'
+               '<li>The rule books are rebuilt every quarter from the same rules, so they test the rule, not hindsight.</li>'
                '<li>Earlier research on this project found that no stock-picking rule tested on 2018-2026 reliably beat the S&amp;P 500. '
                'Expect most books here to lose to it too; that result is useful.</li></ul></div>')
     out.append('<p class="note foot">Paper trades only. Not financial advice; no strategy guarantees returns.</p>')
