@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 01:28 ET",
+ "generated_at": "2026-12-24 01:32 ET",
  "date": "2026-12-24",
  "mode": "plan",
  "regime": {
@@ -16,18 +16,18 @@
   {
    "ticker": "ES=F",
    "label": "S&P 500 futures",
-   "last": 7455.75,
-   "d1": 0.19,
-   "d5": 3.61,
-   "m1": 3.3
+   "last": 7457.25,
+   "d1": 0.21,
+   "d5": 3.63,
+   "m1": 3.32
   },
   {
    "ticker": "NQ=F",
    "label": "Nasdaq 100 futures",
-   "last": 28163.25,
-   "d1": 0.07,
-   "d5": 2.84,
-   "m1": 7.18
+   "last": 28168.75,
+   "d1": 0.09,
+   "d5": 2.86,
+   "m1": 7.2
   },
   {
    "ticker": "SPY",
@@ -72,42 +72,42 @@
   {
    "ticker": "DX-Y.NYB",
    "label": "US Dollar index",
-   "last": 106.24,
+   "last": 106.23,
    "d1": -0.13,
    "d5": 0.17,
-   "m1": 2.34
+   "m1": 2.33
   },
   {
    "ticker": "CL=F",
    "label": "WTI crude",
-   "last": 80.58,
-   "d1": -0.87,
-   "d5": -1.14,
-   "m1": -1.79
+   "last": 80.59,
+   "d1": -0.86,
+   "d5": -1.13,
+   "m1": -1.78
   },
   {
    "ticker": "GC=F",
    "label": "Gold",
-   "last": 3670.4,
-   "d1": 1.43,
-   "d5": -1.72,
-   "m1": 3.05
+   "last": 3672.8,
+   "d1": 1.5,
+   "d5": -1.65,
+   "m1": 3.11
   },
   {
    "ticker": "BTC-USD",
    "label": "Bitcoin",
-   "last": 47798.81,
-   "d1": -0.38,
-   "d5": 4.59,
-   "m1": -18.8
+   "last": 47776.64,
+   "d1": -0.43,
+   "d5": 4.54,
+   "m1": -18.84
   },
   {
    "ticker": "^N225",
    "label": "Nikkei (Japan)",
-   "last": 60723.29,
-   "d1": 0.87,
-   "d5": 1.6,
-   "m1": 6.51
+   "last": 60696.21,
+   "d1": 0.83,
+   "d5": 1.56,
+   "m1": 6.46
   },
   {
    "ticker": "^HSI",
@@ -136,34 +136,34 @@
   {
    "ticker": "^NSEI",
    "label": "Nifty 50 (India)",
-   "last": 25322.05,
-   "d1": -0.8,
-   "d5": -1.32,
-   "m1": -1.93
+   "last": 25316.7,
+   "d1": -0.82,
+   "d5": -1.34,
+   "m1": -1.95
   },
   {
    "ticker": "USDCAD=X",
    "label": "USD/CAD",
    "last": 1.44,
-   "d1": 0.07,
-   "d5": -0.88,
-   "m1": 0.56
+   "d1": 0.06,
+   "d5": -0.9,
+   "m1": 0.55
   },
   {
    "ticker": "USDINR=X",
    "label": "USD/INR",
-   "last": 92.84,
+   "last": 92.85,
    "d1": 0.1,
    "d5": 0.81,
-   "m1": 0.03
+   "m1": 0.04
   }
  ],
  "macro_read": [
   "VIX 15.7: calm, dips tend to get bought.",
   "10Y yield 5.03% (+2.2% over a month): stable, neutral.",
   "Dollar +2.3% over a month: strong dollar is a headwind for multinationals.",
-  "Global overnight: Nikkei +0.9%, Hang Seng +0.5%, DAX +1.4%, Nifty 50 -0.8%.",
-  "US futures: S&P 500 futures +0.19%, Nasdaq 100 futures +0.07%.",
+  "Global overnight: Nikkei +0.8%, Hang Seng +0.5%, DAX +1.4%, Nifty 50 -0.8%.",
+  "US futures: S&P 500 futures +0.21%, Nasdaq 100 futures +0.09%.",
   "Choppy market (below the 50-day or VIX elevated): weekly buys continue at normal size; the ranking already favours steadier names. New buys stop only if the light turns RED."
  ],
  "macro_tilts": [

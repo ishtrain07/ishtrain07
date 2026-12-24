@@ -631,7 +631,7 @@
   "earnings_growth": -0.275,
   "profit_margin": 0.13108,
   "market_cap": 9420214272,
-  "target_mean": 42.737904,
+  "target_mean": 42.741856,
   "recommendation": "buy",
   "quote_type": "EQUITY",
   "next_earnings": "2027-03-02"
@@ -912,7 +912,7 @@
  "GE": {
   "name": "GE Aerospace",
   "forward_pe": 38.10542,
-  "trailing_pe": 40.833714,
+  "trailing_pe": 41.645615,
   "revenue_growth": 0.159,
   "earnings_growth": 0.089,
   "profit_margin": 0.17313999,
@@ -1398,7 +1398,7 @@
   "earnings_growth": -0.158,
   "profit_margin": 0.33921,
   "market_cap": 172947750912,
-  "target_mean": 44.860672,
+  "target_mean": 44.869076,
   "recommendation": "hold",
   "quote_type": "EQUITY",
   "next_earnings": "2027-02-03"
@@ -1627,7 +1627,7 @@
  "BRK-B": {
   "name": "Berkshire Hathaway Inc. New",
   "forward_pe": 25.657612,
-  "trailing_pe": 16.203154,
+  "trailing_pe": 16.416714,
   "revenue_growth": 0.112,
   "earnings_growth": -0.276,
   "profit_margin": 0.19497,
