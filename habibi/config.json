@@ -68,6 +68,14 @@
     "take_profit_rule": "At each check, if the account is up, withdraw half of the gain above +5%; the rest keeps compounding."
   },
   "paper_growth_capital_usd": 2310,
+  "tracker": {
+    "name": "VOO 70% / SPMO 30%",
+    "start": "2027-01-04",
+    "mix": {"VOO": 70, "SPMO": 30},
+    "bench": "VOO",
+    "stop_gap_pct": 5,
+    "review_after_months": 12
+  },
   "cdr_holdings": {
     "CRWD": 5,
     "MU": 10

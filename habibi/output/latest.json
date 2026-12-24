@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 06:07 ET",
+ "generated_at": "2026-12-24 06:05 ET",
  "date": "2026-12-24",
  "mode": "plan",
  "regime": {
@@ -16,10 +16,10 @@
   {
    "ticker": "ES=F",
    "label": "S&P 500 futures",
-   "last": 7457.0,
-   "d1": 0.21,
+   "last": 7456.75,
+   "d1": 0.2,
    "d5": 3.62,
-   "m1": 3.32
+   "m1": 3.31
   },
   {
    "ticker": "NQ=F",
@@ -72,34 +72,34 @@
   {
    "ticker": "DX-Y.NYB",
    "label": "US Dollar index",
-   "last": 106.25,
-   "d1": -0.11,
-   "d5": 0.19,
-   "m1": 2.35
+   "last": 106.28,
+   "d1": -0.09,
+   "d5": 0.21,
+   "m1": 2.38
   },
   {
    "ticker": "CL=F",
    "label": "WTI crude",
-   "last": 81.02,
-   "d1": -0.33,
-   "d5": -0.6,
-   "m1": -1.26
+   "last": 81.0,
+   "d1": -0.36,
+   "d5": -0.63,
+   "m1": -1.28
   },
   {
    "ticker": "GC=F",
    "label": "Gold",
-   "last": 3663.4,
-   "d1": 1.24,
-   "d5": -1.91,
-   "m1": 2.85
+   "last": 3663.0,
+   "d1": 1.23,
+   "d5": -1.92,
+   "m1": 2.84
   },
   {
    "ticker": "BTC-USD",
    "label": "Bitcoin",
-   "last": 48143.72,
-   "d1": 2.44,
-   "d5": 2.33,
-   "m1": -8.75
+   "last": 48156.33,
+   "d1": 2.46,
+   "d5": 2.36,
+   "m1": -8.73
   },
   {
    "ticker": "^N225",
@@ -128,10 +128,10 @@
   {
    "ticker": "^FTSE",
    "label": "FTSE 100 (UK)",
-   "last": 10948.37,
+   "last": 10948.91,
    "d1": 0.38,
-   "d5": 3.32,
-   "m1": 5.0
+   "d5": 3.33,
+   "m1": 5.01
   },
   {
    "ticker": "^NSEI",
@@ -146,7 +146,7 @@
    "label": "USD/CAD",
    "last": 1.44,
    "d1": 0.11,
-   "d5": -0.85,
+   "d5": -0.84,
    "m1": 0.6
   },
   {
@@ -163,7 +163,7 @@
   "10Y yield 5.03% (+2.2% over a month): stable, neutral.",
   "Dollar +2.4% over a month: strong dollar is a headwind for multinationals.",
   "Global overnight: Nikkei +0.7%, Hang Seng +0.5%, DAX +1.4%, Nifty 50 -1.0%.",
-  "US futures: S&P 500 futures +0.21%, Nasdaq 100 futures +0.21%.",
+  "US futures: S&P 500 futures +0.20%, Nasdaq 100 futures +0.21%.",
   "Choppy market (below the 50-day or VIX elevated): weekly buys continue at normal size; the ranking already favours steadier names. New buys stop only if the light turns RED."
  ],
  "macro_tilts": [
@@ -11285,7 +11285,7 @@
  },
  "research": null,
  "config": {
-  "owner_note": "Growth engine (2027 plan): 40% S&P 500 core + 10% weekly quick-trade picks (max 2) + 20% quality dips; the rest is own picks. Edit core.pct / growth.pct / value.pct to change it.",
+  "owner_note": "Growth engine: 30% index core + 50% weekly picks + 20% quality dips. Edit core.pct / growth.* / value.* to change the rules.",
   "strategy": "growth",
   "ranker": "adaptive",
   "momentum_stop_pct": 8,
@@ -11322,16 +11322,15 @@
   "phase_start": "2026-11-09",
   "core": {
    "ticker": "VOO",
-   "pct": 40,
+   "pct": 30,
    "name": "Vanguard S&P 500 ETF"
   },
   "growth": {
-   "pct": 10,
-   "top_n": 2,
+   "top_n": 5,
    "hold_rank": 8,
    "max_per_sector": 2,
    "stop_atr": 3.0,
-   "stop_floor_pct": 8,
+   "stop_floor_pct": 30,
    "profit_take_pct": 25,
    "trail_atr": 3.0,
    "trend_exit": true,
@@ -11354,6 +11353,17 @@
    "take_profit_rule": "At each check, if the account is up, withdraw half of the gain above +5%; the rest keeps compounding."
   },
   "paper_growth_capital_usd": 2310,
+  "tracker": {
+   "name": "VOO 70% / SPMO 30%",
+   "start": "2027-01-04",
+   "mix": {
+    "VOO": 70,
+    "SPMO": 30
+   },
+   "bench": "VOO",
+   "stop_gap_pct": 5,
+   "review_after_months": 12
+  },
   "cdr_holdings": {
    "CRWD": 5,
    "MU": 10
@@ -11522,12 +11532,12 @@
    "value": 0,
    "pct": 0.0,
    "ticker": "VOO",
-   "target_pct": 40
+   "target_pct": 30
   },
   "active": {
    "value": 462.31,
    "pct": 19.0,
-   "target_pct": 10,
+   "target_pct": 50,
    "n": 2
   },
   "value": {
@@ -11600,7 +11610,7 @@
    "setup": "none",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 50.484207,
+   "fwd_pe": 50.495033,
    "next_earnings": "2027-02-25",
    "range_lo": 321.29,
    "range_hi": 355.33,
@@ -11669,7 +11679,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 25.726423,
+   "fwd_pe": 25.699318,
    "next_earnings": "2027-01-26",
    "range_lo": 458.12,
    "range_hi": 475.47,
@@ -11692,7 +11702,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 80.98903,
+   "fwd_pe": 81.66529,
    "next_earnings": "2027-02-01",
    "range_lo": 226.5,
    "range_hi": 245.17,
@@ -11784,7 +11794,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 25.90707,
+   "fwd_pe": 25.903965,
    "next_earnings": "2027-01-28",
    "range_lo": 762.27,
    "range_hi": 804.77,
@@ -11899,7 +11909,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 203.6688,
+   "fwd_pe": 211.53413,
    "next_earnings": "2027-02-09",
    "range_lo": 448.28,
    "range_hi": 501.19,
@@ -12014,7 +12024,7 @@
    "setup": "breakout",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 51.086758,
+   "fwd_pe": 51.11216,
    "next_earnings": "2027-02-04",
    "range_lo": 219.82,
    "range_hi": 240.22,
@@ -12083,7 +12093,7 @@
    "setup": "pullback",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 17.920784,
+   "fwd_pe": 17.908566,
    "next_earnings": "2027-02-03",
    "range_lo": 304.93,
    "range_hi": 319.12,
@@ -12244,7 +12254,7 @@
    "setup": "none",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 12.828481,
+   "fwd_pe": 12.828488,
    "next_earnings": "2027-01-29",
    "range_lo": 218.25,
    "range_hi": 227.99,
@@ -12336,7 +12346,7 @@
    "setup": "none",
    "triggered": false,
    "eligible": true,
-   "fwd_pe": 9.891294,
+   "fwd_pe": 9.902021,
    "next_earnings": "2027-03-29",
    "range_lo": 32.71,
    "range_hi": 35.02,
@@ -12502,7 +12512,7 @@
     "revenue +103% y/y",
     "fwd P/E 8 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average); first sign: a close above its 50-day ($168.60, +19.7% away)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average); first sign: a close above its 50-day ($168.60, +19.7% away)",
    "ready": false,
    "held": true,
    "cdr": true
@@ -12522,7 +12532,7 @@
     "revenue +366% y/y",
     "fwd P/E 4 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average); first sign: a close above its 50-day ($779.32, +1.1% away)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average); first sign: a close above its 50-day ($779.32, +1.1% away)",
    "ready": false,
    "held": true,
    "cdr": true
@@ -12534,7 +12544,7 @@
    "price": 487.62,
    "off_high_pct": -26.0,
    "revenue_growth_pct": 44.7,
-   "fwd_pe": 27.6,
+   "fwd_pe": 27.7,
    "peg": 0.62,
    "analyst_upside_pct": 31.9,
    "quality": 90,
@@ -12542,7 +12552,7 @@
     "revenue +45% y/y",
     "fwd P/E 28 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now #74)",
+   "status": "waiting: needs to climb back into the top 5 (now #74)",
    "ready": false,
    "held": true,
    "cdr": true
@@ -12562,7 +12572,7 @@
     "revenue +97% y/y",
     "fwd P/E 13 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now #52)",
+   "status": "waiting: needs to climb back into the top 5 (now #52)",
    "ready": false,
    "held": false,
    "cdr": true
@@ -12582,7 +12592,7 @@
     "revenue +51% y/y",
     "fwd P/E 15 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average); first sign: a close above its 50-day ($376.68, +7.7% away)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average); first sign: a close above its 50-day ($376.68, +7.7% away)",
    "ready": false,
    "held": false,
    "cdr": false
@@ -12602,7 +12612,7 @@
     "revenue +55% y/y",
     "fwd P/E 21 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average); first sign: a close above its 50-day ($1,444.38, +5.8% away)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average); first sign: a close above its 50-day ($1,444.38, +5.8% away)",
    "ready": false,
    "held": false,
    "cdr": false
@@ -12622,7 +12632,7 @@
     "revenue +38% y/y",
     "fwd P/E 11 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average)",
    "ready": false,
    "held": false,
    "cdr": true
@@ -12642,7 +12652,7 @@
     "revenue +53% y/y",
     "fwd P/E 12 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average); first sign: a close above its 50-day ($352.58, +16.7% away)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average); first sign: a close above its 50-day ($352.58, +16.7% away)",
    "ready": false,
    "held": false,
    "cdr": true
@@ -12662,7 +12672,7 @@
     "revenue +54% y/y",
     "fwd P/E 15 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average); first sign: a close above its 50-day ($214.59, +18.4% away)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average); first sign: a close above its 50-day ($214.59, +18.4% away)",
    "ready": false,
    "held": false,
    "cdr": false
@@ -12682,7 +12692,7 @@
     "revenue +56% y/y",
     "fwd P/E 23 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now #29)",
+   "status": "waiting: needs to climb back into the top 5 (now #29)",
    "ready": false,
    "held": false,
    "cdr": false
@@ -12694,7 +12704,7 @@
    "price": 143.69,
    "off_high_pct": -34.3,
    "revenue_growth_pct": 39.1,
-   "fwd_pe": 19.3,
+   "fwd_pe": 19.0,
    "peg": 0.49,
    "analyst_upside_pct": 17.6,
    "quality": 90,
@@ -12702,7 +12712,7 @@
     "revenue +39% y/y",
     "fwd P/E 19 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average); first sign: a close above its 50-day ($162.09, +12.8% away)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average); first sign: a close above its 50-day ($162.09, +12.8% away)",
    "ready": false,
    "held": false,
    "cdr": false
@@ -12714,7 +12724,7 @@
    "price": 186.97,
    "off_high_pct": -50.7,
    "revenue_growth_pct": 61.2,
-   "fwd_pe": 18.8,
+   "fwd_pe": 18.9,
    "peg": 0.31,
    "analyst_upside_pct": 64.1,
    "quality": 90,
@@ -12722,7 +12732,7 @@
     "revenue +61% y/y",
     "fwd P/E 19 is cheap for its growth"
    ],
-   "status": "waiting: needs to climb back into the top 2 (now unranked: below its 200-day average); first sign: a close above its 50-day ($195.90, +4.8% away)",
+   "status": "waiting: needs to climb back into the top 5 (now unranked: below its 200-day average); first sign: a close above its 50-day ($195.90, +4.8% away)",
    "ready": false,
    "held": false,
    "cdr": false
@@ -12797,5 +12807,19 @@
    "The market's 'fear gauge'. Below 20 is calm; above 28 is stressed."
   ]
  ],
- "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+ "cad_core": "VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)",
+ "tracker": {
+  "name": "VOO 70% / SPMO 30%",
+  "start": "2027-01-04",
+  "bench": "VOO",
+  "mix": {
+   "VOO": 70,
+   "SPMO": 30
+  },
+  "stop_gap_pct": 5,
+  "review_after_months": 12,
+  "review_date": "2028-01-04",
+  "status": "waiting",
+  "message": "Paper tracking starts 2027-01-04. No money is involved."
+ }
 }
