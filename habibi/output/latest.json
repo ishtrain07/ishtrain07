@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 06:05 ET",
+ "generated_at": "2026-12-24 06:07 ET",
  "date": "2026-12-24",
  "mode": "plan",
  "regime": {
@@ -16,18 +16,18 @@
   {
    "ticker": "ES=F",
    "label": "S&P 500 futures",
-   "last": 7456.25,
-   "d1": 0.2,
-   "d5": 3.61,
-   "m1": 3.31
+   "last": 7457.0,
+   "d1": 0.21,
+   "d5": 3.62,
+   "m1": 3.32
   },
   {
    "ticker": "NQ=F",
    "label": "Nasdaq 100 futures",
-   "last": 28199.5,
-   "d1": 0.2,
-   "d5": 2.97,
-   "m1": 7.32
+   "last": 28201.0,
+   "d1": 0.21,
+   "d5": 2.98,
+   "m1": 7.33
   },
   {
    "ticker": "SPY",
@@ -72,34 +72,34 @@
   {
    "ticker": "DX-Y.NYB",
    "label": "US Dollar index",
-   "last": 106.28,
-   "d1": -0.09,
-   "d5": 0.21,
-   "m1": 2.38
+   "last": 106.25,
+   "d1": -0.11,
+   "d5": 0.19,
+   "m1": 2.35
   },
   {
    "ticker": "CL=F",
    "label": "WTI crude",
-   "last": 81.04,
-   "d1": -0.31,
-   "d5": -0.58,
-   "m1": -1.23
+   "last": 81.02,
+   "d1": -0.33,
+   "d5": -0.6,
+   "m1": -1.26
   },
   {
    "ticker": "GC=F",
    "label": "Gold",
-   "last": 3663.0,
-   "d1": 1.23,
-   "d5": -1.92,
-   "m1": 2.84
+   "last": 3663.4,
+   "d1": 1.24,
+   "d5": -1.91,
+   "m1": 2.85
   },
   {
    "ticker": "BTC-USD",
    "label": "Bitcoin",
-   "last": 48152.53,
-   "d1": 2.45,
-   "d5": 2.35,
-   "m1": -8.73
+   "last": 48165.76,
+   "d1": 2.48,
+   "d5": 2.38,
+   "m1": -8.71
   },
   {
    "ticker": "^N225",
@@ -128,10 +128,10 @@
   {
    "ticker": "^FTSE",
    "label": "FTSE 100 (UK)",
-   "last": 10948.89,
-   "d1": 0.38,
-   "d5": 3.33,
-   "m1": 5.01
+   "last": 10948.27,
+   "d1": 0.37,
+   "d5": 3.32,
+   "m1": 5.0
   },
   {
    "ticker": "^NSEI",
@@ -163,7 +163,7 @@
   "10Y yield 5.03% (+2.2% over a month): stable, neutral.",
   "Dollar +2.4% over a month: strong dollar is a headwind for multinationals.",
   "Global overnight: Nikkei +0.7%, Hang Seng +0.5%, DAX +1.4%, Nifty 50 -1.0%.",
-  "US futures: S&P 500 futures +0.20%, Nasdaq 100 futures +0.20%.",
+  "US futures: S&P 500 futures +0.21%, Nasdaq 100 futures +0.21%.",
   "Choppy market (below the 50-day or VIX elevated): weekly buys continue at normal size; the ranking already favours steadier names. New buys stop only if the light turns RED."
  ],
  "macro_tilts": [
@@ -11881,7 +11881,7 @@
    "range_hi": 698.99,
    "range_lo_pct": 7.0,
    "range_hi_pct": 14.1,
-   "analyst_target": 641.15,
+   "analyst_target": 641.09,
    "analyst_upside": 4.6,
    "cdr": false
   },
