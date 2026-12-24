@@ -3,11 +3,11 @@
  "notes": "Does a rule-based (dynamic) VOO/SPMO mix beat the fixed 70/30? And what if outside money sits in the Nasdaq 100?\n\nResearch only. Rules, fixed before the run (decided at each month's last close, traded next day,\n0.1% cost on the amount traded):\n  FIXED  VOO 70% / SPMO 30%, rebalanced each quarter (the mix already being paper-tracked)\n  R1     Relative trend: VOO 70 / SPMO 30 while SPMO's 12-month return beats VOO's, else VOO 100%.\n  R2     Market trend: VOO 70 / SPMO 30 while VOO is above its 200-day average, else VOO 100%\n         (momentum funds tend to fall hardest in sharp rebounds after a bear market).\nBenchmark: VOO 100%.\n\nOutside money: a separate monthly investment in a Nasdaq 100 fund is modelled as QQQ (in USD; the\nrupee/dollar effect is not modelled), held beside this account at 0%, 50% and 100% of the account's\nsize. For each, the combined result and an estimate of how much of the combined money is in Nasdaq 100\ncompanies, using look-through overlaps with the Nasdaq 100 of about 54% for VOO and 43% for SPMO\n(public overlap tools, late 2026; they move as the funds rebalance).",
  "period": [
   "2016-07-28",
-  "2026-12-24"
+  "2026-12-23"
  ],
  "account_only": {
   "VOO 100%": {
-   "cagr_pct": 14.4,
+   "cagr_pct": 14.3,
    "max_dd_pct": -34.0,
    "by_year": {
     "2016": 4.3,
@@ -20,10 +20,10 @@
     "2023": 26.3,
     "2024": 25.0,
     "2025": 17.8,
-    "2026": 9.8
+    "2026": 9.0
    },
    "rolling_3y_vs_voo": {
-    "windows": 1862,
+    "windows": 1861,
     "beat_voo_pct": 0.0,
     "median_gap_pct_per_year": 0.0,
     "worst_gap_pct_per_year": 0.0,
@@ -31,7 +31,7 @@
    }
   },
   "FIXED VOO 70 / SPMO 30": {
-   "cagr_pct": 15.5,
+   "cagr_pct": 15.4,
    "max_dd_pct": -33.1,
    "by_year": {
     "2016": 3.4,
@@ -44,10 +44,10 @@
     "2023": 23.8,
     "2024": 31.1,
     "2025": 20.5,
-    "2026": 10.1
+    "2026": 9.5
    },
    "rolling_3y_vs_voo": {
-    "windows": 1862,
+    "windows": 1861,
     "beat_voo_pct": 73.1,
     "median_gap_pct_per_year": 1.1,
     "worst_gap_pct_per_year": -1.6,
@@ -68,11 +68,11 @@
     "2023": 23.0,
     "2024": 29.2,
     "2025": 20.4,
-    "2026": 10.3
+    "2026": 9.4
    },
    "rolling_3y_vs_voo": {
-    "windows": 1862,
-    "beat_voo_pct": 53.1,
+    "windows": 1861,
+    "beat_voo_pct": 53.0,
     "median_gap_pct_per_year": 0.1,
     "worst_gap_pct_per_year": -2.1,
     "best_gap_pct_per_year": 5.0
@@ -80,7 +80,7 @@
    "switches": 12
   },
   "R2 market trend": {
-   "cagr_pct": 14.7,
+   "cagr_pct": 14.6,
    "max_dd_pct": -33.8,
    "by_year": {
     "2016": 3.4,
@@ -93,10 +93,10 @@
     "2023": 26.1,
     "2024": 31.0,
     "2025": 17.5,
-    "2026": 7.7
+    "2026": 7.0
    },
    "rolling_3y_vs_voo": {
-    "windows": 1862,
+    "windows": 1861,
     "beat_voo_pct": 59.4,
     "median_gap_pct_per_year": 0.7,
     "worst_gap_pct_per_year": -1.7,
@@ -108,7 +108,7 @@
  "with_outside_nasdaq100": {
   "none": {
    "VOO 100%": {
-    "cagr_pct": 14.4,
+    "cagr_pct": 14.3,
     "max_dd_pct": -34.0,
     "by_year": {
      "2016": 4.3,
@@ -121,10 +121,10 @@
      "2023": 26.3,
      "2024": 25.0,
      "2025": 17.8,
-     "2026": 9.8
+     "2026": 9.0
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 0.0,
      "median_gap_pct_per_year": 0.0,
      "worst_gap_pct_per_year": 0.0,
@@ -134,7 +134,7 @@
     "note": "rolling_3y_vs_voo here compares with VOO-only in this account plus the same outside money"
    },
    "FIXED VOO 70 / SPMO 30": {
-    "cagr_pct": 15.5,
+    "cagr_pct": 15.4,
     "max_dd_pct": -33.1,
     "by_year": {
      "2016": 3.4,
@@ -147,10 +147,10 @@
      "2023": 23.8,
      "2024": 31.1,
      "2025": 20.5,
-     "2026": 10.1
+     "2026": 9.5
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 73.1,
      "median_gap_pct_per_year": 1.1,
      "worst_gap_pct_per_year": -1.6,
@@ -173,11 +173,11 @@
      "2023": 23.0,
      "2024": 29.2,
      "2025": 20.4,
-     "2026": 10.3
+     "2026": 9.4
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
-     "beat_voo_pct": 53.1,
+     "windows": 1861,
+     "beat_voo_pct": 53.0,
      "median_gap_pct_per_year": 0.1,
      "worst_gap_pct_per_year": -2.1,
      "best_gap_pct_per_year": 5.0
@@ -186,7 +186,7 @@
     "note": "rolling_3y_vs_voo here compares with VOO-only in this account plus the same outside money"
    },
    "R2 market trend": {
-    "cagr_pct": 14.7,
+    "cagr_pct": 14.6,
     "max_dd_pct": -33.8,
     "by_year": {
      "2016": 3.4,
@@ -199,10 +199,10 @@
      "2023": 26.1,
      "2024": 31.0,
      "2025": 17.5,
-     "2026": 7.7
+     "2026": 7.0
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 59.4,
      "median_gap_pct_per_year": 0.7,
      "worst_gap_pct_per_year": -1.7,
@@ -214,7 +214,7 @@
   },
   "half the account's size": {
    "VOO 100%": {
-    "cagr_pct": 16.2,
+    "cagr_pct": 16.1,
     "max_dd_pct": -31.9,
     "by_year": {
      "2016": 4.1,
@@ -227,10 +227,10 @@
      "2023": 35.5,
      "2024": 25.2,
      "2025": 18.8,
-     "2026": 10.5
+     "2026": 9.7
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 0.0,
      "median_gap_pct_per_year": 0.0,
      "worst_gap_pct_per_year": 0.0,
@@ -240,7 +240,7 @@
     "note": "rolling_3y_vs_voo here compares with VOO-only in this account plus the same outside money"
    },
    "FIXED VOO 70 / SPMO 30": {
-    "cagr_pct": 16.9,
+    "cagr_pct": 16.8,
     "max_dd_pct": -31.3,
     "by_year": {
      "2016": 3.5,
@@ -253,10 +253,10 @@
      "2023": 33.8,
      "2024": 29.3,
      "2025": 20.6,
-     "2026": 10.6
+     "2026": 9.9
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 71.8,
      "median_gap_pct_per_year": 0.7,
      "worst_gap_pct_per_year": -1.0,
@@ -266,7 +266,7 @@
     "note": "rolling_3y_vs_voo here compares with VOO-only in this account plus the same outside money"
    },
    "R1 relative trend": {
-    "cagr_pct": 16.3,
+    "cagr_pct": 16.2,
     "max_dd_pct": -31.9,
     "by_year": {
      "2016": 4.1,
@@ -279,10 +279,10 @@
      "2023": 33.2,
      "2024": 28.0,
      "2025": 20.6,
-     "2026": 10.7
+     "2026": 9.9
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 53.3,
      "median_gap_pct_per_year": 0.0,
      "worst_gap_pct_per_year": -1.4,
@@ -305,10 +305,10 @@
      "2023": 35.4,
      "2024": 29.2,
      "2025": 18.6,
-     "2026": 8.9
+     "2026": 8.3
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 59.3,
      "median_gap_pct_per_year": 0.5,
      "worst_gap_pct_per_year": -1.1,
@@ -320,7 +320,7 @@
   },
   "same size as the account": {
    "VOO 100%": {
-    "cagr_pct": 17.0,
+    "cagr_pct": 16.9,
     "max_dd_pct": -30.9,
     "by_year": {
      "2016": 4.0,
@@ -333,10 +333,10 @@
      "2023": 40.2,
      "2024": 25.3,
      "2025": 19.3,
-     "2026": 10.7
+     "2026": 10.0
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 0.0,
      "median_gap_pct_per_year": 0.0,
      "worst_gap_pct_per_year": 0.0,
@@ -359,10 +359,10 @@
      "2023": 38.9,
      "2024": 28.4,
      "2025": 20.7,
-     "2026": 10.8
+     "2026": 10.2
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 71.4,
      "median_gap_pct_per_year": 0.5,
      "worst_gap_pct_per_year": -0.8,
@@ -385,11 +385,11 @@
      "2023": 38.4,
      "2024": 27.4,
      "2025": 20.6,
-     "2026": 10.9
+     "2026": 10.1
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
-     "beat_voo_pct": 53.7,
+     "windows": 1861,
+     "beat_voo_pct": 53.6,
      "median_gap_pct_per_year": 0.0,
      "worst_gap_pct_per_year": -1.0,
      "best_gap_pct_per_year": 2.5
@@ -398,7 +398,7 @@
     "note": "rolling_3y_vs_voo here compares with VOO-only in this account plus the same outside money"
    },
    "R2 market trend": {
-    "cagr_pct": 17.2,
+    "cagr_pct": 17.1,
     "max_dd_pct": -30.8,
     "by_year": {
      "2016": 3.5,
@@ -411,10 +411,10 @@
      "2023": 40.1,
      "2024": 28.3,
      "2025": 19.2,
-     "2026": 9.6
+     "2026": 8.9
     },
     "rolling_3y_vs_voo": {
-     "windows": 1862,
+     "windows": 1861,
      "beat_voo_pct": 59.3,
      "median_gap_pct_per_year": 0.3,
      "worst_gap_pct_per_year": -0.8,
