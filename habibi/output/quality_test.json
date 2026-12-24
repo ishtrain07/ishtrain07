@@ -3,7 +3,7 @@
  "notes": "Fair test of the quality-dip idea, using only company financials known on each test date (research only).\n\nThe live quality-dip part (growth.value_plan) scores stocks on today's Yahoo figures (revenue growth,\nforward P/E), which cannot be tested back in time. Here every figure comes from SEC filings\n(data.sec.gov \"companyfacts\"), and a figure is used only after the date its annual report was filed.\n\nVariants, fixed before the run (monthly decision at the month's last close, filled at the next open,\nup to 5 names at 20% each, unused slots stay in cash):\n\n  Q0 Quality dip (close to the live rules): at least 20% below the 52-week high, revenue growth >= 10%,\n     profitable, return on assets >= 5%, trailing P/E / growth <= 1.5. Sell if revenue shrinks more than\n     5% or the company turns a loss, or at -35% from cost (disaster stop); sell half at +40%.\n  Q1 Q0 + \"the fall has stopped\": also needs the price back above its 50-day average when bought.\n  Q2 Quality only (control): the 5 best by return on assets among names passing the quality rules,\n     no dip needed. Tells us whether the dip adds anything.\n  Q3 Dip only (control): the 5 furthest below their 52-week high among liquid large caps, no quality\n     rules. Tells us whether the quality filter adds anything.\n\nStock list: the same rule-based pool as fair_test.py (150 most-traded large caps on each date).\nPrices used for P/E are put back to how they were quoted at the time (later stock splits undone), since\nfilings report the share count of their own date. Limits: annual reports only (figures can be up to ~15 months old); P/E is trailing, not forward;\nthe pool is today's companies (survivorship); banks and insurers often lack comparable revenue tags.",
  "period": [
   "2017-12-27",
-  "2026-12-23"
+  "2026-12-24"
  ],
  "companies_with_sec_data": 222,
  "missing_sec": [],
@@ -187,7 +187,7 @@
  ],
  "baselines": {
   "SPY": {
-   "total_pct": 214.8,
+   "total_pct": 217.2,
    "max_dd_pct": -33.7,
    "p3m_gain10": 16.1,
    "p3m_gain20": 0.9,
@@ -199,7 +199,7 @@
    "p6m_loss": 22.3,
    "med6m": 8.2,
    "worst6m": -24.4,
-   "cagr_pct": 13.6,
+   "cagr_pct": 13.7,
    "by_year": {
     "2017": -0.2,
     "2018": -4.6,
@@ -210,15 +210,15 @@
     "2023": 26.2,
     "2024": 24.9,
     "2025": 17.7,
-    "2026": 8.9
+    "2026": 9.8
    }
   },
   "QQQ": {
-   "total_pct": 358.2,
+   "total_pct": 360.7,
    "max_dd_pct": -35.1,
    "p3m_gain10": 27.6,
    "p3m_gain20": 5.9,
-   "p3m_loss": 28.4,
+   "p3m_loss": 28.5,
    "med3m": 5.4,
    "worst3m": -23.5,
    "p6m_gain10": 56.6,
@@ -237,11 +237,11 @@
     "2023": 54.9,
     "2024": 25.6,
     "2025": 20.8,
-    "2026": 10.8
+    "2026": 11.4
    }
   },
   "equal-weight stock list": {
-   "total_pct": 275.7,
+   "total_pct": 278.4,
    "max_dd_pct": -36.4,
    "p3m_gain10": 19.1,
    "p3m_gain20": 1.8,
@@ -253,7 +253,7 @@
    "p6m_loss": 18.1,
    "med6m": 8.8,
    "worst6m": -26.6,
-   "cagr_pct": 15.9,
+   "cagr_pct": 16.0,
    "by_year": {
     "2017": -0.4,
     "2018": -3.2,
@@ -264,18 +264,18 @@
     "2023": 31.2,
     "2024": 19.8,
     "2025": 19.6,
-    "2026": 15.4
+    "2026": 16.2
    }
   }
  },
  "variants": {
   "Q0": {
    "cost 0.1%": {
-    "total_pct": 303.4,
+    "total_pct": 305.4,
     "max_dd_pct": -38.4,
     "p3m_gain10": 29.6,
     "p3m_gain20": 9.5,
-    "p3m_loss": 32.0,
+    "p3m_loss": 32.1,
     "med3m": 4.5,
     "worst3m": -31.2,
     "p6m_gain10": 47.8,
@@ -300,7 +300,7 @@
      "2023": 38.9,
      "2024": 9.3,
      "2025": 31.6,
-     "2026": 24.1
+     "2026": 24.7
     },
     "most_held_months": {
      "REGN": 105,
@@ -321,7 +321,7 @@
     }
    },
    "cost 0.5% (stress)": {
-    "total_pct": 297.5,
+    "total_pct": 299.4,
     "max_dd_pct": -38.8,
     "p3m_gain10": 29.6,
     "p3m_gain20": 9.4,
@@ -339,7 +339,7 @@
      "quality broke": 8,
      "stop": 7
     },
-    "cagr_pct": 16.6,
+    "cagr_pct": 16.7,
     "by_year": {
      "2017": 0.0,
      "2018": -15.2,
@@ -350,7 +350,7 @@
      "2023": 39.1,
      "2024": 9.1,
      "2025": 31.3,
-     "2026": 24.4
+     "2026": 25.1
     },
     "most_held_months": {
      "REGN": 105,
@@ -371,7 +371,7 @@
     }
    },
    "without the 15 biggest winners, cost 0.1%": {
-    "total_pct": 112.4,
+    "total_pct": 112.0,
     "max_dd_pct": -43.7,
     "p3m_gain10": 24.5,
     "p3m_gain20": 6.6,
@@ -380,7 +380,7 @@
     "worst3m": -29.9,
     "p6m_gain10": 33.6,
     "p6m_gain20": 15.1,
-    "p6m_loss": 33.0,
+    "p6m_loss": 33.1,
     "med6m": 5.8,
     "worst6m": -37.8,
     "trades": 19,
@@ -400,7 +400,7 @@
      "2023": 22.4,
      "2024": -11.8,
      "2025": 44.0,
-     "2026": 4.3
+     "2026": 4.1
     }
    },
    "verdict": {
@@ -415,7 +415,7 @@
   },
   "Q1": {
    "cost 0.1%": {
-    "total_pct": 186.9,
+    "total_pct": 186.8,
     "max_dd_pct": -40.8,
     "p3m_gain10": 26.0,
     "p3m_gain20": 2.9,
@@ -465,16 +465,16 @@
     }
    },
    "cost 0.5% (stress)": {
-    "total_pct": 182.7,
+    "total_pct": 182.5,
     "max_dd_pct": -41.0,
-    "p3m_gain10": 25.9,
+    "p3m_gain10": 25.8,
     "p3m_gain20": 2.8,
     "p3m_loss": 34.3,
     "med3m": 3.6,
     "worst3m": -29.3,
     "p6m_gain10": 43.9,
     "p6m_gain20": 16.2,
-    "p6m_loss": 22.6,
+    "p6m_loss": 22.7,
     "med6m": 8.0,
     "worst6m": -36.8,
     "trades": 10,
@@ -483,7 +483,7 @@
      "quality broke": 7,
      "stop": 3
     },
-    "cagr_pct": 12.3,
+    "cagr_pct": 12.2,
     "by_year": {
      "2017": 0.0,
      "2018": -1.4,
@@ -494,7 +494,7 @@
      "2023": 37.4,
      "2024": 1.2,
      "2025": 31.8,
-     "2026": -4.6
+     "2026": -4.7
     },
     "most_held_months": {
      "REGN": 104,
@@ -515,12 +515,12 @@
     }
    },
    "without the 15 biggest winners, cost 0.1%": {
-    "total_pct": 270.5,
+    "total_pct": 270.6,
     "max_dd_pct": -33.6,
     "p3m_gain10": 26.0,
     "p3m_gain20": 3.1,
     "p3m_loss": 30.8,
-    "med3m": 4.0,
+    "med3m": 3.9,
     "worst3m": -21.9,
     "p6m_gain10": 44.7,
     "p6m_gain20": 16.7,
@@ -544,7 +544,7 @@
      "2023": 40.0,
      "2024": 13.0,
      "2025": 26.4,
-     "2026": 2.1
+     "2026": 2.2
     }
    },
    "verdict": {
@@ -559,16 +559,16 @@
   },
   "Q2": {
    "cost 0.1%": {
-    "total_pct": 431.9,
+    "total_pct": 432.1,
     "max_dd_pct": -37.6,
     "p3m_gain10": 36.9,
     "p3m_gain20": 6.8,
-    "p3m_loss": 26.6,
+    "p3m_loss": 26.7,
     "med3m": 6.4,
     "worst3m": -34.3,
     "p6m_gain10": 61.3,
     "p6m_gain20": 28.2,
-    "p6m_loss": 20.4,
+    "p6m_loss": 20.5,
     "med6m": 13.2,
     "worst6m": -31.2,
     "trades": 76,
@@ -609,14 +609,14 @@
     }
    },
    "cost 0.5% (stress)": {
-    "total_pct": 381.1,
+    "total_pct": 381.4,
     "max_dd_pct": -38.1,
     "p3m_gain10": 36.4,
     "p3m_gain20": 6.5,
     "p3m_loss": 27.6,
     "med3m": 6.2,
     "worst3m": -34.8,
-    "p6m_gain10": 59.5,
+    "p6m_gain10": 59.4,
     "p6m_gain20": 27.0,
     "p6m_loss": 21.7,
     "med6m": 12.7,
@@ -638,7 +638,7 @@
      "2023": 43.4,
      "2024": 22.2,
      "2025": 40.1,
-     "2026": -2.7
+     "2026": -2.6
     },
     "most_held_months": {
      "LRCX": 96,
@@ -659,7 +659,7 @@
     }
    },
    "without the 15 biggest winners, cost 0.1%": {
-    "total_pct": 528.5,
+    "total_pct": 531.3,
     "max_dd_pct": -35.1,
     "p3m_gain10": 33.8,
     "p3m_gain20": 9.7,
@@ -688,7 +688,7 @@
      "2023": 38.7,
      "2024": -0.9,
      "2025": 51.2,
-     "2026": 54.5
+     "2026": 55.2
     }
    },
    "verdict": {
@@ -703,16 +703,16 @@
   },
   "Q3": {
    "cost 0.1%": {
-    "total_pct": 451.4,
+    "total_pct": 457.4,
     "max_dd_pct": -48.5,
     "p3m_gain10": 40.9,
     "p3m_gain20": 18.6,
     "p3m_loss": 34.0,
     "med3m": 6.9,
     "worst3m": -47.9,
-    "p6m_gain10": 49.9,
+    "p6m_gain10": 49.8,
     "p6m_gain20": 34.5,
-    "p6m_loss": 31.5,
+    "p6m_loss": 31.6,
     "med6m": 9.8,
     "worst6m": -43.2,
     "trades": 50,
@@ -720,7 +720,7 @@
     "exits": {
      "recovered": 50
     },
-    "cagr_pct": 20.9,
+    "cagr_pct": 21.1,
     "by_year": {
      "2017": 0.0,
      "2018": 7.6,
@@ -731,7 +731,7 @@
      "2023": 115.0,
      "2024": 23.5,
      "2025": 24.0,
-     "2026": -17.3
+     "2026": -16.4
     },
     "most_held_months": {
      "LULU": 26,
@@ -752,14 +752,14 @@
     }
    },
    "cost 0.5% (stress)": {
-    "total_pct": 407.5,
+    "total_pct": 413.0,
     "max_dd_pct": -48.7,
     "p3m_gain10": 40.3,
     "p3m_gain20": 18.2,
     "p3m_loss": 34.5,
     "med3m": 6.6,
     "worst3m": -48.2,
-    "p6m_gain10": 49.0,
+    "p6m_gain10": 48.9,
     "p6m_gain20": 34.0,
     "p6m_loss": 32.5,
     "med6m": 9.4,
@@ -769,7 +769,7 @@
     "exits": {
      "recovered": 50
     },
-    "cagr_pct": 19.8,
+    "cagr_pct": 19.9,
     "by_year": {
      "2017": 0.0,
      "2018": 6.9,
@@ -780,7 +780,7 @@
      "2023": 112.7,
      "2024": 22.1,
      "2025": 22.8,
-     "2026": -17.8
+     "2026": -16.9
     },
     "most_held_months": {
      "LULU": 26,
@@ -801,7 +801,7 @@
     }
    },
    "without the 15 biggest winners, cost 0.1%": {
-    "total_pct": 75.0,
+    "total_pct": 77.0,
     "max_dd_pct": -66.7,
     "p3m_gain10": 28.6,
     "p3m_gain20": 15.5,
@@ -810,7 +810,7 @@
     "worst3m": -62.1,
     "p6m_gain10": 39.8,
     "p6m_gain20": 23.4,
-    "p6m_loss": 39.2,
+    "p6m_loss": 39.3,
     "med6m": 5.0,
     "worst6m": -60.2,
     "trades": 47,
@@ -818,7 +818,7 @@
     "exits": {
      "recovered": 47
     },
-    "cagr_pct": 6.4,
+    "cagr_pct": 6.6,
     "by_year": {
      "2017": 0.0,
      "2018": -17.1,
@@ -829,7 +829,7 @@
      "2023": 78.9,
      "2024": 32.9,
      "2025": 17.0,
-     "2026": -17.2
+     "2026": -16.3
     }
    },
    "verdict": {
@@ -863,14 +863,14 @@
    "KLAC"
   ],
   "Q2 base": {
-   "total_pct": 381.1,
+   "total_pct": 381.4,
    "max_dd_pct": -38.1,
    "p3m_gain10": 36.4,
    "p3m_gain20": 6.5,
    "p3m_loss": 27.6,
    "med3m": 6.2,
    "worst3m": -34.8,
-   "p6m_gain10": 59.5,
+   "p6m_gain10": 59.4,
    "p6m_gain20": 27.0,
    "p6m_loss": 21.7,
    "med6m": 12.7,
@@ -892,29 +892,29 @@
     "2023": 43.4,
     "2024": 22.2,
     "2025": 40.1,
-    "2026": -2.7
+    "2026": -2.6
    },
    "contribution_pct_of_start": {
-    "LRCX": 285.4,
-    "NVDA": 52.5,
+    "LRCX": 284.4,
+    "NVDA": 53.3,
     "ANET": 39.6,
     "LULU": -33.4,
     "REGN": 32.5,
     "AVGO": 30.2,
-    "WDC": -23.7,
+    "WDC": -24.6,
     "UBER": -16.8,
     "AMD": 16.4,
     "NFLX": -15.3,
     "VRTX": 15.1,
     "AMAT": 11.1,
     "CMG": -10.8,
-    "ADBE": -10.7,
     "KLAC": -9.2,
     "AAPL": 8.6,
+    "ADBE": -8.3,
     "CSX": 8.1,
     "LLY": 6.5,
-    "MA": 5.9,
-    "COP": 5.9
+    "MU": -6.2,
+    "MA": 5.9
    },
    "most_held_months": {
     "LRCX": 96,
@@ -936,24 +936,24 @@
   },
   "which of the 15 biggest winners Q2 held, and their gain/loss (% of start)": {
    "AMD": 16.4,
-   "NVDA": 52.5,
+   "NVDA": 53.3,
    "AVGO": 30.2,
-   "MU": null,
+   "MU": -6.2,
    "LLY": 6.5,
    "ANET": 39.6,
    "KLAC": -9.2
   },
   "Q2 without the 15 biggest winners": {
-   "total_pct": 496.4,
+   "total_pct": 499.1,
    "max_dd_pct": -36.4,
    "p3m_gain10": 32.8,
    "p3m_gain20": 10.0,
-   "p3m_loss": 29.4,
+   "p3m_loss": 29.5,
    "med3m": 5.7,
    "worst3m": -22.6,
    "p6m_gain10": 51.4,
-   "p6m_gain20": 23.8,
-   "p6m_loss": 22.4,
+   "p6m_gain20": 23.7,
+   "p6m_loss": 22.5,
    "med6m": 10.7,
    "worst6m": -29.4,
    "trades": 64,
@@ -973,20 +973,20 @@
     "2023": 38.4,
     "2024": -1.1,
     "2025": 49.8,
-    "2026": 55.3
+    "2026": 56.0
    },
    "contribution_pct_of_start": {
-    "LRCX": 419.3,
+    "LRCX": 418.3,
     "REGN": 66.2,
-    "WDC": -25.0,
+    "WDC": -25.9,
     "MA": 24.0,
     "AMAT": 20.5,
     "VRTX": 18.6,
     "MRVL": 17.1,
     "QCOM": -16.9,
     "MCHP": -16.7,
-    "ADBE": -14.2,
-    "UBER": -11.3,
+    "ADBE": -11.8,
+    "UBER": -11.0,
     "CSX": 9.6,
     "V": 9.5,
     "ORLY": 8.3,
@@ -1016,7 +1016,7 @@
    }
   },
   "Q2 without LRCX": {
-   "total_pct": 147.7,
+   "total_pct": 148.1,
    "max_dd_pct": -35.9,
    "p3m_gain10": 27.7,
    "p3m_gain20": 3.7,
@@ -1025,7 +1025,7 @@
    "worst3m": -32.6,
    "p6m_gain10": 41.6,
    "p6m_gain20": 17.3,
-   "p6m_loss": 30.9,
+   "p6m_loss": 31.0,
    "med6m": 6.9,
    "worst6m": -30.6,
    "trades": 80,
@@ -1045,7 +1045,7 @@
     "2023": 29.8,
     "2024": 17.8,
     "2025": 18.4,
-    "2026": -18.5
+    "2026": -18.4
    },
    "contribution_pct_of_start": {
     "KLAC": 43.9,
@@ -1057,10 +1057,10 @@
     "AMAT": 14.8,
     "MCHP": -13.7,
     "VRTX": 12.9,
-    "NFLX": -11.2,
-    "WDC": -11.1,
+    "WDC": -11.5,
+    "NVDA": 10.8,
     "MA": 10.5,
-    "NVDA": 10.2,
+    "NFLX": -10.4,
     "LULU": -10.0,
     "FCX": 9.6,
     "V": 8.4,
@@ -1088,7 +1088,7 @@
    }
   },
   "Q2 without LRCX and the 15 biggest winners": {
-   "total_pct": 103.2,
+   "total_pct": 104.7,
    "max_dd_pct": -35.2,
    "p3m_gain10": 18.0,
    "p3m_gain20": 3.4,
@@ -1106,7 +1106,7 @@
     "no longer passes": 39,
     "rotate": 37
    },
-   "cagr_pct": 8.2,
+   "cagr_pct": 8.3,
    "by_year": {
     "2017": 0.0,
     "2018": 9.1,
@@ -1117,13 +1117,13 @@
     "2023": 17.1,
     "2024": -14.0,
     "2025": 9.3,
-    "2026": 16.7
+    "2026": 17.5
    },
    "contribution_pct_of_start": {
     "MRVL": 33.5,
     "REGN": 26.2,
+    "VRTX": 23.3,
     "LULU": -23.2,
-    "VRTX": 23.1,
     "MA": 21.4,
     "AMAT": 20.5,
     "CSX": 11.6,
@@ -1132,14 +1132,14 @@
     "VST": 8.7,
     "V": 8.6,
     "INTU": 8.2,
+    "WDC": -8.1,
     "LOW": 7.9,
-    "WDC": -7.8,
     "ORLY": 7.2,
-    "UBER": -7.1,
+    "UBER": -6.9,
     "NKE": -6.8,
     "URI": -6.7,
     "APH": 6.7,
-    "NFLX": -6.0
+    "AAPL": 5.8
    },
    "most_held_months": {
     "REGN": 82,
@@ -1282,20 +1282,20 @@
    "second half": {
     "period": [
      "2022-06-27",
-     "2026-12-23"
+     "2026-12-24"
     ],
     "Q2": {
-     "total_pct": 160.5,
+     "total_pct": 160.7,
      "max_dd_pct": -38.1,
      "p3m_gain10": 43.6,
      "p3m_gain20": 10.0,
-     "p3m_loss": 24.5,
-     "med3m": 7.7,
+     "p3m_loss": 24.6,
+     "med3m": 7.6,
      "worst3m": -34.8,
-     "p6m_gain10": 66.3,
-     "p6m_gain20": 41.7,
+     "p6m_gain10": 66.2,
+     "p6m_gain20": 41.6,
      "p6m_loss": 13.9,
-     "med6m": 16.5,
+     "med6m": 16.4,
      "worst6m": -32.1,
      "trades": 42,
      "win_rate": 64.3,
@@ -1309,22 +1309,22 @@
       "2023": 43.3,
       "2024": 21.7,
       "2025": 40.4,
-      "2026": -2.1
+      "2026": -2.0
      },
      "contribution_pct_of_start": {
-      "LRCX": 149.0,
-      "NVDA": 26.1,
+      "LRCX": 148.4,
+      "NVDA": 26.5,
       "ANET": 17.8,
       "LULU": -16.9,
-      "WDC": -12.8,
+      "WDC": -13.3,
       "REGN": 12.1,
       "UBER": -9.1,
       "AAPL": 8.4,
       "NFLX": -7.9,
-      "MU": -5.9,
-      "ADBE": -5.8,
+      "MU": -6.4,
       "CMG": -5.8,
       "KLAC": -5.2,
+      "ADBE": -4.5,
       "VRTX": 4.2,
       "AVGO": 3.5,
       "COP": 3.2,
@@ -1352,33 +1352,33 @@
      }
     },
     "SPY": {
-     "total_pct": 100.5,
+     "total_pct": 102.1,
      "max_dd_pct": -18.8,
-     "p3m_gain10": 17.4,
+     "p3m_gain10": 17.3,
      "p3m_gain20": 0.6,
      "p3m_loss": 21.9,
      "med3m": 4.6,
      "worst3m": -16.4,
-     "p6m_gain10": 49.0,
+     "p6m_gain10": 48.9,
      "p6m_gain20": 5.2,
      "p6m_loss": 11.2,
      "med6m": 9.9,
      "worst6m": -12.8,
-     "cagr_pct": 16.8,
+     "cagr_pct": 17.0,
      "by_year": {
       "2022": -0.7,
       "2023": 26.2,
       "2024": 24.9,
       "2025": 17.7,
-      "2026": 8.9
+      "2026": 9.8
      }
     },
     "equal-weight stock list": {
-     "total_pct": 124.3,
+     "total_pct": 125.8,
      "max_dd_pct": -19.7,
-     "p3m_gain10": 18.8,
+     "p3m_gain10": 18.7,
      "p3m_gain20": 1.2,
-     "p3m_loss": 20.5,
+     "p3m_loss": 20.6,
      "med3m": 4.9,
      "worst3m": -15.0,
      "p6m_gain10": 52.9,
@@ -1386,19 +1386,19 @@
      "p6m_loss": 4.1,
      "med6m": 10.5,
      "worst6m": -12.3,
-     "cagr_pct": 19.7,
+     "cagr_pct": 19.9,
      "by_year": {
       "2022": 3.3,
       "2023": 31.2,
       "2024": 19.8,
       "2025": 19.6,
-      "2026": 15.4
+      "2026": 16.2
      }
     }
    }
   },
   "Q2 + trim any holding above 30% back to 20%": {
-   "total_pct": 345.0,
+   "total_pct": 344.4,
    "max_dd_pct": -34.8,
    "p3m_gain10": 34.1,
    "p3m_gain20": 5.5,
@@ -1407,7 +1407,7 @@
    "worst3m": -32.1,
    "p6m_gain10": 57.0,
    "p6m_gain20": 22.4,
-   "p6m_loss": 21.6,
+   "p6m_loss": 21.7,
    "med6m": 11.9,
    "worst6m": -28.6,
    "trades": 76,
@@ -1416,7 +1416,7 @@
     "rotate": 40,
     "no longer passes": 36
    },
-   "cagr_pct": 18.1,
+   "cagr_pct": 18.0,
    "by_year": {
     "2017": 0.0,
     "2018": 2.1,
@@ -1427,29 +1427,29 @@
     "2023": 43.4,
     "2024": 22.2,
     "2025": 40.5,
-    "2026": -10.3
+    "2026": -10.4
    },
    "contribution_pct_of_start": {
-    "LRCX": 200.9,
-    "NVDA": 50.9,
+    "LRCX": 200.1,
+    "NVDA": 51.4,
     "REGN": 41.2,
     "ANET": 39.6,
     "LULU": -37.2,
     "LLY": 33.1,
     "AVGO": 30.2,
+    "WDC": -21.4,
     "NFLX": -21.1,
-    "WDC": -20.7,
     "AMD": 16.4,
     "UBER": -15.8,
     "VRTX": 15.1,
     "AMAT": 11.1,
     "CMG": -10.8,
-    "MU": -8.9,
+    "MU": -10.2,
     "KLAC": 8.8,
     "AAPL": 8.6,
     "CSX": 8.1,
     "FCX": 6.4,
-    "ADBE": -6.3
+    "MA": 5.9
    },
    "most_held_months": {
     "LRCX": 96,
@@ -1470,14 +1470,14 @@
    }
   },
   "Q2 + trim, without the 15 biggest winners": {
-   "total_pct": 284.8,
+   "total_pct": 286.6,
    "max_dd_pct": -37.6,
    "p3m_gain10": 26.8,
    "p3m_gain20": 6.1,
    "p3m_loss": 32.0,
    "med3m": 4.5,
    "worst3m": -22.7,
-   "p6m_gain10": 47.8,
+   "p6m_gain10": 47.7,
    "p6m_gain20": 17.0,
    "p6m_loss": 24.1,
    "med6m": 9.1,
@@ -1499,28 +1499,28 @@
     "2023": 31.3,
     "2024": -12.1,
     "2025": 30.5,
-    "2026": 33.1
+    "2026": 33.7
    },
    "contribution_pct_of_start": {
-    "LRCX": 159.7,
+    "LRCX": 159.0,
     "MRVL": 65.8,
     "REGN": 43.6,
     "MA": 24.0,
     "AMAT": 20.5,
     "VRTX": 20.2,
     "QCOM": -18.4,
-    "WDC": -16.2,
+    "WDC": -16.8,
     "MCHP": -15.9,
     "FCX": 11.3,
     "CSX": 11.0,
     "APH": 10.9,
-    "UBER": -9.9,
+    "UBER": -9.6,
     "V": 9.5,
     "ORLY": 9.3,
     "AAPL": 9.3,
-    "NFLX": -9.1,
-    "ADBE": -8.3,
+    "NFLX": -8.0,
     "LULU": -7.0,
+    "ADBE": -6.8,
     "URI": -5.7
    },
    "most_held_months": {
@@ -1542,7 +1542,7 @@
    }
   },
   "Q2 + hold any stock at most 24 months (then 12 months off)": {
-   "total_pct": 214.3,
+   "total_pct": 214.6,
    "max_dd_pct": -35.2,
    "p3m_gain10": 29.4,
    "p3m_gain20": 5.6,
@@ -1551,7 +1551,7 @@
    "worst3m": -29.5,
    "p6m_gain10": 48.3,
    "p6m_gain20": 17.7,
-   "p6m_loss": 27.0,
+   "p6m_loss": 27.1,
    "med6m": 9.4,
    "worst6m": -30.1,
    "trades": 81,
@@ -1572,10 +1572,10 @@
     "2023": 43.5,
     "2024": 21.7,
     "2025": 16.0,
-    "2026": -16.6
+    "2026": -16.5
    },
    "contribution_pct_of_start": {
-    "LRCX": 96.2,
+    "LRCX": 95.6,
     "NVDA": 51.3,
     "ANET": 36.5,
     "LULU": -33.1,
@@ -1583,18 +1583,18 @@
     "LLY": 22.7,
     "AMD": 18.2,
     "AVGO": 18.1,
-    "WDC": -13.5,
+    "WDC": -14.0,
     "AMAT": 11.1,
     "CMG": -10.0,
-    "NFLX": -9.4,
     "UBER": -8.9,
     "KLAC": 8.8,
+    "NFLX": -8.5,
     "CSX": 8.1,
     "AAPL": 7.3,
     "FCX": 7.0,
+    "MU": -6.7,
     "QCOM": -6.3,
-    "MA": 5.9,
-    "MU": -5.8
+    "MA": 5.9
    },
    "most_held_months": {
     "LRCX": 77,
@@ -1615,7 +1615,7 @@
    }
   },
   "Q2 + 24-month limit, without the 15 biggest winners": {
-   "total_pct": 206.0,
+   "total_pct": 208.0,
    "max_dd_pct": -40.5,
    "p3m_gain10": 25.8,
    "p3m_gain20": 4.6,
@@ -1634,7 +1634,7 @@
     "rotate": 34,
     "time limit": 6
    },
-   "cagr_pct": 13.2,
+   "cagr_pct": 13.3,
    "by_year": {
     "2017": 0.0,
     "2018": 9.2,
@@ -1645,7 +1645,7 @@
     "2023": 16.7,
     "2024": -13.6,
     "2025": 33.9,
-    "2026": 36.5
+    "2026": 37.4
    },
    "contribution_pct_of_start": {
     "LRCX": 81.8,
@@ -1653,11 +1653,11 @@
     "REGN": 26.6,
     "MA": 23.7,
     "AMAT": 20.5,
-    "VRTX": 18.5,
+    "VRTX": 18.8,
     "QCOM": -16.3,
     "INTU": 12.3,
     "MCHP": -12.1,
-    "WDC": -11.7,
+    "WDC": -12.1,
     "APH": 9.8,
     "V": 9.5,
     "LOW": 9.3,
@@ -1667,7 +1667,7 @@
     "ORLY": 8.0,
     "HUM": 7.8,
     "NKE": -7.7,
-    "UBER": -7.4
+    "UBER": -7.2
    },
    "most_held_months": {
     "LRCX": 72,
@@ -1688,7 +1688,7 @@
    }
   },
   "SPY": {
-   "total_pct": 214.8,
+   "total_pct": 217.2,
    "max_dd_pct": -33.7,
    "p3m_gain10": 16.1,
    "p3m_gain20": 0.9,
@@ -1700,7 +1700,7 @@
    "p6m_loss": 22.3,
    "med6m": 8.2,
    "worst6m": -24.4,
-   "cagr_pct": 13.6,
+   "cagr_pct": 13.7,
    "by_year": {
     "2017": -0.2,
     "2018": -4.6,
@@ -1711,11 +1711,11 @@
     "2023": 26.2,
     "2024": 24.9,
     "2025": 17.7,
-    "2026": 8.9
+    "2026": 9.8
    }
   },
   "equal-weight stock list": {
-   "total_pct": 275.7,
+   "total_pct": 278.4,
    "max_dd_pct": -36.4,
    "p3m_gain10": 19.1,
    "p3m_gain20": 1.8,
@@ -1727,7 +1727,7 @@
    "p6m_loss": 18.1,
    "med6m": 8.8,
    "worst6m": -26.6,
-   "cagr_pct": 15.9,
+   "cagr_pct": 16.0,
    "by_year": {
     "2017": -0.4,
     "2018": -3.2,
@@ -1738,7 +1738,7 @@
     "2023": 31.2,
     "2024": 19.8,
     "2025": 19.6,
-    "2026": 15.4
+    "2026": 16.2
    }
   }
  }
