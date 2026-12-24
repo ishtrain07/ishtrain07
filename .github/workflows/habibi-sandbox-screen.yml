@@ -1,0 +1,35 @@
+name: Habibi sandbox screen (research)
+
+# Research only: snapshot of candidate stocks for the paper-trade sandbox.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "habibi/sandbox_screen.py"
+      - ".github/workflows/habibi-sandbox-screen.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: habibi/requirements.txt
+      - run: pip install -r habibi/requirements.txt
+      - run: python -m habibi.sandbox_screen
+      - name: Save results
+        run: |
+          git config user.name "habibi-bot"
+          git config user.email "habibi-bot@users.noreply.github.com"
+          git add habibi/output/sandbox_screen.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Habibi sandbox screen"
+          for i in 1 2 3; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done

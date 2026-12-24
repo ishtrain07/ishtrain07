@@ -69,3 +69,14 @@ python -m pytest habibi/tests -q          # synthetic-data tests
 | `backtest.py` | historical test of the same rules |
 | `output/` | `latest.json`, daily `history/` plans (the engine's memory), backtest |
 | `../docs/index.html` | the dashboard |
+
+## Paper-trade sandbox (dashboard tab "Paper trading")
+
+`habibi/sandbox_picks.csv` holds paper picks in separate books (Claude's hand-checked picks, a mechanical
+quality-dip rule, the engine's top 10). `habibi/sandbox.py` scores them on every engine run: entry is the
+close on the add date, 0.5% cost each way, compared with SPY over the same dates and with the real buys in
+`trades.csv` scored the same way. The log is append-only: drop a pick by filling `dropped_on` and
+`drop_reason`; replace it with a new row. The win rule (6 months, edge over SPY after costs with an allowance
+for the number of books, drawdown limit, ahead of the real buys) is in `sandbox.DEFAULT["win"]`.
+`habibi/sandbox_screen.py` is a research snapshot of candidates that runs in GitHub Actions.
+Nothing here touches `trades.csv` or places orders.
