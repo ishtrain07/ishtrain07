@@ -43,6 +43,7 @@ def active_sim(feats, pre, dates, p):
     below = {}  # ticker -> consecutive weekly closes below its 50-day
     out_wk = {}  # ticker -> consecutive weekly reviews ranked outside hold_rank
     pending = None  # orders decided at a signal close, filled at next open
+    week_no = 0  # weekly decision points seen so far
 
     def px(t, d, field="Close"):
         f = feats[t]
@@ -111,6 +112,9 @@ def active_sim(feats, pre, dates, p):
         nxt = dates[i + 1] if i + 1 < len(dates) else None
         if nxt is None or nxt.isocalendar()[1] == d.isocalendar()[1]:
             continue
+        week_no += 1
+        if (week_no - 1) % p.get("review_weeks", 1):
+            continue  # optional slower review: only every Nth week (default: every week)
         regime, sc = pre[d]
         ok = sc.eligible & (sc.rsi < p.get("max_rsi", 80)) & sc[p["rank_col"]].notna()
         if not p.get("etfs", True):
