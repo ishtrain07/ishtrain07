@@ -35,6 +35,13 @@
     "base": 767.45,
     "anchor": "entry",
     "first_buy": "2026-12-23"
+   },
+   "SPCX": {
+    "stop": 138.27,
+    "atr": 7.38,
+    "base": 160.42,
+    "anchor": "entry",
+    "first_buy": "2026-12-23"
    }
   },
   "below50": {
