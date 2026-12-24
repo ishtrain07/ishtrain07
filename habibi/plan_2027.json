@@ -32,7 +32,7 @@
   "rules": [
     "New money: the S&P 500 comes first, until it is 40% of the account.",
     "Momentum tilt (70% S&P 500 / 30% SPMO): paper-tracked from Jan 4, with no real money until it proves itself.",
-    "No new AI or chip picks. The next pick comes from the shortlist at about 10% of the account, once the base is at 40%.",
+    "No new AI or chip picks. The next pick comes from the shortlist at about 10% of the account, once the base is at 40%. One standout non-AI pick may go up to 15%.",
     "Quick-trade pot (10%, at most 2 trades): only names in the engine's weekly top 5, with RSI under 80, and not within 5 trading days of earnings.",
     "Quick trades exit: take half off at +12% and the rest at +25%, or sell on a close below the 20-day average. Stop at -8%. Sell anyway after 6 weeks.",
     "Scorecard on Mar 31: if the pot trails the same money held in the S&P 500, it folds into the base."
