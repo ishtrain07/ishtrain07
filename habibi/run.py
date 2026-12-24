@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import adaptive, anomalies, data, growth, notify
+from . import adaptive, anomalies, data, growth, notify, sandbox
 from .paper import PATH as PAPER_PATH, run_paper, win_loss
 from .backtest import run_backtest
 from .dashboard import render
@@ -444,6 +444,18 @@ def _growth_extras(report, feats, cfg, today, state, book):
     report["cad_core"] = growth.CAD_HEDGED_CORE
 
 
+def _safe_sandbox(prices, trades, cfg, today):
+    """Paper-trade sandbox (habibi/sandbox.py). Optional: a problem here never stops the run."""
+    try:
+        need = [t for t in sandbox.tickers(cfg=cfg) if t not in prices]
+        if need:
+            prices = {**prices, **data.download_prices(need, period="2y")}
+        return sandbox.build(prices, trades, cfg, today)
+    except Exception as e:
+        print(f"sandbox failed: {e}")
+        return None
+
+
 def cmd_plan_growth(cfg, args):
     now = dt.datetime.now(ET)
     today = now.date()
@@ -527,6 +539,7 @@ def cmd_plan_growth(cfg, args):
         "plan_week": "W%d-%02d" % today.isocalendar()[:2],
     }
     _growth_extras(report, feats, cfg, today, state, book)
+    report["sandbox"] = _safe_sandbox(prices, load_trades(ROOT / "trades.csv"), cfg, today)
     if not preview:
         save_history(today, plan, regime)
         save_growth_state(state)
@@ -604,6 +617,7 @@ def cmd_check_growth(cfg, args):
     spy_px = float(live.get("SPY", feats["SPY"].Close.iloc[-1]))
     _growth_extras(report, feats, cfg, today, state, book)
     report["phase"] = growth.checkpoints(cfg, book["equity"], state, spy_px)
+    report["sandbox"] = _safe_sandbox(prices, trades, cfg, today) or report.get("sandbox")
     if not preview:
         save_growth_state(state)
     write_outputs(report)

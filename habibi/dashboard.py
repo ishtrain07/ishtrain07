@@ -937,9 +937,10 @@ def _plan_tab(r, plan):
 
 
 TAB_JS = """<script>
-(function(){function show(){var plan=location.hash.indexOf('#plan')===0;
-document.getElementById('pane-today').hidden=plan;document.getElementById('pane-plan').hidden=!plan;
-document.getElementById('t-today').className=plan?'':'on';document.getElementById('t-plan').className=plan?'on':'';}
+(function(){var panes=['today','plan','sandbox'];function show(){var h=location.hash,cur='today';
+if(h.indexOf('#plan')===0)cur='plan';else if(h.indexOf('#sandbox')===0)cur='sandbox';
+panes.forEach(function(p){var el=document.getElementById('pane-'+p),t=document.getElementById('t-'+p);
+if(el)el.hidden=(p!==cur);if(t)t.className=(p===cur)?'on':'';});}
 window.addEventListener('hashchange',show);show();})();
 </script>"""
 
@@ -949,7 +950,7 @@ FAVICON = ('<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www
 
 
 def _with_tabs(page, r, plan=None):
-    """Split the rendered page into two tabs: this week (everything the engine renders) and the 2027 plan."""
+    """Split the rendered page into tabs: this week (everything the engine renders), the 2027 plan, and the sandbox."""
     plan = plan if plan is not None else _load_plan()
     head, sep, rest = page.partition("</header>")
     body, end = (rest[:-len("</div></body></html>")], "</div></body></html>") if rest.endswith("</div></body></html>") else (rest, "")
@@ -957,6 +958,145 @@ def _with_tabs(page, r, plan=None):
         return page
     head = head.replace("</style>", TAB_CSS + "</style>" + FAVICON, 1)
     tabs = ('<div class="tabs" role="tablist"><a id="t-today" class="on" href="#today">This week</a>'
-            '<a id="t-plan" href="#plan">2027 plan &amp; ideas<span class="new">NEW</span></a></div>')
+            '<a id="t-plan" href="#plan">2027 plan &amp; ideas</a>'
+            '<a id="t-sandbox" href="#sandbox">Paper trading<span class="new">NEW</span></a></div>')
+    head = head.replace("</style>", SANDBOX_CSS + "</style>", 1)
     return (f'{head}</header>{tabs}<div id="pane-today" class="pane">{body}</div>'
-            f'<div id="pane-plan" class="pane" hidden>{_plan_tab(r, plan)}</div>{TAB_JS}{end}')
+            f'<div id="pane-plan" class="pane" hidden>{_plan_tab(r, plan)}</div>'
+            f'<div id="pane-sandbox" class="pane" hidden>{_sandbox_tab(r.get("sandbox"))}</div>{TAB_JS}{end}')
+
+
+# ====================================================================== paper-trade sandbox tab
+SANDBOX_CSS = """
+.sb-tbl td.pos{color:var(--buy);font-weight:600}.sb-tbl td.neg{color:var(--sell);font-weight:600}
+.sb-pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--chip);color:var(--mute)}
+.sb-pill.win{background:var(--buy-bg);color:var(--buy)}.sb-pill.no{background:var(--warn-bg);color:var(--warn)}
+.sb-chart{width:100%;height:auto;max-height:240px}.sb-chart text{font:600 11px Inter,system-ui,sans-serif;fill:var(--mute)}
+.sb-key{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute)}.sb-key i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:5px;vertical-align:3px}
+.sb-picks{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.sb-picks .card{display:flex;flex-direction:column;gap:6px}.sb-picks h3{margin:0;font-size:16px;display:flex;align-items:center;gap:10px}
+.sb-picks .meta{display:flex;gap:6px;flex-wrap:wrap}.sb-picks .catch{font-size:13px;padding:8px 10px;border-radius:10px;background:var(--warn-bg)}
+"""
+
+BOOK_TITLES = {"claude": "Claude's 10 picks", "quality-dip-rule": "Quality-dip rule", "engine-top10": "Engine top 10"}
+BOOK_COLORS = {"claude": "#4f46e5", "quality-dip-rule": "#d97706", "engine-top10": "#0891b2", "bench": "#94a3b8"}
+
+
+def _sb_cell(x, pts=False):
+    if x is None:
+        return '<td class="mute">-</td>'
+    return f'<td class="{"pos" if x > 0 else "neg" if x < 0 else ""}">{x:+.1f}{" pts" if pts else "%"}</td>'
+
+
+def _sb_chart(books):
+    lines = [(b["book"], b["curve"]["series"]) for b in books if b.get("curve") and len(b["curve"]["series"]) >= 2]
+    if not lines:
+        return ('<div class="note">The chart appears after the first full week of prices. '
+                'Every book starts at 0% on its first entry close.</div>')
+    bench = max(lines, key=lambda x: len(x[1]))[1]
+    vals = [p["book"] for _, ser in lines for p in ser] + [p["bench"] for p in bench] + [0]
+    lo, hi = min(vals), max(vals)
+    pad = max(1.0, (hi - lo) * 0.1)
+    lo, hi = lo - pad, hi + pad
+    dates = sorted({p["date"] for _, ser in lines for p in ser})
+    W, H, L = 640, 220, 36
+    x = lambda d: L + (W - L - 8) * (dates.index(d) / max(1, len(dates) - 1))
+    y = lambda v: 10 + (H - 30) * (hi - v) / (hi - lo)
+    def poly(ser, key, col, dash=""):
+        pts = " ".join(f"{x(p['date']):.1f},{y(p[key]):.1f}" for p in ser)
+        return f'<polyline fill="none" stroke="{col}" stroke-width="2.5" {dash} points="{pts}"/>'
+    svg = [f'<line x1="{L}" x2="{W - 8}" y1="{y(0):.1f}" y2="{y(0):.1f}" stroke="var(--line)"/>',
+           f'<text x="0" y="{y(0) + 4:.1f}">0%</text><text x="0" y="{y(hi - pad) + 4:.1f}">{hi - pad:+.0f}%</text>'
+           f'<text x="0" y="{y(lo + pad) + 4:.1f}">{lo + pad:+.0f}%</text>',
+           f'<text x="{L}" y="{H - 4}">{e(dates[0])}</text><text x="{W - 8}" y="{H - 4}" text-anchor="end">{e(dates[-1])}</text>',
+           poly(bench, "bench", BOOK_COLORS["bench"], 'stroke-dasharray="5 4"')]
+    svg += [poly(ser, "book", BOOK_COLORS.get(b, "#64748b")) for b, ser in lines]
+    key = "".join(f'<span><i style="background:{BOOK_COLORS.get(b, "#64748b")}"></i>{e(BOOK_TITLES.get(b, b))}</span>' for b, _ in lines)
+    key += f'<span><i style="background:{BOOK_COLORS["bench"]}"></i>S&amp;P 500 (same money, same dates)</span>'
+    return (f'<svg class="sb-chart" viewBox="0 0 {W} {H}" role="img" aria-label="Paper books vs the S&amp;P 500">{"".join(svg)}</svg>'
+            f'<div class="sb-key">{key}</div>')
+
+
+def _sandbox_tab(sb):
+    if not sb or not sb.get("books"):
+        return '<div class="card mute" style="margin-top:16px">The sandbox has no picks yet.</div>'
+    st = sb["settings"]
+    w = st["win"]
+    n_books = len(sb["books"])
+    need = w["min_edge_pts"] + w["per_extra_book_pts"] * max(0, n_books - 1)
+    out = [f'<h2 id="sandbox-top">Paper trading: Claude\'s sandbox</h2><div class="card">'
+           '<div style="font-size:17px;margin-bottom:8px">Pretend money, real prices. Claude keeps its own stock ideas here, '
+           'next to two simple rules, and scores them against the S&amp;P 500 and against the real buys. '
+           'An idea only graduates to a real suggestion if it passes a rule that was written down before any result came in.</div>'
+           f'<div class="note">Started {e(sb.get("started"))} · prices as of {e(sb.get("as_of") or "the next close")} · '
+           f'${st["stake_usd"]:,} of paper money per pick · {st["cost_pct_each_way"]}% cost on every paper buy and sell · '
+           'entry is the closing price on the day a pick is added, never typed in by hand · losers and dropped picks stay on the record.</div></div>']
+    rows = []
+    for b in sb["books"]:
+        sm, cv = b["summary"], b.get("curve") or {}
+        pill = {"winner": "win", "not yet": "no"}.get(b["verdict"], "")
+        rows.append(f'<tr><td class="l"><b>{e(BOOK_TITLES.get(b["book"], b["book"]))}</b></td><td>{b["open"]}</td>'
+                    + _sb_cell(cv.get("pct")) + _sb_cell(cv.get("bench_pct")) + _sb_cell(
+                        None if not cv else round(cv["pct"] - cv["bench_pct"], 2), True)
+                    + f'<td>{sm.get("beat_bench", 0)} of {sm.get("n", 0)}</td>' + _sb_cell(cv.get("worst_drop_pct"))
+                    + f'<td class="l"><span class="sb-pill {pill}">{e(b["verdict"])}</span></td></tr>')
+    rs = sb.get("real_summary") or {}
+    if rs.get("n"):
+        rows.append(f'<tr><td class="l"><b>Your real buys</b> <span class="mute">(dollar-weighted)</span></td><td>{rs["n"]}</td>'
+                    + _sb_cell(rs["avg_pct"]) + _sb_cell(rs["avg_bench_pct"]) + _sb_cell(rs["avg_vs_bench_pts"], True)
+                    + f'<td>{rs["beat_bench"]} of {rs["n"]}</td><td class="mute">-</td><td class="l"><span class="sb-pill">real money</span></td></tr>')
+    out.append('<h2 id="sandbox-score">Scoreboard</h2><div class="card"><div class="tbl"><table class="sb-tbl">'
+               '<tr><th class="l">Book</th><th>Picks</th><th>Return after costs</th><th>S&amp;P 500, same dates</th><th>Edge</th>'
+               '<th>Beat the S&amp;P</th><th>Worst drop</th><th class="l">Verdict</th></tr>' + "".join(rows) + '</table></div>'
+               + _sb_chart(sb["books"])
+               + '<div class="note" style="margin-top:8px">Paper books: equal money in each pick. Real buys: each fill from trades.csv, '
+               'from its own date, compared with the S&amp;P 500 bought the same day.</div></div>')
+    out.append(f'<div class="card lesson" style="margin-top:12px"><b>The rule for a winner (fixed on {e(sb.get("started"))}, before any result)</b>'
+               f'<ul class="why"><li>At least {w["min_months"]} months of live prices.</li>'
+               f'<li>Beats the S&amp;P 500 by at least {need} points after costs ({w["min_edge_pts"]} points, plus {w["per_extra_book_pts"]} for each extra book '
+               f'being tried, because testing {n_books} ideas at once makes a lucky winner more likely).</li>'
+               f'<li>Its worst drop is no more than {w["max_extra_drop_pts"]} points deeper than the S&amp;P 500\'s.</li>'
+               '<li>It is also ahead of the real buys over the same time.</li>'
+               '<li>A winner is suggested as a real idea at normal sizes (about 10% of the account per stock), never all at once.</li></ul></div>')
+    for b in sb["books"]:
+        title = BOOK_TITLES.get(b["book"], b["book"])
+        line = f'<div class="note">{e(b["about"])}. {e(b["verdict_line"])}</div>'
+        if b["book"] == "claude":
+            cards = []
+            for p in b["rows"]:
+                perf = (f'<div class="facts"><div><span>Entry</span><b>${p["entry"]}</b></div><div><span>After costs</span><b>{p["net_pct"]:+.1f}%</b></div>'
+                        f'<div><span>vs S&amp;P</span><b>{p["vs_bench_pts"]:+.1f} pts</b></div></div>' if p.get("entry") else
+                        '<div class="note">Entry price: the close on the day it was added (pending).</div>')
+                flag = ' <span class="sb-pill no">review due</span>' if p.get("review_due") else (
+                    ' <span class="sb-pill">dropped</span>' if p["status"] == "dropped" else "")
+                cards.append(f'<div class="card"><h3><span class="tk">{e(p["ticker"])}</span>{e(p["name"])}{flag}</h3>'
+                             f'<div class="meta"><span class="tag">{e(p.get("sector"))}</span><span class="tag">added {e(p["added"])}</span>'
+                             f'<span class="tag">review by {e(p["review_by"])}</span></div>{perf}<div>{e(p["why"])}</div>'
+                             f'<div class="catch"><b>The catch:</b> {e(p["catch"])}</div>'
+                             + (f'<div class="note">Dropped {e(p["dropped_on"])}: {e(p["drop_reason"])}</div>' if p.get("dropped_on") else "")
+                             + f'<div class="note"><a href="{e(p["source"])}" target="_blank" rel="noopener">Source</a></div></div>')
+            out.append(f'<h2 id="sandbox-claude">{e(title)}</h2>{line}<div class="sb-picks">' + "".join(cards) + '</div>')
+        else:
+            trs = "".join(f'<tr><td class="l"><b>{e(p["ticker"])}</b></td><td class="l">{e(p.get("name"))}</td><td>{e(p["added"])}</td>'
+                          f'<td>{"$" + str(p["entry"]) if p.get("entry") else "-"}</td>' + _sb_cell(p.get("net_pct")) + _sb_cell(p.get("vs_bench_pts"), True)
+                          + f'<td class="l">{e(p["status"])}</td></tr>' for p in b["rows"])
+            out.append(f'<details class="sec" id="sandbox-{e(b["book"])}"><summary>{e(title)} ({len(b["rows"])} picks)</summary>{line}'
+                       f'<div class="note">{e(b["rows"][0]["why"].split(" (")[0] if b["rows"] else "")}. {e(b["rows"][0]["catch"] if b["rows"] else "")}</div>'
+                       '<div class="tbl"><table class="sb-tbl"><tr><th class="l">Ticker</th><th class="l">Name</th><th>Added</th><th>Entry</th>'
+                       f'<th>After costs</th><th>vs S&amp;P</th><th class="l">Status</th></tr>{trs}</table></div></details>')
+    real = sb.get("real") or []
+    if real:
+        trs = "".join(f'<tr><td class="l"><b>{e(x["ticker"])}</b></td><td>{e(x["date"])}</td><td>${x["entry"]}</td><td>${x["last"]}</td>'
+                      + _sb_cell(x["net_pct"]) + _sb_cell(x.get("bench_pct")) + _sb_cell(x.get("vs_bench_pts"), True)
+                      + f'<td class="l">{e(x["status"])}</td></tr>' for x in real)
+        out.append('<details class="sec" id="sandbox-real"><summary>Your real buys, scored the same way</summary><div class="tbl"><table class="sb-tbl">'
+                   '<tr><th class="l">Ticker</th><th>Bought</th><th>Fill</th><th>Now</th><th>Return</th><th>S&amp;P same dates</th><th>Edge</th><th class="l">Status</th></tr>'
+                   f'{trs}</table></div></details>')
+    out.append('<div class="card" style="margin-top:12px"><b>How it stays fresh and honest</b><ul class="why">'
+               '<li>Each pick has a dated reason, the catch, and a source. Picks are reviewed by their review date: kept with a new dated reason, or dropped.</li>'
+               '<li>A replacement is a new line with a new entry price, so nothing is ever re-dated.</li>'
+               '<li>The two rule books are rebuilt every quarter from the same rules, so they test the rule, not hindsight.</li>'
+               '<li>Earlier research on this project found that no stock-picking rule tested on 2018-2026 reliably beat the S&amp;P 500. '
+               'Expect most books here to lose to it too; that result is useful.</li></ul></div>')
+    out.append('<p class="note foot">Paper trades only. Not financial advice; no strategy guarantees returns.</p>')
+    return "".join(out)
