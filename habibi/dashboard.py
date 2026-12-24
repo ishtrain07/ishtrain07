@@ -618,6 +618,26 @@ def _growth_order(b, i):
             + (f'<ul class="why news">{news}</ul>' if news else "") + '</div>')
 
 
+def _tracker_card(t):
+    """Paper-tracked index mix vs VOO (habibi/tracker.py). No money involved."""
+    if not t:
+        return ""
+    mix = " / ".join(f"{e(k)} {v}%" for k, v in t["mix"].items())
+    cls = {"stop": "sell", "review": "warn"}.get(t["status"], "")
+    if t["status"] == "waiting":
+        body = f'<div class="sub">{e(t["message"])}</div>'
+    else:
+        body = (f'<div class="v">{pct(t["mix_return_pct"], 1)} <span class="mute" style="font-size:15px">vs</span> '
+                f'{pct(t["bench_return_pct"], 1)}</div><div class="sub">mix vs {e(t["bench"])} alone since {e(t["start"])} · '
+                f'gap {t["gap_pts"]:+.1f} points · as of {e(t["as_of"])}</div><div class="note">{e(t["message"])}</div>')
+    return (f'<div class="card kpi {cls}" style="margin-top:12px"><div class="l">Paper test: {mix} (no money)</div>{body}'
+            f'<div class="note">Why: in the 2018-2026 test this mix beat {e(t["bench"])} in about two thirds of 3-year stretches '
+            f'and trailed by at most 1.6 points a year, '
+            f'but many ideas were tried on those years, so it has to prove itself live first. '
+            f'Stop rule, set in advance: after {t["review_after_months"]} months, drop it if it trails by more than '
+            f'{t["stop_gap_pct"]} points.</div></div>')
+
+
 def render_growth(r):
     cfg = r["config"]
     acct, reg = r["account"], r["regime"]
@@ -647,6 +667,7 @@ def render_growth(r):
 <div class="legend"><span><i class="sw s-core"></i>Core {e(cfg['core']['ticker'])} <b>{core_pct}%</b></span><span><i class="sw s-act"></i>Active picks <b>{act_pct}%</b>
 ({sl.get('active', {}).get('n', 0)} holdings)</span><span><i class="sw s-val"></i>Quality dips <b>{val_pct}%</b> ({sl.get('value', {}).get('n', 0)})</span>{f'<span><i class="sw s-own"></i>Your own picks <b>{own_pct}%</b> ({own_n})</span>' if own_n else ''}<span><i class="sw s-cash"></i>Cash <b>{cash_pct}%</b></span>
 <span>{'Cash deployment starts at the first weekly review' if r.get('preview') else 'Cash deployment: batch ' + str((r.get('deploy') or {}).get('batches_total', 0) - (r.get('deploy') or {}).get('batches_left', 0)) + ' of ' + str((r.get('deploy') or {}).get('batches_total', 0)) + ' done'}</span></div></div>"""]
+    out.append(_tracker_card(r.get("tracker")))
     checks = "".join(f'<div class="card kpi"><div class="l">{e(c["label"])} · {e(c["date"])}</div><div class="v">{c["progress"]:.0f}%</div>'
                      f'<div class="bar"><i style="width:{c["progress"]:.0f}%"></i></div><div class="sub">goal +{c["goal_pct"]}%</div></div>'
                      for c in ph.get("checks", []))

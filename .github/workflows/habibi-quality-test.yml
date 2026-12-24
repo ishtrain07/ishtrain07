@@ -1,0 +1,36 @@
+name: Habibi quality-dip test (research)
+
+# Research only: runs habibi/quality_test.py and saves habibi/output/quality_test.json on the same branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "habibi/quality_test.py"
+      - ".github/workflows/habibi-quality-test.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  quality-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: habibi/requirements.txt
+      - run: pip install -r habibi/requirements.txt pytest
+      - run: python -m pytest habibi/tests -q
+      - run: python -m habibi.quality_test
+      - name: Save results
+        run: |
+          git config user.name "habibi-bot"
+          git config user.email "habibi-bot@users.noreply.github.com"
+          git add habibi/output/quality_test.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Habibi quality-dip test results"
+          for i in 1 2 3; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
