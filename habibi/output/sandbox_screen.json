@@ -20,6 +20,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-24",
+   "small_list": false,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 3.6,
+   "since_report_pct": -1.4,
    "news": [
     {
      "title": "Booking vs. Coupang: Which Consumer Platform Is Seeing the Better Revenue Trend?",
@@ -62,6 +66,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": -72.3,
+   "since_report_pct": -8.1,
    "news": [
     {
      "title": "Cybercabs Are \u201cQuickly Becoming My Daily Driver,\u201d Says Uber Co-Founder Travis Kalanick. That\u2019s a Warning for Uber",
@@ -104,6 +112,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-11",
+   "small_list": false,
+   "last_report": "2026-12-09",
+   "eps_surprise_pct": 0.8,
+   "since_report_pct": -7.0,
    "news": [
     {
      "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
@@ -146,6 +158,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-18",
+   "small_list": false,
+   "last_report": "2026-12-01",
+   "eps_surprise_pct": -5.7,
+   "since_report_pct": 5.9,
    "news": [
     {
      "title": "Your Copart Stock Thesis Has One Loose End",
@@ -188,6 +204,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 3.6,
+   "since_report_pct": -13.7,
    "news": [
     {
      "title": "Mortgage Scoring Policy Shift Weighed on Fair Isaac Corp. (FICO)",
@@ -230,6 +250,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": -7.2,
+   "since_report_pct": 32.4,
    "news": [
     {
      "title": "What Palantir Technologies (PLTR) Doubters Overlooked",
@@ -272,6 +296,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-16",
+   "small_list": false,
+   "last_report": "2026-12-08",
+   "eps_surprise_pct": 66.4,
+   "since_report_pct": -1.5,
    "news": [
     {
      "title": "Why lululemon athletica (LULU) Is Getting Fresh Attention Today",
@@ -314,6 +342,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 28.7,
+   "since_report_pct": -11.8,
    "news": [
     {
      "title": "Deckers Outdoor Corporation (DECK) Is a Trending Stock: Facts to Know Before Betting on It",
@@ -356,6 +388,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-11",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 15.8,
+   "since_report_pct": -7.1,
    "news": [
     {
      "title": "Merck Stock: What Happens If Keytruda Sales Start Falling?",
@@ -398,6 +434,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-15",
+   "small_list": false,
+   "last_report": "2026-10-13",
+   "eps_surprise_pct": 13.3,
+   "since_report_pct": -7.9,
    "news": [
     {
      "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
@@ -440,6 +480,10 @@
    "recommendation": "none",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-10-21",
+   "eps_surprise_pct": 48.9,
+   "since_report_pct": -12.5,
    "news": [
     {
      "title": "Are Medical Stocks Lagging  Alpha Cognition Inc. (ACOG) This Year?",
@@ -478,10 +522,14 @@
    "earnings_growth": -0.158,
    "profit_margin": 0.33921,
    "market_cap": 172947750912,
-   "target_mean": 44.85278,
+   "target_mean": 44.851116,
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 25.3,
+   "since_report_pct": -2.3,
    "news": [
     {
      "title": "Is AbbVie the Next Big Weight Loss Stock?",
@@ -524,6 +572,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-17",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 25.4,
+   "since_report_pct": -8.4,
    "news": [
     {
      "title": "Is Insulet Stock Underperforming the S&P 500?",
@@ -566,6 +618,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-04",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 2.8,
+   "since_report_pct": -11.7,
    "news": [
     {
      "title": "How Investors Are Reacting To Doximity (DOCS) Journal Content Deal",
@@ -608,6 +664,10 @@
    "recommendation": "none",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-16",
+   "small_list": false,
+   "last_report": "2026-10-20",
+   "eps_surprise_pct": 9.0,
+   "since_report_pct": -8.9,
    "news": [
     {
      "title": "Implied Volatility Surging for Valmont Stock Options",
@@ -650,6 +710,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-23",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 50.2,
+   "since_report_pct": 26.3,
    "news": [
     {
      "title": "Citi bets on AI-driven growth in naming top internet stock picks for 2027",
@@ -692,6 +756,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-25",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 5.6,
+   "since_report_pct": -4.1,
    "news": [
     {
      "title": "Should Data Center Noise Demand Require Action From SPX Technologies Stock Investors?",
@@ -734,6 +802,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-11-09",
+   "eps_surprise_pct": 8.4,
+   "since_report_pct": 23.9,
    "news": [
     {
      "title": "Zscaler (ZS) Up 22.1% Since Last Earnings Report: Can It Continue?",
@@ -776,6 +848,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-15",
+   "small_list": false,
+   "last_report": "2026-12-03",
+   "eps_surprise_pct": 31.1,
+   "since_report_pct": -1.4,
    "news": [
     {
      "title": "Grid Dynamics Holdings, Inc. (GDYN) Hits Fresh High: Is There Still Room to Run?",
@@ -818,6 +894,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 2.3,
+   "since_report_pct": -7.9,
    "news": [
     {
      "title": "3 Trucking Dividend Stocks That Could Benefit From Higher Freight Rates in 2027",
@@ -860,6 +940,10 @@
    "recommendation": "none",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-18",
+   "small_list": false,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 1.2,
+   "since_report_pct": 15.7,
    "news": [
     {
      "title": "GigaCloud's Expansion Initiatives Bode Well: More Upside Ahead?",
@@ -902,6 +986,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-01",
+   "small_list": false,
+   "last_report": "2026-11-02",
+   "eps_surprise_pct": 8.0,
+   "since_report_pct": 31.4,
    "news": [
     {
      "title": "Shopify and 2 other high-beta stocks with Santa rally potential",
@@ -944,6 +1032,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-26",
+   "small_list": false,
+   "last_report": "2026-10-20",
+   "eps_surprise_pct": 1.7,
+   "since_report_pct": 14.6,
    "news": [
     {
      "title": "A $78 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
@@ -986,6 +1078,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-09",
+   "small_list": false,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 3.7,
+   "since_report_pct": 4.2,
    "news": [
     {
      "title": "S&P Global (SPGI) Stock Could Be 12% Overvalued On Africa Ratings Expansion",
@@ -1028,6 +1124,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-25",
+   "small_list": false,
+   "last_report": "2026-11-19",
+   "eps_surprise_pct": 18.2,
+   "since_report_pct": -10.9,
    "news": [
     {
      "title": "Anthropic was 2026's biggest market mover \u2014 and it didn't have a ticker for 10 months: Chart of the Day",
@@ -1070,6 +1170,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": -2.3,
+   "since_report_pct": -49.6,
    "news": [
     {
      "title": "David Tepper and Other Big Funds Piled Into Software Stocks. Core Scientific Is Down 32% Since. Time to Buy?",
@@ -1112,6 +1216,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-24",
+   "small_list": false,
+   "last_report": "2026-12-02",
+   "eps_surprise_pct": 20.1,
+   "since_report_pct": -20.7,
    "news": [
     {
      "title": "Salesforce (CRM) Deepens Its AI Push With A Security Acquisition",
@@ -1154,6 +1262,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-18",
+   "small_list": false,
+   "last_report": "2026-12-17",
+   "eps_surprise_pct": 3.2,
+   "since_report_pct": 1.4,
    "news": [
     {
      "title": "Accenture Stock And Other IT Services Names In Focus As Cybersecurity Spending Grows",
@@ -1196,6 +1308,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-10",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 4.7,
+   "since_report_pct": -1.3,
    "news": [
     {
      "title": "AutoZone (AZO) Stock's Fall: Bargain Or Warning?",
@@ -1238,6 +1354,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 6.1,
+   "since_report_pct": 8.8,
    "news": [
     {
      "title": "Jefferies identifies key opportunities and risks for hardlines retailers in 2027",
@@ -1280,6 +1400,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-18",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 21.1,
+   "since_report_pct": -6.1,
    "news": [
     {
      "title": "Baxter Stock Climbs 37.5% Year to Date: What's Driving the Rally?",
@@ -1322,6 +1446,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-09",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 8.6,
+   "since_report_pct": 11.1,
    "news": [
     {
      "title": "Nyra Medical raises $77M to develop mitral valve repair device",
@@ -1364,6 +1492,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-21",
+   "small_list": false,
+   "last_report": "2026-10-20",
+   "eps_surprise_pct": 13.6,
+   "since_report_pct": 0.7,
    "news": [
     {
      "title": "Here is What to Know Beyond Why Intuitive Surgical, Inc. (ISRG) is a Trending Stock",
@@ -1406,6 +1538,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-29",
+   "small_list": false,
+   "last_report": "2026-10-30",
+   "eps_surprise_pct": 23.5,
+   "since_report_pct": 27.6,
    "news": [
     {
      "title": "What Eli Lilly's Worst Falls Did to $500,000",
@@ -1448,6 +1584,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-11",
+   "small_list": false,
+   "last_report": "2026-11-02",
+   "eps_surprise_pct": -0.5,
+   "since_report_pct": -6.5,
    "news": [
     {
      "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
@@ -1490,6 +1630,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-11",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 11.0,
+   "since_report_pct": 4.1,
    "news": [
     {
      "title": "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?",
@@ -1532,6 +1676,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-30",
+   "small_list": false,
+   "last_report": "2026-12-17",
+   "eps_surprise_pct": -0.8,
+   "since_report_pct": -1.7,
    "news": [
     {
      "title": "Time may be running out for Nike CEO Elliott Hill",
@@ -1574,6 +1722,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 13.3,
+   "since_report_pct": 2.7,
    "news": [
     {
      "title": "Starbucks makes a Christmas decision that could affect holiday plans",
@@ -1616,6 +1768,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-04",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 25.1,
+   "since_report_pct": 5.9,
    "news": [
     {
      "title": "3 Consumer Staples Stocks for Steady Dividends as Rates Stay Higher",
@@ -1658,6 +1814,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-10",
+   "small_list": false,
+   "last_report": "2026-10-21",
+   "eps_surprise_pct": -1.4,
+   "since_report_pct": 15.5,
    "news": [
     {
      "title": "Rollins (ROL) Stock Trades Below Fair Value On Cash Flow",
@@ -1700,6 +1860,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-24",
+   "small_list": false,
+   "last_report": "2026-12-17",
+   "eps_surprise_pct": 3.3,
+   "since_report_pct": 3.5,
    "news": [
     {
      "title": "Can Sunbelt Rentals' Business Pay For Its Spending?",
@@ -1742,6 +1906,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-19",
+   "small_list": false,
+   "last_report": "2026-07-14",
+   "eps_surprise_pct": 1.2,
+   "since_report_pct": 11.8,
    "news": [
     {
      "title": "Better Dividend Stock for Retirees: UPS vs. Fastenal",
@@ -1784,6 +1952,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-24",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": -8.9,
+   "since_report_pct": -0.1,
    "news": [
     {
      "title": "Why AXON Stock (AXON) Remains One of My Top Stock Picks for 2027",
@@ -1826,6 +1998,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-25",
+   "small_list": false,
+   "last_report": "2026-11-09",
+   "eps_surprise_pct": 30.0,
+   "since_report_pct": 16.2,
    "news": [
     {
      "title": "The 3 Best Comeback Stocks to Buy for 2027",
@@ -1868,6 +2044,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-10",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 20.4,
+   "since_report_pct": -6.9,
    "news": [
     {
      "title": "Block's Square Expands DOUBLES Partnership Ahead of NYC Debut",
@@ -1910,6 +2090,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-18",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 3.1,
+   "since_report_pct": 13.4,
    "news": [
     {
      "title": "Accenture Stock And Other IT Services Names In Focus As Cybersecurity Spending Grows",
@@ -1952,6 +2136,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-08",
+   "small_list": false,
+   "last_report": "2026-10-21",
+   "eps_surprise_pct": 8.5,
+   "since_report_pct": 3.0,
    "news": [
     {
      "title": "HQY or MEDP: Which Is the Better Value Stock Right Now?",
@@ -1994,6 +2182,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-17",
+   "small_list": false,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 1.2,
+   "since_report_pct": 16.8,
    "news": [
     {
      "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
@@ -2036,6 +2228,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-11",
+   "small_list": false,
+   "last_report": "2026-12-03",
+   "eps_surprise_pct": 4.0,
+   "since_report_pct": -5.6,
    "news": [
     {
      "title": "How to Play Ulta Beauty Stock After a 33% Rally in the Past 6 Months?",
@@ -2078,6 +2274,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 102.1,
+   "since_report_pct": -12.8,
    "news": [
     {
      "title": "Former \u2018Dupe\u2019 Brand e.l.f. Beauty (ELF) Leverages Strategic Reinvestment to Outpace Competitors",
@@ -2120,6 +2320,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-25",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": -2.8,
+   "since_report_pct": -8.9,
    "news": [
     {
      "title": "Monster Beverage vs. On Holding: Which Company Enjoys the Better Revenue Trend?",
@@ -2162,6 +2366,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 21.6,
+   "since_report_pct": 14.5,
    "news": [
     {
      "title": "How Much Further Could Vita Coco Stock Fall?",
@@ -2204,6 +2412,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-18",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": -7.0,
+   "since_report_pct": -9.6,
    "news": [
     {
      "title": "Cracker Barrel vs. Texas Roadhouse: Which Stock Is a Better Buy?",
@@ -2246,6 +2458,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-17",
+   "small_list": true,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 5.7,
+   "since_report_pct": 31.0,
    "news": [
     {
      "title": "3 Restaurant Stocks to Watch in 2027",
@@ -2288,6 +2504,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-23",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": -8.2,
+   "since_report_pct": -7.1,
    "news": [
     {
      "title": "CAVA vs. Chipotle Mexican Grill: CAVA Stock Is Growing Fast, but Is Chipotle the Better Buy for 2027?",
@@ -2330,6 +2550,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": -16.2,
+   "since_report_pct": 24.8,
    "news": [
     {
      "title": "VNT vs. DUOL: Which Stock Is the Better Value Option?",
@@ -2372,6 +2596,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-10",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 16.4,
+   "since_report_pct": -30.6,
    "news": [
     {
      "title": "HubSpot Stock Is at Its Lowest Since April 2020, and Its Profit Just Jumped Fivefold. Buy the Dip?",
@@ -2414,6 +2642,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-10",
+   "small_list": false,
+   "last_report": "2026-12-03",
+   "eps_surprise_pct": 2.4,
+   "since_report_pct": 0.0,
    "news": [
     {
      "title": "The Zacks Analyst Blog Highlights Hinge Health, Clover Health, Privia Health, Veeva and Tempus",
@@ -2456,6 +2688,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-10",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 0.9,
+   "since_report_pct": 7.0,
    "news": [
     {
      "title": "3 Stocks Retail Investors Are Watching After Anthropic Put Post Quantum Crypto In Focus",
@@ -2498,6 +2734,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-23",
+   "small_list": false,
+   "last_report": "2026-11-24",
+   "eps_surprise_pct": 2.8,
+   "since_report_pct": -7.6,
    "news": [
     {
      "title": "ServiceNow Shed 50% in 2026: Wells Fargo Says It Will Double in Price",
@@ -2540,6 +2780,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 1.9,
+   "since_report_pct": 7.3,
    "news": [
     {
      "title": "Global Hiring Launch Might Change The Case For Investing In ADP Stock",
@@ -2582,6 +2826,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-24",
+   "small_list": false,
+   "last_report": "2026-12-22",
+   "eps_surprise_pct": 1.9,
+   "since_report_pct": 3.1,
    "news": [
     {
      "title": "Paychex (PAYX) Q2 2027 Earnings Call Transcript",
@@ -2624,6 +2872,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-05",
+   "small_list": false,
+   "last_report": "2026-10-30",
+   "eps_surprise_pct": 5.7,
+   "since_report_pct": 19.0,
    "news": [
     {
      "title": "Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now",
@@ -2666,6 +2918,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 2.3,
+   "since_report_pct": 19.2,
    "news": [
     {
      "title": "Intercontinental Exchange Bets $5.9 Billion on the Future of Bond Trading",
@@ -2708,6 +2964,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-10-14",
+   "eps_surprise_pct": 9.9,
+   "since_report_pct": -20.4,
    "news": [
     {
      "title": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
@@ -2750,6 +3010,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-14",
+   "small_list": false,
+   "last_report": "2026-10-15",
+   "eps_surprise_pct": 1.7,
+   "since_report_pct": -18.4,
    "news": [
     {
      "title": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
@@ -2792,6 +3056,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 3.5,
+   "since_report_pct": -8.4,
    "news": [
     {
      "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
@@ -2834,6 +3102,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-09",
+   "small_list": false,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 11.0,
+   "since_report_pct": 41.2,
    "news": [
     {
      "title": "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027?",
@@ -2876,6 +3148,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-18",
+   "small_list": false,
+   "last_report": "2026-10-26",
+   "eps_surprise_pct": 2.8,
+   "since_report_pct": -11.9,
    "news": [
     {
      "title": "Cadence Stock Just Had Its Worst Day Since December 2008",
@@ -2918,6 +3194,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-24",
+   "small_list": false,
+   "last_report": "2026-12-08",
+   "eps_surprise_pct": 7.0,
+   "since_report_pct": 5.6,
    "news": [
     {
      "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
@@ -2960,6 +3240,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-23",
+   "small_list": false,
+   "last_report": "2026-11-17",
+   "eps_surprise_pct": 0.6,
+   "since_report_pct": -4.0,
    "news": [
     {
      "title": "This Dividend King Lagged the Market in 2026. Here\u2019s Why 2027 Could Be Different",
@@ -3002,7 +3286,16 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-24",
+   "small_list": false,
+   "last_report": "2026-11-18",
+   "eps_surprise_pct": 7.6,
+   "since_report_pct": -1.1,
    "news": [
+    {
+     "title": "Is Lowe's Stock a Buy Before 2027?",
+     "url": "https://www.fool.com/investing/2026/12/24/is-lowes-stock-a-buy-before-2027/",
+     "source": "Motley Fool"
+    },
     {
      "title": "This Dividend King Lagged the Market in 2026. Here\u2019s Why 2027 Could Be Different",
      "url": "https://247wallst.com/investing/2026/12/23/this-dividend-king-lagged-the-market-in-2026-heres-why-2027-could-be-different/",
@@ -3017,11 +3310,6 @@
      "title": "Why Did Home Depot Go Quiet On This Issue?",
      "url": "https://www.trefis.com/stock/hd/articles/637983/why-did-home-depot-go-quiet-on-this-issue/2026-12-23",
      "source": "Trefis"
-    },
-    {
-     "title": "The Home Depot Opportunity Wall Street May Be Overlooking",
-     "url": "https://247wallst.com/investing/2026/12/23/the-home-depot-opportunity-wall-street-may-be-overlooking/",
-     "source": "24/7 Wall St."
     }
    ]
   },
@@ -3044,7 +3332,16 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-04",
+   "small_list": false,
+   "last_report": "2026-12-10",
+   "eps_surprise_pct": 14.5,
+   "since_report_pct": -3.2,
    "news": [
+    {
+     "title": "Costco says it\u2019s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap?",
+     "url": "https://finance.yahoo.com/economy/policy/articles/costco-says-slashing-prices-tariff-110000188.html",
+     "source": "Moneywise"
+    },
     {
      "title": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
      "url": "https://stocktwits.com/news-articles/markets/equity/target-stock-is-up-64-percent-this-year-store-makeover-tariff-windfall-clouds-2027/cNdk8x2RaJT",
@@ -3058,11 +3355,6 @@
     {
      "title": "Costco is bringing lower prices to popular items in 2027",
      "url": "https://www.thestreet.com/retail/costco-is-bringing-lower-prices-to-popular-items-in-2027",
-     "source": "TheStreet"
-    },
-    {
-     "title": "Sam's Club quietly drops a discount many members counted on",
-     "url": "https://www.thestreet.com/retail/sams-club-gives-up-its-biggest-edge-over-costco",
      "source": "TheStreet"
     }
    ]
@@ -3086,7 +3378,16 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-18",
+   "small_list": false,
+   "last_report": "2026-11-19",
+   "eps_surprise_pct": 2.2,
+   "since_report_pct": -3.0,
    "news": [
+    {
+     "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/24/amazon-vs-walmart-the-holiday-shopping-boom-is-heating-up-which-stock-wins-in-2027/",
+     "source": "Motley Fool"
+    },
     {
      "title": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
      "url": "https://stocktwits.com/news-articles/markets/equity/target-stock-is-up-64-percent-this-year-store-makeover-tariff-windfall-clouds-2027/cNdk8x2RaJT",
@@ -3101,11 +3402,6 @@
      "title": "She\u2019ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old\u2019s Federal Tax by About $5,600",
      "url": "https://247wallst.com/personal-finance/2026/12/23/shell-sell-half-her-120000-of-walmart-stock-on-december-31-and-the-other-half-on-january-4-those-few-days-will-cut-a-71-year-olds-federal-tax-by-about-5600/",
      "source": "24/7 Wall St."
-    },
-    {
-     "title": "Is Walmart (WMT) Stock a Buy Before 2027?",
-     "url": "https://www.fool.com/investing/2026/12/23/is-walmart-wmt-stock-a-buy-before-2027/",
-     "source": "Motley Fool"
     }
    ]
   },
@@ -3128,6 +3424,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-24",
+   "small_list": false,
+   "last_report": "2026-11-18",
+   "eps_surprise_pct": -0.1,
+   "since_report_pct": 7.0,
    "news": [
     {
      "title": "3 U.S. Consumer Discretionary Stocks Screening Well As Inflation Cools",
@@ -3170,6 +3470,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-04",
+   "small_list": false,
+   "last_report": "2026-11-19",
+   "eps_surprise_pct": 2.2,
+   "since_report_pct": -13.6,
    "news": [
     {
      "title": "3 U.S. Consumer Discretionary Stocks Screening Well As Inflation Cools",
@@ -3212,6 +3516,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-11",
+   "small_list": false,
+   "last_report": "2026-11-25",
+   "eps_surprise_pct": -4.0,
+   "since_report_pct": 4.0,
    "news": [
     {
      "title": "Can Caterpillar's Construction Segment Drive Long-Term Growth?",
@@ -3254,6 +3562,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 2.4,
+   "since_report_pct": -17.8,
    "news": [
     {
      "title": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027?",
@@ -3296,6 +3608,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 3.7,
+   "since_report_pct": -8.0,
    "news": [
     {
      "title": "What Matters Now For Vertiv Stock?",
@@ -3338,6 +3654,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 8.9,
+   "since_report_pct": 5.1,
    "news": [
     {
      "title": "Should You Buy And Hold Eaton For Three Years?",
@@ -3380,6 +3700,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 0.9,
+   "since_report_pct": 0.9,
    "news": [
     {
      "title": "Is Stanley Black & Decker Stock A Real Bargain?",
@@ -3422,6 +3746,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-29",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 1.8,
+   "since_report_pct": 7.4,
    "news": [
     {
      "title": "Gallagher's Gorst & Compass Deal Expands Wholesale Insurance Business",
@@ -3464,6 +3792,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 0.5,
+   "since_report_pct": 8.8,
    "news": [
     {
      "title": "The CMO of a $72B insurance brokerage says marketing must become a profit center as AI raises the stakes",
@@ -3506,6 +3838,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-10-13",
+   "eps_surprise_pct": 4.4,
+   "since_report_pct": 3.3,
    "news": [
     {
      "title": "Progressive (PGR) Ascends While Market Falls: Some Facts to Note",
@@ -3548,6 +3884,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-10-20",
+   "eps_surprise_pct": 12.7,
+   "since_report_pct": 1.5,
    "news": [
     {
      "title": "Buffett Gave Berkshire Shares, Not Cash. Should You?",
@@ -3590,6 +3930,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-04",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 2.5,
+   "since_report_pct": 15.9,
    "news": [
     {
      "title": "Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin?",
@@ -3632,6 +3976,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": false,
+   "last_report": "2026-10-21",
+   "eps_surprise_pct": 1.0,
+   "since_report_pct": 8.7,
    "news": [
     {
      "title": "CME vs. PayPal: Which Stock Is a Better Buy for 2027?",
@@ -3674,6 +4022,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-30",
+   "small_list": false,
+   "last_report": "2026-12-17",
+   "eps_surprise_pct": 4.9,
+   "since_report_pct": 0.2,
    "news": [
     {
      "title": "Is the Stock Market Overvalued Heading Into 2027? Here's What the Data Suggests.",
@@ -3716,6 +4068,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-17",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 2.0,
+   "since_report_pct": 7.6,
    "news": [
     {
      "title": "Zacks Industry Outlook Highlights FactSet, Verisk and TransUnion",
@@ -3758,6 +4114,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-26",
+   "small_list": false,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 1.7,
+   "since_report_pct": 12.3,
    "news": [
     {
      "title": "Do You Really Understand GE Vernova Stock's Risk?",
@@ -3800,6 +4160,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-10-21",
+   "eps_surprise_pct": 10.0,
+   "since_report_pct": 5.7,
    "news": [
     {
      "title": "Danaher (DHR) Gained 16 Hedge Fund Holders as Recurring Sales Hit $5.4 Billion",
@@ -3842,6 +4206,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-24",
+   "small_list": false,
+   "last_report": "2026-11-23",
+   "eps_surprise_pct": 7.7,
+   "since_report_pct": 7.9,
    "news": [
     {
      "title": "Agilent (A) Up 0.4% Since Last Earnings Report: Can It Continue?",
@@ -3884,6 +4252,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-04",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 3.9,
+   "since_report_pct": -3.0,
    "news": [
     {
      "title": "How CEO Succession Will Impact Mettler Toledo Stock Investors",
@@ -3926,6 +4298,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-10",
+   "small_list": false,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 2.6,
+   "since_report_pct": 7.2,
    "news": [
     {
      "title": "Is Waters Corporation Stock Outperforming the S&P 500?",
@@ -3968,6 +4344,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-11",
+   "small_list": false,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 2.0,
+   "since_report_pct": -0.5,
    "news": [
     {
      "title": "IQVIA (IQV) Stock Could Be 28% Undervalued Despite Strong Bookings",
@@ -4010,6 +4390,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 17.9,
+   "since_report_pct": 3.3,
    "news": [
     {
      "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
@@ -4052,6 +4436,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": false,
+   "last_report": "2026-10-30",
+   "eps_surprise_pct": 1.5,
+   "since_report_pct": -0.0,
    "news": [
     {
      "title": "Is AbbVie the Next Big Weight Loss Stock?",
@@ -4094,6 +4482,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-26",
+   "small_list": false,
+   "last_report": "2026-10-13",
+   "eps_surprise_pct": 2.7,
+   "since_report_pct": -2.4,
    "news": [
     {
      "title": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways.",
@@ -4136,6 +4528,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 19.6,
+   "since_report_pct": -1.5,
    "news": [
     {
      "title": "Moderna (MRNA) Is Up 717%, But The Story Isn't Finished",
@@ -4178,6 +4574,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 11.6,
+   "since_report_pct": 2.4,
    "news": [
     {
      "title": "Amgen vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
@@ -4220,6 +4620,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-02",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 15.2,
+   "since_report_pct": -7.4,
    "news": [
     {
      "title": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways.",
@@ -4262,6 +4666,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-09",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 16.2,
+   "since_report_pct": 2.3,
    "news": [
     {
      "title": "How Many Shares of Johnson & Johnson, Merck or Gilead Sciences Pay $1,000 a Month in Dividends?",
@@ -4304,6 +4712,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": -0.8,
+   "since_report_pct": -2.8,
    "news": [
     {
      "title": "GEHC vs. SYK: Which Stock Should Value Investors Buy Now?",
@@ -4346,6 +4758,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-10",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 0.9,
+   "since_report_pct": 3.3,
    "news": [
     {
      "title": "Can Boston Scientific (BSX) Trade At A Discount After Recall News?",
@@ -4388,6 +4804,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-23",
+   "small_list": false,
+   "last_report": "2026-11-24",
+   "eps_surprise_pct": 0.6,
+   "since_report_pct": -6.6,
    "news": [
     {
      "title": "Is Johnson & Johnson Stock A Safe Investment?",
@@ -4430,6 +4850,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-10-21",
+   "eps_surprise_pct": 0.0,
+   "since_report_pct": 4.2,
    "news": [
     {
      "title": "Is Johnson & Johnson Stock A Safe Investment?",
@@ -4472,6 +4896,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-09",
+   "small_list": false,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 3.3,
+   "since_report_pct": 1.5,
    "news": [
     {
      "title": "Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners",
@@ -4514,6 +4942,10 @@
    "recommendation": "hold",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-10",
+   "small_list": false,
+   "last_report": "2026-10-08",
+   "eps_surprise_pct": 1.9,
+   "since_report_pct": 14.1,
    "news": [
     {
      "title": "Prediction: Here's What $10,000 in PepsiCo Could Pay You in Dividends by 2036",
@@ -4556,6 +4988,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-22",
+   "small_list": false,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 5.7,
+   "since_report_pct": 12.4,
    "news": [
     {
      "title": "Is Kimberly-Clark Stock's Dividend Safe?",
@@ -4598,6 +5034,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-29",
+   "small_list": false,
+   "last_report": "2026-10-30",
+   "eps_surprise_pct": 4.8,
+   "since_report_pct": 2.8,
    "news": [
     {
      "title": "U.S. inflation sticky, Washington-Beijing truce extended - What\u2019s moving markets",
@@ -4640,6 +5080,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-11",
+   "small_list": false,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 5.6,
+   "since_report_pct": 9.0,
    "news": [
     {
      "title": "McDonald's answers major question for Christmas 2026",
@@ -4682,6 +5126,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": false,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 6.0,
+   "since_report_pct": 5.6,
    "news": [
     {
      "title": "PepsiCo vs. Starbucks: Which Stock Is a Better Buy for 2027?",
@@ -4724,6 +5172,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-22",
+   "small_list": false,
+   "last_report": "2026-10-13",
+   "eps_surprise_pct": 4.8,
+   "since_report_pct": 20.4,
    "news": [
     {
      "title": "Beloved pizza chain files Chapter 11 bankruptcy to cut high debt",
@@ -4766,6 +5218,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-04",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 1.6,
+   "since_report_pct": -0.4,
    "news": [
     {
      "title": "Citi names top North American chemical stock picks for 2027",
@@ -4808,6 +5264,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-26",
+   "small_list": false,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": -1.6,
+   "since_report_pct": 3.0,
    "news": [
     {
      "title": "This Paint Company Turned a $1,000 Investment Into More Than $21,000 in 20 Years",
@@ -4850,6 +5310,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-09",
+   "small_list": false,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 0.3,
+   "since_report_pct": 5.7,
    "news": [
     {
      "title": "Should Investors Buy Veralto Stock Following its 40% Jump in 6 Months?",
@@ -4892,6 +5356,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-29",
+   "small_list": false,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": -0.0,
+   "since_report_pct": -8.0,
    "news": [
     {
      "title": "How Many Shares of Avient, RPM International or Air Products and Chemicals Pay $1,000 a Month in Dividends?",
@@ -4934,6 +5402,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-21",
+   "small_list": false,
+   "last_report": "2026-10-20",
+   "eps_surprise_pct": 5.8,
+   "since_report_pct": -7.3,
    "news": [
     {
      "title": "4 Reasons Netflix Could Be a Big Winner in 2027",
@@ -4976,6 +5448,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-10-21",
+   "eps_surprise_pct": -29.3,
+   "since_report_pct": 5.3,
    "news": [
     {
      "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
@@ -5018,7 +5494,16 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-04",
+   "small_list": false,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": -3.5,
+   "since_report_pct": 7.3,
    "news": [
+    {
+     "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/24/amazon-vs-walmart-the-holiday-shopping-boom-is-heating-up-which-stock-wins-in-2027/",
+     "source": "Motley Fool"
+    },
     {
      "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
      "url": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/",
@@ -5033,11 +5518,6 @@
      "title": "Is Whole Foods open on Christmas 2026?",
      "url": "https://www.thestreet.com/retail/is-whole-foods-open-on-christmas-2026",
      "source": "TheStreet"
-    },
-    {
-     "title": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
-     "url": "https://stocktwits.com/news-articles/markets/equity/target-stock-is-up-64-percent-this-year-store-makeover-tariff-windfall-clouds-2027/cNdk8x2RaJT",
-     "source": "Stocktwits"
     }
    ]
   },
@@ -5060,6 +5540,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-27",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 3.6,
+   "since_report_pct": -13.2,
    "news": [
     {
      "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
@@ -5102,6 +5586,10 @@
    "recommendation": "buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-01-28",
+   "small_list": false,
+   "last_report": "2026-11-02",
+   "eps_surprise_pct": 5.8,
+   "since_report_pct": -0.6,
    "news": [
     {
      "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
@@ -5144,6 +5632,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-02-03",
+   "small_list": false,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": -10.5,
+   "since_report_pct": -9.8,
    "news": [
     {
      "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
@@ -5186,6 +5678,10 @@
    "recommendation": "strong_buy",
    "quote_type": "EQUITY",
    "next_earnings": "2027-03-03",
+   "small_list": false,
+   "last_report": "2026-12-09",
+   "eps_surprise_pct": 2.1,
+   "since_report_pct": 28.3,
    "news": [
     {
      "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
@@ -5228,6 +5724,7 @@
    "recommendation": null,
    "quote_type": "ETF",
    "next_earnings": null,
+   "small_list": false,
    "news": [
     {
      "title": "IRA, Roth Or Brokerage: Which To Tap First In Retirement?",
@@ -5248,6 +5745,3824 @@
      "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
      "url": "https://247wallst.com/investing/etf/2026/12/23/the-best-etf-for-retirees-who-own-too-much-spy-vxus-holds-8986-stocks-outside-the-u-s-and-yields-2-77/",
      "source": "24/7 Wall St."
+    }
+   ]
+  },
+  "HIMS": {
+   "price": 13.37,
+   "as_of": "2026-12-23",
+   "high_52w": 39.05,
+   "low_52w": 11.62,
+   "off_high_pct": -65.8,
+   "ret_1y_pct": -61.4,
+   "ret_1m_pct": -11.2,
+   "name": "Hims & Hers Health, Inc.",
+   "forward_pe": 44.566666,
+   "trailing_pe": null,
+   "revenue_growth": 0.486,
+   "earnings_growth": null,
+   "profit_margin": -0.06651,
+   "market_cap": 3134094080,
+   "target_mean": 22.5,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-01",
+   "small_list": true,
+   "last_report": "2026-11-09",
+   "eps_surprise_pct": -348.6,
+   "since_report_pct": -48.6,
+   "news": [
+    {
+     "title": "HNGE's SMB Push Adds a Higher-Margin Growth Channel Beyond Enterprise",
+     "url": "https://finance.yahoo.com/small-business/articles/hnges-smb-push-adds-higher-153700134.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Hims & Hers Health, Inc. (HIMS) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hims-hers-health-inc-hims-130003733.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "The parallel clinical and consumer markets for GLP-1RAs",
+     "url": "https://www.pharmaceutical-technology.com/features/the-parallel-clinical-and-consumer-markets-for-glp-1ras/",
+     "source": "Pharmaceutical Technology"
+    },
+    {
+     "title": "Hims & Hers Soars 12% in a Week as It Adds Apple Health and Novo\u2019s Glemway. Time to Buy?",
+     "url": "https://www.tikr.com/blog/hims-hers-stock-apple-health-glemway?ref=yahoofinance&tlnk=yf-261222-2x6vm2fj",
+     "source": "TIKR"
+    }
+   ]
+  },
+  "OSCR": {
+   "price": 26.08,
+   "as_of": "2026-12-23",
+   "high_52w": 38.5,
+   "low_52w": 10.69,
+   "off_high_pct": -32.3,
+   "ret_1y_pct": 74.7,
+   "ret_1m_pct": 1.1,
+   "name": "Oscar Health, Inc.",
+   "forward_pe": 10.082071,
+   "trailing_pe": 11.591111,
+   "revenue_growth": 0.721,
+   "earnings_growth": null,
+   "profit_margin": 0.04896,
+   "market_cap": 8102691328,
+   "target_mean": 36.6,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-10",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 382.6,
+   "since_report_pct": -25.9,
+   "news": [
+    {
+     "title": "Here's Why Investors Should Retain Equitable Holdings Stock for Now",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-investors-retain-equitable-142200068.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Here's Why Investors Should Stay Neutral on Primerica Stock for Now",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-investors-stay-neutral-160600914.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Best Growth Stocks to Buy for December 18th",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-123500453.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "3 Health Insurers for 2027 as Pricing Discipline Eases Cost Pressures",
+     "url": "https://finance.yahoo.com/healthcare/articles/3-health-insurers-2027-pricing-124700887.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "TMDX": {
+   "price": 98.64,
+   "as_of": "2026-12-23",
+   "high_52w": 151.85,
+   "low_52w": 60.1,
+   "off_high_pct": -35.0,
+   "ret_1y_pct": -22.3,
+   "ret_1m_pct": 6.4,
+   "name": "TransMedics Group, Inc.",
+   "forward_pe": 41.201115,
+   "trailing_pe": 26.659458,
+   "revenue_growth": 0.411,
+   "earnings_growth": -0.298,
+   "profit_margin": 0.19851999,
+   "market_cap": 3426150400,
+   "target_mean": 106.81818,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-01",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 73.8,
+   "since_report_pct": 35.6,
+   "news": [
+    {
+     "title": "TransMedics Group (TMDX) Stock Still Looks Undervalued After OCS Set Recall",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/transmedics-group-tmdx-stock-still-161405926.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "1 Unstoppable Growth Stock Down 35% to Buy on the Dip Before 2027",
+     "url": "https://www.fool.com/investing/2026/12/04/1-unstoppable-growth-stock-down-35-to-buy-on-the-dip-before-2027/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "TransMedics (TMDX) Just Reclaimed the 200-Day Moving Average",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/transmedics-tmdx-just-reclaimed-200-133002860.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "TransMedics: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/09/transmedics-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    }
+   ]
+  },
+  "AXSM": {
+   "price": 144.41,
+   "as_of": "2026-12-23",
+   "high_52w": 260.19,
+   "low_52w": 123.0,
+   "off_high_pct": -44.5,
+   "ret_1y_pct": -6.0,
+   "ret_1m_pct": 3.7,
+   "name": "Axsome Therapeutics, Inc.",
+   "forward_pe": 50.047134,
+   "trailing_pe": null,
+   "revenue_growth": 0.519,
+   "earnings_growth": null,
+   "profit_margin": -0.18178,
+   "market_cap": 7595963904,
+   "target_mean": 263.4762,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-22",
+   "small_list": true,
+   "last_report": "2026-11-02",
+   "eps_surprise_pct": 60.9,
+   "since_report_pct": -0.0,
+   "news": [
+    {
+     "title": "2 Beaten-Down Stocks That Could Bounce Back in 2027",
+     "url": "https://www.fool.com/investing/2026/12/22/2-beaten-down-stocks-that-could-bounce-back-in-2027/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Axsome Therapeutics' Recent Stock Slump Offers an Attractive Entry Point, RBC Says",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/axsome-therapeutics-apos-recent-stock-171945554.html",
+     "source": "MT Newswires"
+    },
+    {
+     "title": "ALKS' Alixorexton Meets Goal in Idiopathic Hypersomnia Study, Stock Up",
+     "url": "https://finance.yahoo.com/healthcare/articles/alks-alixorexton-meets-goal-idiopathic-145700118.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Axsome Stock Tanks After Chief Commercial Officer Plans Exit",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/axsome-stock-tanks-chief-commercial-145100026.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "IOT": {
+   "price": 42.74,
+   "as_of": "2026-12-23",
+   "high_52w": 45.32,
+   "low_52w": 23.38,
+   "off_high_pct": -5.7,
+   "ret_1y_pct": 16.9,
+   "ret_1m_pct": 10.2,
+   "name": "Samsara Inc.",
+   "forward_pe": 46.052067,
+   "trailing_pe": 194.27274,
+   "revenue_growth": 0.301,
+   "earnings_growth": 8.001,
+   "profit_margin": 0.06924,
+   "market_cap": 25109741568,
+   "target_mean": 52.344,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-04",
+   "small_list": true,
+   "last_report": "2026-12-03",
+   "eps_surprise_pct": 27.3,
+   "since_report_pct": 3.6,
+   "news": [
+    {
+     "title": "Samsara Inc. (IOT) Is Up 6.24% in One Week: What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-inc-iot-6-24-160005201.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-outperformed-strong-top-144510334.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "Samsara Stock Is Near a 52-Week High, and Marc Andreessen Is Selling",
+     "url": "https://247wallst.com/investing/2026/12/20/samsara-stock-is-near-a-52-week-high-and-marc-andreessen-is-selling/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "Samsara (IOT) Stock Looks Fully Priced on Current Sales",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-stock-looks-fully-042348416.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "ONON": {
+   "price": 28.16,
+   "as_of": "2026-12-23",
+   "high_52w": 51.08,
+   "low_52w": 26.36,
+   "off_high_pct": -44.9,
+   "ret_1y_pct": -39.4,
+   "ret_1m_pct": -9.1,
+   "name": "On Holding AG",
+   "forward_pe": 13.643187,
+   "trailing_pe": 17.170732,
+   "revenue_growth": 0.172,
+   "earnings_growth": -0.275,
+   "profit_margin": 0.13108,
+   "market_cap": 9420214272,
+   "target_mean": 42.66827,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-02",
+   "small_list": true,
+   "last_report": "2026-11-10",
+   "eps_surprise_pct": 32.3,
+   "since_report_pct": -25.0,
+   "news": [
+    {
+     "title": "Monster Beverage vs. On Holding: Which Company Enjoys the Better Revenue Trend?",
+     "url": "https://www.fool.com/coverage/charts/2026/12/22/monster-beverage-vs-on-holding-which-company-enjoys-the-better-revenue-trend/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Nike Would Need to More Than Quadruple Just to Get $1,000 From Five Years Ago Back to Even",
+     "url": "https://247wallst.com/investing/2026/12/22/nike-would-need-to-more-than-quadruple-just-to-get-1000-from-five-years-ago-back-to-even/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "Dutch Bros vs. On: Dutch Bros Is Growing 75% Faster Than On Holding. So Why Does On Look Like the Better Stock for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/22/dutch-bros-vs-on-dutch-bros-is-growing-75-faster-than-on-holding-so-why-does-on-look-like-the-better-stock-for-2027/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Nike's 5% Yield Is Tempting\u2014But Patience Has a Price",
+     "url": "https://www.dividendstocks.com/articles/nikes-5-yield-is-temptingbut-patience-has-a-price/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    }
+   ]
+  },
+  "BROS": {
+   "price": 32.65,
+   "as_of": "2026-12-23",
+   "high_52w": 74.02,
+   "low_52w": 31.9,
+   "off_high_pct": -55.9,
+   "ret_1y_pct": -49.1,
+   "ret_1m_pct": -6.1,
+   "name": "Dutch Bros Inc.",
+   "forward_pe": 27.539032,
+   "trailing_pe": 42.4026,
+   "revenue_growth": 0.298,
+   "earnings_growth": 0.43,
+   "profit_margin": 0.0508,
+   "market_cap": 4504088576,
+   "target_mean": 53.61538,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-11",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 1.9,
+   "since_report_pct": -25.1,
+   "news": [
+    {
+     "title": "Can Dutch Bros' Matcha Reset Strengthen Same-Shop Sales in 2027?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-matcha-reset-strengthen-143600980.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Which Dates Could Move Starbucks Stock Most?",
+     "url": "https://www.trefis.com/stock/sbux/articles/637927/which-dates-could-move-starbucks-stock-most/2026-12-23",
+     "source": "Trefis"
+    },
+    {
+     "title": "Dutch Bros (BROS) Dips More Than Broader Market: What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-bros-dips-more-221503637.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Dutch Bros vs. On: Dutch Bros Is Growing 75% Faster Than On Holding. So Why Does On Look Like the Better Stock for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/22/dutch-bros-vs-on-dutch-bros-is-growing-75-faster-than-on-holding-so-why-does-on-look-like-the-better-stock-for-2027/",
+     "source": "Motley Fool"
+    }
+   ]
+  },
+  "LNTH": {
+   "price": 102.35,
+   "as_of": "2026-12-23",
+   "high_52w": 111.86,
+   "low_52w": 63.37,
+   "off_high_pct": -8.5,
+   "ret_1y_pct": 53.5,
+   "ret_1m_pct": 0.0,
+   "name": "Lantheus Holdings, Inc.",
+   "forward_pe": 15.382303,
+   "trailing_pe": 25.4602,
+   "revenue_growth": 0.015,
+   "earnings_growth": -0.195,
+   "profit_margin": 0.17277001,
+   "market_cap": 6693834240,
+   "target_mean": 106.08333,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 33.2,
+   "since_report_pct": 1.2,
+   "news": [
+    {
+     "title": "Lantheus Holdings: Q3 Earnings Snapshot",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lantheus-holdings-q3-earnings-snapshot-122205253.html",
+     "source": "Associated Press"
+    },
+    {
+     "title": "GE HealthCare Wins Approval for MINItrace Magni Cyclotron in Europe",
+     "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-wins-approval-minitrace-130000802.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "1 Russell 2000 Stock with Exciting Potential and 2 That Underwhelm",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/1-russell-2000-stock-exciting-105503147.html",
+     "source": "StockStory"
+    },
+    {
+     "title": "1 Healthcare Stock with Exciting Potential and 2 We Find Risky",
+     "url": "https://finance.yahoo.com/healthcare/articles/1-healthcare-stock-exciting-potential-120834143.html",
+     "source": "StockStory"
+    }
+   ]
+  },
+  "KNSL": {
+   "price": 404.02,
+   "as_of": "2026-12-23",
+   "high_52w": 420.74,
+   "low_52w": 286.84,
+   "off_high_pct": -4.0,
+   "ret_1y_pct": 2.1,
+   "ret_1m_pct": 2.0,
+   "name": "Kinsale Capital Group, Inc.",
+   "forward_pe": 18.465635,
+   "trailing_pe": 17.251066,
+   "revenue_growth": -0.086,
+   "earnings_growth": -0.284,
+   "profit_margin": 0.26887,
+   "market_cap": 9094467584,
+   "target_mean": 357.1111,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-11",
+   "small_list": true,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 11.6,
+   "since_report_pct": 7.3,
+   "news": [
+    {
+     "title": "Does Kinsale Capital Group (KNSL) Still Look Undervalued On Equity Returns?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-kinsale-capital-group-knsl-120629848.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Why Is Allstate (ALL) Down 1.5% Since Last Earnings Report?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-allstate-down-1-5-153017247.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Why Is Mercury General (MCY) Down 9.8% Since Last Earnings Report?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-mercury-general-mcy-down-153015849.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "If You Invested $1000 in Kinsale Capital Group, Inc. a Decade Ago, This is How Much It'd Be Worth Now",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-kinsale-capital-group-123002213.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "SFM": {
+   "price": 48.84,
+   "as_of": "2026-12-23",
+   "high_52w": 94.89,
+   "low_52w": 45.2,
+   "off_high_pct": -48.5,
+   "ret_1y_pct": -38.7,
+   "ret_1m_pct": -3.6,
+   "name": "Sprouts Farmers Market, Inc.",
+   "forward_pe": 11.434645,
+   "trailing_pe": 9.338432,
+   "revenue_growth": 0.047,
+   "earnings_growth": -0.008,
+   "profit_margin": 0.05447,
+   "market_cap": 4504641536,
+   "target_mean": 54.64286,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-17",
+   "small_list": true,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": -1.4,
+   "since_report_pct": -24.2,
+   "news": [
+    {
+     "title": "Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks",
+     "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC",
+     "source": "Stocktwits"
+    },
+    {
+     "title": "3 Consumer Staples Stocks Retail Investors Are Watching for Inflation Resilience",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-consumer-staples-stocks-retail-131416824.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Bear of the Day: Sprouts Farmers Market (SFM)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bear-day-sprouts-farmers-market-080000359.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "RYAN": {
+   "price": 46.49,
+   "as_of": "2026-12-23",
+   "high_52w": 52.78,
+   "low_52w": 28.99,
+   "off_high_pct": -11.9,
+   "ret_1y_pct": -9.1,
+   "ret_1m_pct": -1.4,
+   "name": "Ryan Specialty Holdings, Inc.",
+   "forward_pe": 19.129484,
+   "trailing_pe": 58.112503,
+   "revenue_growth": 0.048,
+   "earnings_growth": 0.431,
+   "profit_margin": 0.03271,
+   "market_cap": 11782017024,
+   "target_mean": 49.82353,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-11",
+   "small_list": true,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 5.0,
+   "since_report_pct": 9.4,
+   "news": [
+    {
+     "title": "Ryan Specialty: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/05/ryan-specialty-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Ryan Specialty (RYAN) Stock May Be Fully Priced As Earnings Face A High Bar",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ryan-specialty-ryan-stock-may-081104660.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "How Strong Earnings And Buybacks Will Impact Ryan Specialty Holdings Stock (RYAN)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-buybacks-impact-ryan-011300940.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "RYAN Q3 deep dive: margin resilience and specialty expansion amid pricing headwinds",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ryan-q3-deep-dive-margin-040300451.html",
+     "source": "StockStory"
+    }
+   ]
+  },
+  "PLMR": {
+   "price": 173.29,
+   "as_of": "2026-12-23",
+   "high_52w": 174.72,
+   "low_52w": 100.18,
+   "off_high_pct": -0.8,
+   "ret_1y_pct": 28.2,
+   "ret_1m_pct": 5.4,
+   "name": "Palomar Holdings, Inc.",
+   "forward_pe": 14.833196,
+   "trailing_pe": 21.715538,
+   "revenue_growth": 0.58,
+   "earnings_growth": 0.294,
+   "profit_margin": 0.17598,
+   "market_cap": 4556651520,
+   "target_mean": 174.16667,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-11",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 16.3,
+   "since_report_pct": 22.2,
+   "news": [
+    {
+     "title": "Palomar Holdings (PLMR) Stock Could Trade At A Discount To Fair Value",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/palomar-holdings-plmr-stock-could-010807713.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Can PLMR Sustain Underwriting Profitability Amid Rapid Business Expansion?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/plmr-sustain-underwriting-profitability-amid-144100136.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "What A Fed Hike Means For Palomar Stock",
+     "url": "https://www.trefis.com/stock/plmr/articles/631889/what-a-fed-hike-means-for-palomar-stock/2026-12-07",
+     "source": "Trefis"
+    },
+    {
+     "title": "Why Is Palomar (PLMR) Up 7.9% Since Last Earnings Report?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-palomar-plmr-7-9-153011855.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "ROOT": {
+   "price": 38.13,
+   "as_of": "2026-12-23",
+   "high_52w": 80.11,
+   "low_52w": 35.33,
+   "off_high_pct": -52.4,
+   "ret_1y_pct": -48.7,
+   "ret_1m_pct": -4.5,
+   "name": "Root, Inc.",
+   "forward_pe": 13.521277,
+   "trailing_pe": 7.89441,
+   "revenue_growth": -0.017,
+   "earnings_growth": null,
+   "profit_margin": 0.04946,
+   "market_cap": 579280448,
+   "target_mean": 50.4,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-24",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 44.5,
+   "since_report_pct": -29.2,
+   "news": [
+    {
+     "title": "ROOT's Idaho Launch Adds to Its Expanding Distribution Strategy",
+     "url": "https://finance.yahoo.com/healthcare/articles/roots-idaho-launch-adds-expanding-154700150.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "3 Insurance Stocks to Watch as Digital Insurance Gains Momentum",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-insurance-stocks-watch-digital-163300798.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "PCAOB issues guidance on auditors\u2019 treatment of misstatements",
+     "url": "https://www.theaccountant-online.com/news/pcaob-issues-guidance-on-auditors-treatment-of-misstatements/",
+     "source": "The Accountant"
+    },
+    {
+     "title": "Why Is Root (ROOT) Down 7.3% Since Last Earnings Report?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-root-root-down-7-153013328.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "LMND": {
+   "price": 43.33,
+   "as_of": "2026-12-23",
+   "high_52w": 99.9,
+   "low_52w": 33.88,
+   "off_high_pct": -56.6,
+   "ret_1y_pct": -45.7,
+   "ret_1m_pct": 16.6,
+   "name": "Lemonade, Inc.",
+   "forward_pe": -49.8046,
+   "trailing_pe": null,
+   "revenue_growth": 0.728,
+   "earnings_growth": null,
+   "profit_margin": -0.1295,
+   "market_cap": 3376326400,
+   "target_mean": 52.55556,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-18",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 3.1,
+   "since_report_pct": -5.6,
+   "news": [
+    {
+     "title": "Lemonade Stock Has The Bull Case Changed After AI Claims Automation",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lemonade-stock-bull-case-changed-031547003.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "ROOT's Idaho Launch Adds to Its Expanding Distribution Strategy",
+     "url": "https://finance.yahoo.com/healthcare/articles/roots-idaho-launch-adds-expanding-154700150.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "How Lemonade (LMND) More Than Doubled Premiums in Force With 50 Fewer Employees",
+     "url": "https://finance.yahoo.com/technology/ai/articles/lemonade-lmnd-more-doubled-premiums-211401742.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "Veterinary Bills May Rise in 2027: 4 Pet Insurance Stocks to Watch",
+     "url": "https://finance.yahoo.com/healthcare/articles/veterinary-bills-may-rise-2027-160500487.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "UPST": {
+   "price": 18.25,
+   "as_of": "2026-12-23",
+   "high_52w": 52.1,
+   "low_52w": 15.4,
+   "off_high_pct": -65.0,
+   "ret_1y_pct": -62.2,
+   "ret_1m_pct": 7.5,
+   "name": "Upstart Holdings, Inc.",
+   "forward_pe": 6.279094,
+   "trailing_pe": 29.918032,
+   "revenue_growth": 0.341,
+   "earnings_growth": 0.442,
+   "profit_margin": 0.047059998,
+   "market_cap": 1805083008,
+   "target_mean": 31.21429,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-09",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 0.4,
+   "since_report_pct": -14.4,
+   "news": [
+    {
+     "title": "Upstart Holdings, Inc. (UPST) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/upstart-holdings-inc-upst-sees-220006726.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Upstart Just Gained 15% in a Week but Is Still Down 58% in 2026. Did It Just Mark the Bottom?",
+     "url": "https://www.tikr.com/blog/upstart-just-gained-15-in-a-week-but-is-still-down-58-in-2026-did-it-just-mark-the-bottom?ref=yahoofinance&tlnk=yf-261222-jqv82r2m",
+     "source": "TIKR"
+    },
+    {
+     "title": "Upstart CEO calls shares \u2019most undervalued stock I know of\u2019",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/upstart-ceo-calls-shares-most-141121057.html",
+     "source": "Investing.com"
+    },
+    {
+     "title": "SoFi Could Be Building a Much More Profitable Business Than Its Stock Price Suggests",
+     "url": "https://247wallst.com/investing/2026/12/18/sofi-could-be-building-a-much-more-profitable-business-than-its-stock-price-suggests/",
+     "source": "24/7 Wall St."
+    }
+   ]
+  },
+  "AFRM": {
+   "price": 68.99,
+   "as_of": "2026-12-23",
+   "high_52w": 90.44,
+   "low_52w": 42.1,
+   "off_high_pct": -23.7,
+   "ret_1y_pct": -9.2,
+   "ret_1m_pct": 18.1,
+   "name": "Affirm Holdings, Inc.",
+   "forward_pe": 14.128783,
+   "trailing_pe": 11.956672,
+   "revenue_growth": 0.352,
+   "earnings_growth": 1.014,
+   "profit_margin": 0.43862,
+   "market_cap": 23388571648,
+   "target_mean": 95.83758,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-04",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": -17.6,
+   "since_report_pct": -8.7,
+   "news": [
+    {
+     "title": "Sezzle Targets More Than 30% EPS Growth in 2027: Can It Deliver?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sezzle-targets-more-30-eps-135400979.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Affirm Just Gained 23% in a Month. Its CEO Says \u201cWe Are Not Seeing Weakening.\u201d Take Profits, or Buy More?",
+     "url": "https://www.tikr.com/blog/affirm-just-gained-23-in-a-month-its-ceo-says-we-are-not-seeing-weakening-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-mfjhhjcj",
+     "source": "TIKR"
+    },
+    {
+     "title": "Why Affirm Holdings (AFRM) Dipped More Than Broader Market Today",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-affirm-holdings-afrm-dipped-215002080.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Sezzle Sees Strong Pay-in-5 Adoption: Can it Fuel BNPL Growth?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sezzle-sees-strong-pay-5-165300282.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "TOST": {
+   "price": 34.05,
+   "as_of": "2026-12-23",
+   "high_52w": 37.2,
+   "low_52w": 22.26,
+   "off_high_pct": -8.5,
+   "ret_1y_pct": -6.7,
+   "ret_1m_pct": 4.9,
+   "name": "Toast, Inc.",
+   "forward_pe": 19.375986,
+   "trailing_pe": 37.833332,
+   "revenue_growth": 0.213,
+   "earnings_growth": 0.802,
+   "profit_margin": 0.0769,
+   "market_cap": 19783049216,
+   "target_mean": 38.75862,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-11",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 2.1,
+   "since_report_pct": 1.9,
+   "news": [
+    {
+     "title": "Top Stock Reports for NVIDIA, Walmart & Merck",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nvidia-walmart-210500612.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Toast (TOST) Could Be 29% Undervalued On Expanded Vertex Partnership",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/toast-tost-could-29-undervalued-001200225.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "How Investors Are Reacting To Toast (TOST) Enterprise Restaurant Expansion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-toast-tost-enterprise-220829181.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Toast (TOST) Stock May Be 21% Below Fair Value After Expansion News",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/toast-tost-stock-may-21-210704535.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "GLBE": {
+   "price": 37.88,
+   "as_of": "2026-12-23",
+   "high_52w": 45.28,
+   "low_52w": 26.84,
+   "off_high_pct": -16.3,
+   "ret_1y_pct": -4.7,
+   "ret_1m_pct": 8.7,
+   "name": "Global-E Online Ltd.",
+   "forward_pe": 18.052452,
+   "trailing_pe": 29.593752,
+   "revenue_growth": 0.423,
+   "earnings_growth": 5.714,
+   "profit_margin": 0.18438,
+   "market_cap": 6362605056,
+   "target_mean": 50.30769,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-17",
+   "small_list": true,
+   "last_report": "2026-11-18",
+   "eps_surprise_pct": 16.4,
+   "since_report_pct": -4.8,
+   "news": [
+    {
+     "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
+     "url": "https://www.fool.com/coverage/moneyball/2026/12/21/global-e-online-s-2027-outlook-profit-rises-moat-widens-and-shopify-partnership-deepens/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
+     "url": "https://finance.yahoo.com/small-business/articles/passport-global-acquire-uk-e-154849289.html",
+     "source": "FreightWaves"
+    },
+    {
+     "title": "Global-e's Strong Holiday Sales Signal Sustained Growth Potential",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/global-es-strong-holiday-sales-132100606.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "SHOP Stock: Jefferies Sees Shopify\u2019s Cross-Border Growth, Shopper Trends As Potential Drivers",
+     "url": "https://stocktwits.com/news-articles/markets/equity/shop-stock-jefferies-sees-shopify-s-cross-border-growth-shopper-trends-as-potential-drivers/cNP6S3UR9oz",
+     "source": "Stocktwits"
+    }
+   ]
+  },
+  "MNDY": {
+   "price": 66.31,
+   "as_of": "2026-12-23",
+   "high_52w": 151.0,
+   "low_52w": 57.5,
+   "off_high_pct": -56.1,
+   "ret_1y_pct": -54.6,
+   "ret_1m_pct": -10.4,
+   "name": "monday.com Ltd.",
+   "forward_pe": 8.82822,
+   "trailing_pe": 22.78694,
+   "revenue_growth": 0.192,
+   "earnings_growth": 2.2,
+   "profit_margin": 0.10045999,
+   "market_cap": 2803196672,
+   "target_mean": 97.24739,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-08",
+   "small_list": true,
+   "last_report": "2026-11-09",
+   "eps_surprise_pct": 55.6,
+   "since_report_pct": -24.6,
+   "news": [
+    {
+     "title": "Axon Enterprise vs. Monday.com: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/23/axon-enterprise-vs-monday-com-which-stock-is-a-better-buy-for-2027/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "monday.com Ltd. (MNDY) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/monday-com-ltd-mndy-attracting-130005206.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Arista Networks vs. Monday.com: Which Tech Stock Is a Better Buy for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/16/arista-networks-vs-monday-com-which-tech-stock-is-a-better-buy-for-2027/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Monday.com (MNDY) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/monday-com-mndy-registers-bigger-215005962.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "PAYO": {
+   "price": 7.21,
+   "as_of": "2026-12-23",
+   "high_52w": 7.26,
+   "low_52w": 4.08,
+   "off_high_pct": -0.7,
+   "ret_1y_pct": 27.4,
+   "ret_1m_pct": -0.3,
+   "name": "Payoneer Global Inc.",
+   "forward_pe": 16.025784,
+   "trailing_pe": 51.5,
+   "revenue_growth": 0.022,
+   "earnings_growth": 0.043,
+   "profit_margin": 0.04695,
+   "market_cap": 2458025728,
+   "target_mean": 7.4,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": -59.4,
+   "since_report_pct": 0.7,
+   "news": [
+    {
+     "title": "3 Stocks Riding The Shift To Regulated Stablecoin Payments",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/3-stocks-riding-shift-regulated-171547169.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Payoneer gets conditional approval for trust bank",
+     "url": "https://www.bankingdive.com/news/payoneer-gets-conditional-approval-trust-bank-occ-payo-digital/875506/",
+     "source": "Banking Dive"
+    },
+    {
+     "title": "3 Cash Management Software Stocks Worth Watching As Liquidity Moves Back Into Focus",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-cash-management-software-stocks-141249817.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "How Investors Are Reacting To Payoneer Global (PAYO) Revenue And EPS Miss",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-payoneer-global-payo-121940304.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "FTDR": {
+   "price": 88.71,
+   "as_of": "2026-12-23",
+   "high_52w": 103.07,
+   "low_52w": 50.91,
+   "off_high_pct": -13.9,
+   "ret_1y_pct": 53.3,
+   "ret_1m_pct": -3.0,
+   "name": "frontdoor, inc.",
+   "forward_pe": 17.166111,
+   "trailing_pe": 22.122192,
+   "revenue_growth": 0.06,
+   "earnings_growth": 0.162,
+   "profit_margin": 0.13043,
+   "market_cap": 5995774464,
+   "target_mean": 104.6,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 2.0,
+   "since_report_pct": -4.5,
+   "news": [
+    {
+     "title": "Frontdoor (FTDR) Stock Still Looks Reasonable Despite Its 185% Run",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/frontdoor-ftdr-stock-still-looks-061929888.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "These IBD 50 Components Are Shaking Off Weakness And Are Stocks To Watch",
+     "url": "https://www.investors.com/stock-lists/ibd-50/stocks-to-watch-frontdoor-eton-pharma-life-time-group/?src=A00220&yptr=yahoo",
+     "source": "Investor's Business Daily"
+    },
+    {
+     "title": "American Home Shield Parent Sneaking Back Into Buy Range. Monitor These Clues.",
+     "url": "https://www.investors.com/research/breakout-stocks-technical-analysis/frontdoor-stock-ftdr-american-home-shield-parent-refurbishing-breakout/?src=A00220&yptr=yahoo",
+     "source": "Investor's Business Daily"
+    },
+    {
+     "title": "Chart of the Day: Frontdoor\u2019s Breakout Signals More Gains Ahead",
+     "url": "https://www.barrons.com/articles/frontdoor-stock-chart-housing-home-services-7910b852?siteid=yhoof2&yptr=yahoo",
+     "source": "Barrons.com"
+    }
+   ]
+  },
+  "PGNY": {
+   "price": 37.85,
+   "as_of": "2026-12-23",
+   "high_52w": 38.89,
+   "low_52w": 16.1,
+   "off_high_pct": -2.7,
+   "ret_1y_pct": 48.4,
+   "ret_1m_pct": 6.5,
+   "name": "Progyny, Inc.",
+   "forward_pe": 15.761572,
+   "trailing_pe": 34.72477,
+   "revenue_growth": 0.089,
+   "earnings_growth": 1.133,
+   "profit_margin": 0.06799,
+   "market_cap": 2787551488,
+   "target_mean": 37.75,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 2.2,
+   "since_report_pct": 30.2,
+   "news": [
+    {
+     "title": "Learn Why The Bull Case For Progyny (PGNY) Could Change Following Raised Full Year Guidance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-progyny-231841584.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Progyny (PGNY) Stock Looks About Right Following Its 37% Run",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/progyny-pgny-stock-looks-following-081058016.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Progyny (PGNY) Could Be 7% Undervalued Following Its Recent Pullback",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/progyny-pgny-could-7-undervalued-061516317.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "3 Medical Services Stocks to Buy Amid Market Volatility: AGL, BTSG, PGNY",
+     "url": "https://finance.yahoo.com/healthcare/articles/3-medical-services-stocks-buy-223200398.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "TGTX": {
+   "price": 66.03,
+   "as_of": "2026-12-23",
+   "high_52w": 71.71,
+   "low_52w": 26.76,
+   "off_high_pct": -7.9,
+   "ret_1y_pct": 112.5,
+   "ret_1m_pct": 3.2,
+   "name": "TG Therapeutics, Inc.",
+   "forward_pe": 29.152315,
+   "trailing_pe": 98.55223,
+   "revenue_growth": 0.607,
+   "earnings_growth": -0.856,
+   "profit_margin": 0.118140005,
+   "market_cap": 9980291072,
+   "target_mean": 67.33333,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-01",
+   "small_list": true,
+   "last_report": "2026-11-09",
+   "eps_surprise_pct": 35.9,
+   "since_report_pct": 10.4,
+   "news": [
+    {
+     "title": "TG Therapeutics (TGTX) Up 4.8% Since Last Earnings Report: Can It Continue?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tg-therapeutics-tgtx-4-8-153013073.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "4 Drugmakers Building Commercial Momentum Heading Into 2027",
+     "url": "https://finance.yahoo.com/healthcare/articles/4-drugmakers-building-commercial-momentum-121100348.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Is the Options Market Predicting a Spike in TG Therapeutics Stock?",
+     "url": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-tg-134200797.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "TG Therapeutics Sees BRIUMVI Growth, Targets Self-Injected MS Treatment Market",
+     "url": "https://www.marketbeat.com/instant-alerts/event-tg-therapeutics-sees-briumvi-growth-targets-self-injected-ms-treatment-market-2026-12-05/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    }
+   ]
+  },
+  "ADMA": {
+   "price": 13.59,
+   "as_of": "2026-12-23",
+   "high_52w": 19.68,
+   "low_52w": 7.21,
+   "off_high_pct": -31.0,
+   "ret_1y_pct": -30.5,
+   "ret_1m_pct": 0.7,
+   "name": "ADMA Biologics Inc",
+   "forward_pe": 14.508845,
+   "trailing_pe": 17.649351,
+   "revenue_growth": 0.051,
+   "earnings_growth": 0.467,
+   "profit_margin": 0.35137,
+   "market_cap": 3015001088,
+   "target_mean": 18.0,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-24",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 15.0,
+   "since_report_pct": 22.3,
+   "news": [
+    {
+     "title": "Is Adma Biologics (ADMA) a Buy as Wall Street Analysts Look Optimistic?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/adma-biologics-adma-buy-wall-133003718.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "ADMA Biologics (ADMA) Stock May Look Reasonable As Earnings Support Its Price",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/adma-biologics-adma-stock-may-080940814.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Adma Biologics (ADMA) Down 0.5% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://finance.yahoo.com/healthcare/articles/adma-biologics-adma-down-0-153029348.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "3 Biotech Stocks With Revenue Growth Up To 26%",
+     "url": "https://finance.yahoo.com/healthcare/articles/3-biotech-stocks-revenue-growth-071419779.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "KRYS": {
+   "price": 352.86,
+   "as_of": "2026-12-23",
+   "high_52w": 382.54,
+   "low_52w": 235.6,
+   "off_high_pct": -7.8,
+   "ret_1y_pct": 40.4,
+   "ret_1m_pct": 9.8,
+   "name": "Krystal Biotech, Inc.",
+   "forward_pe": 38.210228,
+   "trailing_pe": 48.872574,
+   "revenue_growth": 0.302,
+   "earnings_growth": -0.229,
+   "profit_margin": 0.47906,
+   "market_cap": 10456466432,
+   "target_mean": 399.0,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-16",
+   "small_list": true,
+   "last_report": "2026-11-02",
+   "eps_surprise_pct": 6.9,
+   "since_report_pct": 6.2,
+   "news": [
+    {
+     "title": "Krystal Biotech Reports Improvements in Hailey-Hailey Disease Lesions in Early-Stage KB111 Study",
+     "url": "https://investorshub.advfn.com/market-news/article/41990/krystal-biotech-reports-improvements-in-hailey-hailey-disease-lesions-in-early-stage-kb111-study",
+     "source": "InvestorsHub"
+    },
+    {
+     "title": "Krystal Biotech And 2 Elite Healthcare Stocks",
+     "url": "https://finance.yahoo.com/healthcare/articles/krystal-biotech-2-elite-healthcare-020933252.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Mirum Pharmaceuticals (MIRM) Up 10.7% Since Last Earnings Report: Can It Continue?",
+     "url": "https://finance.yahoo.com/healthcare/articles/mirum-pharmaceuticals-mirm-10-7-153015460.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Krystal Biotech (KRYS) Up 13% Since Last Earnings Report: Can It Continue?",
+     "url": "https://finance.yahoo.com/healthcare/articles/krystal-biotech-krys-13-since-153013131.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "CORT": {
+   "price": 80.07,
+   "as_of": "2026-12-23",
+   "high_52w": 126.38,
+   "low_52w": 28.66,
+   "off_high_pct": -36.6,
+   "ret_1y_pct": -4.2,
+   "ret_1m_pct": 20.9,
+   "name": "Corcept Therapeutics Incorporat",
+   "forward_pe": 16.06757,
+   "trailing_pe": 60.203007,
+   "revenue_growth": 0.64,
+   "earnings_growth": 5.313,
+   "profit_margin": 0.16841,
+   "market_cap": 8763110400,
+   "target_mean": 142.6,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-24",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 20.2,
+   "since_report_pct": -0.5,
+   "news": [
+    {
+     "title": "Can Corcept's Lifyorli Create Long-Term Value Beyond Korlym?",
+     "url": "https://finance.yahoo.com/healthcare/articles/corcepts-lifyorli-create-long-term-135100348.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Corcept: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/19/corcept-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "CORT Up Despite FDA Extending Review Timeline for Relacorilant NDA",
+     "url": "https://finance.yahoo.com/healthcare/articles/cort-despite-fda-extending-review-145300720.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Goldman Sachs Spots Undervalued Stocks That Could Outperform in 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-spots-undervalued-stocks-114430329.html",
+     "source": "GuruFocus.com"
+    }
+   ]
+  },
+  "HALO": {
+   "price": 102.17,
+   "as_of": "2026-12-23",
+   "high_52w": 134.0,
+   "low_52w": 61.33,
+   "off_high_pct": -23.8,
+   "ret_1y_pct": 49.3,
+   "ret_1m_pct": 8.6,
+   "name": "Halozyme Therapeutics, Inc.",
+   "forward_pe": 9.6573925,
+   "trailing_pe": 25.478802,
+   "revenue_growth": 0.392,
+   "earnings_growth": 0.406,
+   "profit_margin": 0.26931,
+   "market_cap": 11648401408,
+   "target_mean": 120.11111,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-16",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 1.5,
+   "since_report_pct": -21.6,
+   "news": [
+    {
+     "title": "If You Invested $1000 in Halozyme Therapeutics a Decade Ago, This is How Much It'd Be Worth Now",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-halozyme-therapeutics-decade-123002925.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Halozyme (HALO) Signed a New License Deal. Here\u2019s What It Covers.",
+     "url": "https://finance.yahoo.com/healthcare/articles/halozyme-halo-signed-license-deal-172056220.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "Is Halozyme Therapeutics (HALO) Cheap On Its AbbVie ENHANZE Deal?",
+     "url": "https://finance.yahoo.com/healthcare/articles/halozyme-therapeutics-halo-cheap-abbvie-131540361.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+     "url": "https://finance.yahoo.com/healthcare/articles/vktx-stock-jumps-13-rumors-124100396.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "MIRM": {
+   "price": 109.77,
+   "as_of": "2026-12-23",
+   "high_52w": 130.0,
+   "low_52w": 73.82,
+   "off_high_pct": -15.6,
+   "ret_1y_pct": 35.9,
+   "ret_1m_pct": 11.2,
+   "name": "Mirum Pharmaceuticals, Inc.",
+   "forward_pe": 343.03125,
+   "trailing_pe": null,
+   "revenue_growth": 0.396,
+   "earnings_growth": null,
+   "profit_margin": -1.3475101,
+   "market_cap": 7166009856,
+   "target_mean": 156.94856,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-24",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": -0.3,
+   "since_report_pct": 28.0,
+   "news": [
+    {
+     "title": "Mirum (MIRM) Pressured by Volixibat Regulatory Timeline Shift",
+     "url": "https://finance.yahoo.com/healthcare/articles/mirum-mirm-pressured-volixibat-regulatory-145104583.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "Mirum: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/19/mirum-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "TG Therapeutics (TGTX) Up 4.8% Since Last Earnings Report: Can It Continue?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tg-therapeutics-tgtx-4-8-153013073.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "uniQure (QURE) Up 15.6% Since Last Earnings Report: Can It Continue?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/uniqure-qure-15-6-since-153012820.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "FIX": {
+   "price": 1207.88,
+   "as_of": "2026-12-23",
+   "high_52w": 2070.32,
+   "low_52w": 930.2,
+   "off_high_pct": -41.7,
+   "ret_1y_pct": 26.4,
+   "ret_1m_pct": 4.3,
+   "name": "Comfort Systems USA, Inc.",
+   "forward_pe": 17.944279,
+   "trailing_pe": 26.088121,
+   "revenue_growth": 0.537,
+   "earnings_growth": 0.686,
+   "profit_margin": 0.1301,
+   "market_cap": 42258771968,
+   "target_mean": 1654.6154,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-18",
+   "small_list": true,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 8.2,
+   "since_report_pct": -13.7,
+   "news": [
+    {
+     "title": "Comfort Systems (FIX) Turned $10,000 Into $356,660. How Much Did Reinvesting Add?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/comfort-systems-fix-turned-10-233855058.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "The Fund Remains Confident in Comfort Systems USA (FIX) Despite the Data Center Backlash",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fund-remains-confident-comfort-systems-181658635.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "Can AAON's BASX Boom Offset Softer Commercial HVAC Market Demand?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/aaons-basx-boom-offset-softer-154700371.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Forget Nvidia. These 3 Stocks Offer a Different Way to Cash In on the AI Boom in 2027.",
+     "url": "https://www.fool.com/investing/2026/12/23/forget-nvidia-these-3-stocks-offer-a-different-way-to-cash-in-on-the-ai-boom-in-2027/",
+     "source": "Motley Fool"
+    }
+   ]
+  },
+  "POWL": {
+   "price": 169.16,
+   "as_of": "2026-12-23",
+   "high_52w": 327.55,
+   "low_52w": 105.82,
+   "off_high_pct": -48.4,
+   "ret_1y_pct": 51.2,
+   "ret_1m_pct": 4.4,
+   "name": "Powell Industries, Inc.",
+   "forward_pe": 17.43213,
+   "trailing_pe": 28.006624,
+   "revenue_growth": 0.331,
+   "earnings_growth": 0.582,
+   "profit_margin": 0.17591,
+   "market_cap": 6167315456,
+   "target_mean": 206.25,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-02",
+   "small_list": true,
+   "last_report": "2026-11-16",
+   "eps_surprise_pct": 43.4,
+   "since_report_pct": 18.6,
+   "news": [
+    {
+     "title": "3 Manufacturing Stocks for 2027 as Tariffs Reshape U.S. Supply Chains",
+     "url": "https://finance.yahoo.com/economy/policy/articles/3-manufacturing-stocks-2027-tariffs-135700576.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Here's How Much a $1000 Investment in Powell Industries Made 10 Years Ago Would Be Worth Today",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-powell-123003006.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Powell Industries (POWL) Declines More Than Market: Some Information for Investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/powell-industries-powl-declines-more-214505962.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Powell Industries (POWL) Could Be 14% Undervalued As Record Backlog Fuels The Bull Case",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/powell-industries-powl-could-14-080556924.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "IESC": {
+   "price": 181.42,
+   "as_of": "2026-12-23",
+   "high_52w": 408.26,
+   "low_52w": 142.66,
+   "off_high_pct": -55.6,
+   "ret_1y_pct": -10.7,
+   "ret_1m_pct": 6.1,
+   "name": "IES Holdings, Inc.",
+   "forward_pe": 12.299661,
+   "trailing_pe": 13.702417,
+   "revenue_growth": 0.548,
+   "earnings_growth": 0.8,
+   "profit_margin": 0.11983,
+   "market_cap": 7240822784,
+   "target_mean": 316.0,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-29",
+   "small_list": true,
+   "last_report": "2026-11-23",
+   "eps_surprise_pct": 60.1,
+   "since_report_pct": 16.3,
+   "news": [
+    {
+     "title": "Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars",
+     "url": "https://www.investors.com/news/samsung-modexus-modine-manufacturing-ai-data-center/?src=A00220&yptr=yahoo",
+     "source": "Investor's Business Daily"
+    },
+    {
+     "title": "5 Stocks that Insiders Are Buying Right Now",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-insiders-buying-now-192027504.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "IES Holdings (IESC): Is the Data Center Boom Creating a Hidden Infrastructure Winner?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ies-holdings-iesc-data-center-230346993.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "IES Holdings Stock Gets A Lift From Strong Earnings",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ies-holdings-stock-gets-lift-232148032.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "STRL": {
+   "price": 298.25,
+   "as_of": "2026-12-23",
+   "high_52w": 1005.68,
+   "low_52w": 236.0,
+   "off_high_pct": -70.3,
+   "ret_1y_pct": -5.0,
+   "ret_1m_pct": 7.0,
+   "name": "Sterling Infrastructure, Inc.",
+   "forward_pe": 10.688979,
+   "trailing_pe": 16.727427,
+   "revenue_growth": 1.27,
+   "earnings_growth": 1.33,
+   "profit_margin": 0.12851,
+   "market_cap": 9097380864,
+   "target_mean": 667.875,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-24",
+   "small_list": true,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 22.8,
+   "since_report_pct": -18.8,
+   "news": [
+    {
+     "title": "Can AECOM's 13% Backlog Growth Support Its 2027 Revenue Target?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/aecoms-13-backlog-growth-support-152000415.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Is Comfort Systems Stock Increasing Your Market Risk?",
+     "url": "https://www.trefis.com/stock/fix/articles/637526/is-comfort-systems-stock-increasing-your-market-risk/2026-12-22",
+     "source": "Trefis"
+    },
+    {
+     "title": "Sterling to Acquire Birdsong for $405M: A Growth Catalyst for 2027?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sterling-acquire-birdsong-405m-growth-165200169.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "KB Home to Post Q4 Earnings: What's in the Cards for the Stock?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/kb-home-post-q4-earnings-163800531.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "AGX": {
+   "price": 380.43,
+   "as_of": "2026-12-23",
+   "high_52w": 803.46,
+   "low_52w": 252.88,
+   "off_high_pct": -52.7,
+   "ret_1y_pct": 16.5,
+   "ret_1m_pct": 28.8,
+   "name": "Argan, Inc.",
+   "forward_pe": 23.93846,
+   "trailing_pe": 25.67004,
+   "revenue_growth": 0.644,
+   "earnings_growth": 1.005,
+   "profit_margin": 0.15557,
+   "market_cap": 5261621248,
+   "target_mean": 531.1667,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-25",
+   "small_list": true,
+   "last_report": "2026-12-03",
+   "eps_surprise_pct": 35.9,
+   "since_report_pct": 18.8,
+   "news": [
+    {
+     "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html",
+     "source": "TipRanks"
+    },
+    {
+     "title": "Argan (AGX) Stock May Be 30% Overvalued On Buyback News",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/argan-agx-stock-may-30-170722072.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "3 Quality Stocks With ROE Near 40%",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-quality-stocks-roe-near-160626993.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Argan And 2 AI Power Stocks To Watch",
+     "url": "https://finance.yahoo.com/technology/ai/articles/argan-2-ai-power-stocks-140646123.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "MOD": {
+   "price": 253.65,
+   "as_of": "2026-12-23",
+   "high_52w": 323.25,
+   "low_52w": 87.84,
+   "off_high_pct": -21.5,
+   "ret_1y_pct": 84.4,
+   "ret_1m_pct": 84.6,
+   "name": "Modexus Solutions, Inc.",
+   "forward_pe": 23.949738,
+   "trailing_pe": 106.57562,
+   "revenue_growth": 0.346,
+   "earnings_growth": -0.325,
+   "profit_margin": 0.03578,
+   "market_cap": 13494722560,
+   "target_mean": 264.225,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-03",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": -11.4,
+   "since_report_pct": 105.7,
+   "news": [
+    {
+     "title": "Trane Turns Up the Heat With a $6.75 Billion Bet on Data Center Cooling",
+     "url": "https://www.marketbeat.com/articles/trane-turns-up-the-heat-with-a-675-billion-bet-on-data-center-cooling/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    },
+    {
+     "title": "Modexus Is Up 89% in 2026 on Samsung\u2019s $14.5 Billion Buyout. Sell Now, or Wait for $267.35?",
+     "url": "https://www.tikr.com/blog/modexus-is-up-90-in-2026-on-samsungs-14-5-billion-buyout-sell-now-or-wait-for-267-35?ref=yahoofinance&tlnk=yf-261221-pjv6qv2c",
+     "source": "TIKR"
+    },
+    {
+     "title": "Samsung Electronics (KOSE:A005930) Stock Still Looks Undervalued Despite Its 151% Run",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-stock-170721124.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Why Is Aecom (ACM) Up 0.8% Since Last Earnings Report?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-aecom-acm-0-8-153002923.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "DY": {
+   "price": 179.83,
+   "as_of": "2026-12-23",
+   "high_52w": 566.47,
+   "low_52w": 164.06,
+   "off_high_pct": -68.3,
+   "ret_1y_pct": -48.4,
+   "ret_1m_pct": -17.6,
+   "name": "Dycom Industries, Inc.",
+   "forward_pe": 8.910389,
+   "trailing_pe": 17.11037,
+   "revenue_growth": 0.416,
+   "earnings_growth": -0.121,
+   "profit_margin": 0.042680003,
+   "market_cap": 5362767872,
+   "target_mean": 291.63635,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-03",
+   "small_list": true,
+   "last_report": "2026-11-24",
+   "eps_surprise_pct": 14.5,
+   "since_report_pct": -17.6,
+   "news": [
+    {
+     "title": "Dycom's Communications Margin Falls: Can It Recover in FY28?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dycoms-communications-margin-falls-recover-151100637.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Will Dycom's Improving FY28 Earnings Outlook Fuel Stock Upside?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dycoms-improving-fy28-earnings-outlook-154600203.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Dycom (DY) Stock Looks Undervalued Even With Fresh Scrutiny",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dycom-dy-stock-looks-undervalued-043028165.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Is Disclosure Probe Altering The Investment Case For Dycom Industries (DY)?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/disclosure-probe-altering-investment-case-021225228.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "CLS": {
+   "price": 227.73,
+   "as_of": "2026-12-23",
+   "high_52w": 474.03,
+   "low_52w": 169.54,
+   "off_high_pct": -52.0,
+   "ret_1y_pct": -26.2,
+   "ret_1m_pct": 6.8,
+   "name": "Celestica, Inc.",
+   "forward_pe": 10.210029,
+   "trailing_pe": 21.483961,
+   "revenue_growth": 0.825,
+   "earnings_growth": 0.411,
+   "profit_margin": 0.06834,
+   "market_cap": 28719441920,
+   "target_mean": 450.28867,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-27",
+   "small_list": true,
+   "last_report": "2026-10-26",
+   "eps_surprise_pct": 11.5,
+   "since_report_pct": -12.4,
+   "news": [
+    {
+     "title": "Canadian Stock Market Today: TSX Futures Steady As Oil Driven Inflation Risks Return",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-131036255.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Celestica (CLS) Declines More Than Market: Some Information for Investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/celestica-cls-declines-more-market-214503073.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Credo Sinks 8% as House Sends Chip Export Curbs to Trump",
+     "url": "https://www.tikr.com/blog/credo-sinks-8-as-house-sends-chip-export-curbs-to-trump?ref=yahoofinance&tlnk=yf-261222-28623ggh",
+     "source": "TIKR"
+    },
+    {
+     "title": "Celestica Is Up 21% in a Week as Jabil Sees \u201ca Broader Set of Customers\u201d for AI. Time to Buy?",
+     "url": "https://www.tikr.com/blog/celestica-is-up-21-in-a-week-as-jabil-sees-a-broader-set-of-customers-for-ai-time-to-buy?ref=yahoofinance&tlnk=yf-261222-c65v5hmj",
+     "source": "TIKR"
+    }
+   ]
+  },
+  "NVMI": {
+   "price": 290.0,
+   "as_of": "2026-12-23",
+   "high_52w": 615.99,
+   "low_52w": 270.69,
+   "off_high_pct": -52.9,
+   "ret_1y_pct": -13.8,
+   "ret_1m_pct": -6.9,
+   "name": "Nova Ltd.",
+   "forward_pe": 20.89658,
+   "trailing_pe": 33.56481,
+   "revenue_growth": 0.282,
+   "earnings_growth": 0.389,
+   "profit_margin": 0.2987,
+   "market_cap": 9223786496,
+   "target_mean": 390.25,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-18",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 2.8,
+   "since_report_pct": -1.8,
+   "news": [
+    {
+     "title": "3 AI Chip Stocks With Higher For Longer Rate Risk In Focus",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-higher-060954467.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Nova Stock Falls After Chairman Eitan Oppenhaim Sets Exit Date",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nova-stock-falls-chairman-eitan-175057096.html",
+     "source": "GuruFocus.com"
+    },
+    {
+     "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It \u201cA Giant Stop Sign\u201d",
+     "url": "https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261221-qhrcc37g",
+     "source": "TIKR"
+    },
+    {
+     "title": "Tech Stocks Rebound: Here Are 5 Top-Ranked Names to Watch",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-rebound-5-top-214700838.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "ONTO": {
+   "price": 171.42,
+   "as_of": "2026-12-23",
+   "high_52w": 386.46,
+   "low_52w": 155.04,
+   "off_high_pct": -55.6,
+   "ret_1y_pct": 5.9,
+   "ret_1m_pct": -10.2,
+   "name": "Onto Innovation Inc.",
+   "forward_pe": 13.3259535,
+   "trailing_pe": 56.574257,
+   "revenue_growth": 0.878,
+   "earnings_growth": 0.667,
+   "profit_margin": 0.11529,
+   "market_cap": 8414035456,
+   "target_mean": 319.0,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-18",
+   "small_list": true,
+   "last_report": "2026-11-09",
+   "eps_surprise_pct": 6.0,
+   "since_report_pct": -1.1,
+   "news": [
+    {
+     "title": "3 Chip Stocks With Real Exposure to US Fab Onshoring",
+     "url": "https://finance.yahoo.com/technology/articles/3-chip-stocks-real-exposure-091229158.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Can AMAT Capitalize on the Growing Advanced Packaging Market?",
+     "url": "https://finance.yahoo.com/technology/articles/amat-capitalize-growing-advanced-packaging-145100530.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Can Advanced Packaging Demand Drive KLAC's Next Growth Phase?",
+     "url": "https://finance.yahoo.com/technology/articles/advanced-packaging-demand-drive-klacs-141700268.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Onto Innovation Backlog Hits $1.5 Billion as Chip Tool Demand Fuels Growth Plans",
+     "url": "https://www.marketbeat.com/instant-alerts/event-onto-innovation-backlog-hits-15-billion-as-chip-tool-demand-fuels-growth-plans-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    }
+   ]
+  },
+  "LRN": {
+   "price": 82.14,
+   "as_of": "2026-12-23",
+   "high_52w": 103.67,
+   "low_52w": 63.42,
+   "off_high_pct": -20.8,
+   "ret_1y_pct": 24.5,
+   "ret_1m_pct": 7.4,
+   "name": "Stride, Inc.",
+   "forward_pe": 8.547347,
+   "trailing_pe": 11.329655,
+   "revenue_growth": 0.03,
+   "earnings_growth": 0.036,
+   "profit_margin": 0.1318,
+   "market_cap": 3453892608,
+   "target_mean": 102.5,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-26",
+   "small_list": true,
+   "last_report": "2026-10-20",
+   "eps_surprise_pct": 5.9,
+   "since_report_pct": 1.4,
+   "news": [
+    {
+     "title": "Can Stride Fund Investments While Supporting Shareholder Returns?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stride-fund-investments-while-supporting-153700635.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Stride vs. Coursera: Which Online Learning Stock is a Better Buy?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stride-vs-coursera-online-learning-142600798.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Can Lower SG&A Expenses Offset Stride's Declining Gross Margins?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lower-sg-expenses-offset-strides-140000320.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Best Value Stocks to Buy for December 18th",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-december-121800091.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "PRDO": {
+   "price": 27.95,
+   "as_of": "2026-12-23",
+   "high_52w": 37.9,
+   "low_52w": 26.08,
+   "off_high_pct": -26.2,
+   "ret_1y_pct": -4.0,
+   "ret_1m_pct": 1.1,
+   "name": "Perdoceo Education Corporation",
+   "forward_pe": 8.469697,
+   "trailing_pe": 9.772728,
+   "revenue_growth": 0.019,
+   "earnings_growth": 0.167,
+   "profit_margin": 0.21059,
+   "market_cap": 1732352896,
+   "target_mean": 44.0,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 4.0,
+   "since_report_pct": -6.2,
+   "news": [
+    {
+     "title": "PRDO vs. UTI: Which Stock Is the Better Value Option?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/prdo-vs-uti-stock-better-154005682.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "How Investors May Respond To Perdoceo Education (PRDO) Strong Value Rating",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-perdoceo-education-061751916.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Is Perdoceo Education (PRDO) Stock Undervalued Right Now?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/perdoceo-education-prdo-stock-undervalued-134003285.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Perdoceo Education (PRDO) Stock May Still Trade At A Discount On Earnings",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/perdoceo-education-prdo-stock-may-201106445.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "EAT": {
+   "price": 215.6,
+   "as_of": "2026-12-23",
+   "high_52w": 254.99,
+   "low_52w": 124.96,
+   "off_high_pct": -15.4,
+   "ret_1y_pct": 42.8,
+   "ret_1m_pct": 13.4,
+   "name": "Brinker International, Inc.",
+   "forward_pe": 14.440085,
+   "trailing_pe": 19.6,
+   "revenue_growth": 0.094,
+   "earnings_growth": 0.217,
+   "profit_margin": 0.0844,
+   "market_cap": 8956606464,
+   "target_mean": 262.68182,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-27",
+   "small_list": true,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 13.2,
+   "since_report_pct": 9.6,
+   "news": [
+    {
+     "title": "Here's Why Brinker International (EAT) Fell More Than Broader Market",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-brinker-international-eat-215004869.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Brinker International, Inc. (EAT) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/brinker-international-inc-eat-trending-130004891.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Brinker International (EAT) Declines More Than Market: Some Information for Investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/brinker-international-eat-declines-more-215003640.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Wells Fargo Turns More Defensive On Restaurant Stocks Heading Into 2027 \u2014 What It Sees For EAT, MCD, DPZ",
+     "url": "https://stocktwits.com/news-articles/markets/equity/wells-fargo-turns-more-defensive-on-restaurant-stocks-heading-into-2027-what-it-sees-for-eat-mcd-dpz/cN5vvy8R964",
+     "source": "Stocktwits"
+    }
+   ]
+  },
+  "EXEL": {
+   "price": 67.13,
+   "as_of": "2026-12-23",
+   "high_52w": 73.69,
+   "low_52w": 39.71,
+   "off_high_pct": -8.9,
+   "ret_1y_pct": 44.3,
+   "ret_1m_pct": 0.5,
+   "name": "Exelixis, Inc.",
+   "forward_pe": 15.639924,
+   "trailing_pe": 20.098803,
+   "revenue_growth": 0.102,
+   "earnings_growth": 0.232,
+   "profit_margin": 0.3545,
+   "market_cap": 16380450816,
+   "target_mean": 61.35714,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-09",
+   "small_list": true,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 4.0,
+   "since_report_pct": 1.3,
+   "news": [
+    {
+     "title": "Exelixis Shares Higher on Strong CABOMETYX Sales, Pipeline Progress",
+     "url": "https://finance.yahoo.com/healthcare/articles/exelixis-shares-higher-strong-cabometyx-133158874.html",
+     "source": "FX Empire"
+    },
+    {
+     "title": "Own Exelixis? Your $68 Mostly Pays For After 2031",
+     "url": "https://www.trefis.com/stock/exel/articles/634170/own-exelixis-your-68-mostly-pays-for-after-2031/2026-12-14",
+     "source": "Trefis"
+    },
+    {
+     "title": "Here\u2019s What $10,000 Invested in Exelixis Could Be Worth in 5 Years If Zanzalintinib Delivers",
+     "url": "https://www.fool.com/investing/2026/12/13/heres-what-10000-invested-in-exelixis-could-be-worth-in-5-years-if-zanzalintinib-delivers/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo",
+     "source": "Investor's Business Daily"
+    }
+   ]
+  },
+  "IDCC": {
+   "price": 265.08,
+   "as_of": "2026-12-23",
+   "high_52w": 385.45,
+   "low_52w": 242.73,
+   "off_high_pct": -31.2,
+   "ret_1y_pct": -18.5,
+   "ret_1m_pct": 0.4,
+   "name": "InterDigital, Inc.",
+   "forward_pe": 26.245543,
+   "trailing_pe": 30.05442,
+   "revenue_growth": 0.175,
+   "earnings_growth": 0.212,
+   "profit_margin": 0.38532,
+   "market_cap": 6826669056,
+   "target_mean": 462.66666,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-04",
+   "small_list": true,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 66.5,
+   "since_report_pct": -17.3,
+   "news": [
+    {
+     "title": "Motorola's Counter-Drone Award Expands Military Growth Prospects",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/motorolas-counter-drone-award-expands-122000156.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Did ETSI 6G Roles Just Shift InterDigital (IDCC) Investment Narrative?",
+     "url": "https://finance.yahoo.com/technology/articles/did-etsi-6g-roles-just-031515395.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "InterDigital's 2027 Outlook: Expanding Licensing Revenue Leads to Long-Term Growth",
+     "url": "https://www.fool.com/coverage/moneyball/2026/12/09/interdigital-s-2027-outlook-expanding-licensing-revenue-leads-to-long-term-growth/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Ubiquiti Rides on Solid Organic Growth: Should You Buy the Stock?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ubiquiti-rides-solid-organic-growth-122500118.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "YOU": {
+   "price": 52.95,
+   "as_of": "2026-12-23",
+   "high_52w": 68.64,
+   "low_52w": 30.47,
+   "off_high_pct": -22.9,
+   "ret_1y_pct": 48.7,
+   "ret_1m_pct": -0.8,
+   "name": "Clear Secure, Inc.",
+   "forward_pe": 18.978495,
+   "trailing_pe": 31.147058,
+   "revenue_growth": 0.278,
+   "earnings_growth": 0.799,
+   "profit_margin": 0.16233,
+   "market_cap": 7988852224,
+   "target_mean": 69.66667,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-24",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 15.3,
+   "since_report_pct": 11.2,
+   "news": [
+    {
+     "title": "Nextdoor Holdings, Inc. (NXDR) Hit a 52 Week High, Can the Run Continue?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nextdoor-holdings-inc-nxdr-hit-133509407.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/clear-secure-inc-attracting-investor-130009787.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Clear Secure's 2027 Outlook: Identity Expansion Outside the Airport Provides Long-Term Growth Opportunities",
+     "url": "https://www.fool.com/coverage/moneyball/2026/12/11/clear-secure-s-2027-outlook-identity-expansion-outside-the-airport-provides-long-term-growth-opportunities/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Clear Secure: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/11/clear-secure-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    }
+   ]
+  },
+  "RBRK": {
+   "price": 141.25,
+   "as_of": "2026-12-23",
+   "high_52w": 142.77,
+   "low_52w": 42.25,
+   "off_high_pct": -1.1,
+   "ret_1y_pct": 79.3,
+   "ret_1m_pct": 24.3,
+   "name": "Rubrik, Inc.",
+   "forward_pe": 162.56747,
+   "trailing_pe": null,
+   "revenue_growth": 0.318,
+   "earnings_growth": null,
+   "profit_margin": -0.1447,
+   "market_cap": 29545793536,
+   "target_mean": 125.27586,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-11",
+   "small_list": true,
+   "last_report": "2026-11-30",
+   "eps_surprise_pct": 228.2,
+   "since_report_pct": 25.1,
+   "news": [
+    {
+     "title": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-reaching-highs-223200916.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "What's Next For Rubrik Stock After The Jump?",
+     "url": "https://www.trefis.com/stock/rbrk/articles/637689/what-s-next-for-rubrik-stock-after-the-jump/2026-12-22",
+     "source": "Trefis"
+    },
+    {
+     "title": "3 Cybersecurity Stocks Investors Are Watching As AI Threats Put Verification In Focus",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-investors-watching-010932218.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Building Resilience: Why Wedbush Loves Rubrik Stock as a Top Pick in 2027",
+     "url": "https://www.barchart.com/story/news/9383901/building-resilience-why-wedbush-loves-rubrik-stock-as-a-top-pick-in-2027",
+     "source": "Barchart"
+    }
+   ]
+  },
+  "TTAN": {
+   "price": 67.5,
+   "as_of": "2026-12-23",
+   "high_52w": 109.96,
+   "low_52w": 53.0,
+   "off_high_pct": -38.6,
+   "ret_1y_pct": -37.6,
+   "ret_1m_pct": -13.5,
+   "name": "ServiceTitan, Inc.",
+   "forward_pe": 38.143135,
+   "trailing_pe": null,
+   "revenue_growth": 0.188,
+   "earnings_growth": null,
+   "profit_margin": -0.1108,
+   "market_cap": 6567608320,
+   "target_mean": 96.4375,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-11",
+   "small_list": true,
+   "last_report": "2026-12-03",
+   "eps_surprise_pct": 33.2,
+   "since_report_pct": -13.8,
+   "news": [
+    {
+     "title": "Company News for Dec 7, 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-7-2026-132100038.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "ServiceTitan (TTAN) Stock Looks Fully Valued As Max AI Adoption Grows",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/servicetitan-ttan-stock-looks-fully-190818889.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Is ServiceTitan (TTAN) Undervalued After Q3 Results And Fresh Guidance?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/servicetitan-ttan-undervalued-q3-results-061728569.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "ServiceTitan: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/04/servicetitan-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    }
+   ]
+  },
+  "CRDO": {
+   "price": 96.99,
+   "as_of": "2026-12-23",
+   "high_52w": 308.67,
+   "low_52w": 83.52,
+   "off_high_pct": -68.6,
+   "ret_1y_pct": -35.4,
+   "ret_1m_pct": -20.8,
+   "name": "Credo Technology Group Holding ",
+   "forward_pe": 9.819296,
+   "trailing_pe": 30.499998,
+   "revenue_growth": 1.015,
+   "earnings_growth": 0.818,
+   "profit_margin": 0.32881,
+   "market_cap": 18340030464,
+   "target_mean": 197.01237,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-03",
+   "small_list": true,
+   "last_report": "2026-12-01",
+   "eps_surprise_pct": 6.0,
+   "since_report_pct": -19.5,
+   "news": [
+    {
+     "title": "Could Buying Credo Technology Today Set You Up for Life?",
+     "url": "https://www.fool.com/investing/2026/12/23/could-buying-credo-technology-today-set-you-up-for-life/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "What Matters Now For Astera Labs Stock?",
+     "url": "https://www.trefis.com/stock/alab/articles/637688/what-matters-now-for-astera-labs-stock/2026-12-22",
+     "source": "Trefis"
+    },
+    {
+     "title": "Credo Stock's 70% Slide Masks a Bigger AI Story",
+     "url": "https://finance.yahoo.com/technology/ai/articles/credo-stocks-70-slide-masks-192418506.html",
+     "source": "GuruFocus.com"
+    },
+    {
+     "title": "Credo Sinks 8% as House Sends Chip Export Curbs to Trump",
+     "url": "https://www.tikr.com/blog/credo-sinks-8-as-house-sends-chip-export-curbs-to-trump?ref=yahoofinance&tlnk=yf-261222-28623ggh",
+     "source": "TIKR"
+    }
+   ]
+  },
+  "ALAB": {
+   "price": 211.97,
+   "as_of": "2026-12-23",
+   "high_52w": 499.48,
+   "low_52w": 97.89,
+   "off_high_pct": -57.6,
+   "ret_1y_pct": 24.7,
+   "ret_1m_pct": -4.6,
+   "name": "Astera Labs, Inc.",
+   "forward_pe": 29.19299,
+   "trailing_pe": 83.78261,
+   "revenue_growth": 1.537,
+   "earnings_growth": 0.98,
+   "profit_margin": 0.29643,
+   "market_cap": 37048557568,
+   "target_mean": 326.30112,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-09",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 10.7,
+   "since_report_pct": -7.7,
+   "news": [
+    {
+     "title": "5 Next Generation Stocks to Buy According to Hedge Funds",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-next-generation-stocks-buy-201550816.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "ALAB vs FORM: Which AI Infrastructure Stock is a Buy Now?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alab-vs-form-ai-infrastructure-150800720.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Should You Buy Astera Labs Stock Now Or Wait?",
+     "url": "https://www.trefis.com/stock/alab/articles/637567/should-you-buy-astera-labs-stock-now-or-wait/2026-12-22",
+     "source": "Trefis"
+    },
+    {
+     "title": "Michael Burry Is Betting on Nvidia\u2019s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html",
+     "source": "Insider Monkey"
+    }
+   ]
+  },
+  "NBIS": {
+   "price": 95.31,
+   "as_of": "2026-12-23",
+   "high_52w": 299.86,
+   "low_52w": 73.52,
+   "off_high_pct": -68.2,
+   "ret_1y_pct": 4.6,
+   "ret_1m_pct": -2.5,
+   "name": "Nebius Group N.V.",
+   "forward_pe": -32.793823,
+   "trailing_pe": null,
+   "revenue_growth": 5.713,
+   "earnings_growth": null,
+   "profit_margin": 0.05685,
+   "market_cap": 27916527616,
+   "target_mean": 218.27274,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-11",
+   "small_list": true,
+   "last_report": "2026-11-12",
+   "eps_surprise_pct": 89.5,
+   "since_report_pct": -38.4,
+   "news": [
+    {
+     "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
+     "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-favor-spacex-broadcom-dollar-general-nike-nebius-coinbase-downgrade/cNdkpI5RaJc",
+     "source": "Stocktwits"
+    },
+    {
+     "title": "Nvidia's $70 Billion AI Investment Spree Faces a New Test",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-70-billion-ai-investment-211709563.html",
+     "source": "GuruFocus.com"
+    },
+    {
+     "title": "CoreWeave Soars 7% as Altimeter\u2019s Brad Gerstner Buys Back In: \u201cToo Cheap to Ignore\u201d",
+     "url": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-w6hjmffw",
+     "source": "TIKR"
+    },
+    {
+     "title": "Nebius Stock (NBIS) Is a Buy for the Billions It May Never Have to Borrow",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-nbis-buy-billions-200700083.html",
+     "source": "TipRanks"
+    }
+   ]
+  },
+  "SOFI": {
+   "price": 13.31,
+   "as_of": "2026-12-23",
+   "high_52w": 29.86,
+   "low_52w": 11.7,
+   "off_high_pct": -55.4,
+   "ret_1y_pct": -51.6,
+   "ret_1m_pct": 1.6,
+   "name": "SoFi Technologies, Inc.",
+   "forward_pe": 14.823853,
+   "trailing_pe": 24.190908,
+   "revenue_growth": 0.439,
+   "earnings_growth": 0.644,
+   "profit_margin": 0.15745,
+   "market_cap": 17267767296,
+   "target_mean": 20.37727,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-29",
+   "small_list": true,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 7.5,
+   "since_report_pct": -8.0,
+   "news": [
+    {
+     "title": "SoFi (SOFI) Stock May Look Fully Priced On Capital Returns",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-sofi-stock-may-look-141046972.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Wall Street Analysts See a 55.62% Upside in SoFi Technologies (SOFI): Can the Stock Really Move This High?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-55-135502723.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Circle Commits $300M to Variational Partnership to Expand Arc Trading",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/circle-commits-300m-variational-partnership-133800892.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "$1,000 Invested in SoFi Stock at Its 2022 Low Is Worth About $3,000, Even After This Year's Drop",
+     "url": "https://www.fool.com/investing/2026/12/23/usd1000-invested-sofi-stock-at-2022-low-worth-about-usd3000-even-after-drop/",
+     "source": "Motley Fool"
+    }
+   ]
+  },
+  "ACMR": {
+   "price": 37.18,
+   "as_of": "2026-12-23",
+   "high_52w": 127.19,
+   "low_52w": 35.72,
+   "off_high_pct": -70.8,
+   "ret_1y_pct": -7.3,
+   "ret_1m_pct": -17.7,
+   "name": "ACM Research, Inc.",
+   "forward_pe": 12.652715,
+   "trailing_pe": 23.093168,
+   "revenue_growth": 0.366,
+   "earnings_growth": -0.962,
+   "profit_margin": 0.10198,
+   "market_cap": 2603014912,
+   "target_mean": 93.1,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 6.3,
+   "since_report_pct": -16.3,
+   "news": [
+    {
+     "title": "ACM Research Suddenly Looks Attractive Amid the AI Stock Rout",
+     "url": "https://www.fool.com/investing/2026/12/23/acm-research-suddenly-looks-attractive-amid-the-ai-stock-rout/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Earnings risks and contrarian picks among mid-cap chip stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-risks-contrarian-picks-among-132732907.html",
+     "source": "Investing.com"
+    },
+    {
+     "title": "Do Options Traders Know Something About ACMR Stock We Don't?",
+     "url": "https://finance.yahoo.com/markets/options/articles/options-traders-know-something-acmr-143000388.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "3 Automation Stocks For December 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-automation-stocks-december-2026-001526266.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "AAON": {
+   "price": 88.39,
+   "as_of": "2026-12-23",
+   "high_52w": 149.96,
+   "low_52w": 53.06,
+   "off_high_pct": -41.1,
+   "ret_1y_pct": 17.2,
+   "ret_1m_pct": 10.4,
+   "name": "AAON, Inc.",
+   "forward_pe": 22.558079,
+   "trailing_pe": 36.22541,
+   "revenue_growth": 0.841,
+   "earnings_growth": 1.243,
+   "profit_margin": 0.09026,
+   "market_cap": 7288863744,
+   "target_mean": 111.25,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-01",
+   "small_list": true,
+   "last_report": "2026-11-09",
+   "eps_surprise_pct": 43.5,
+   "since_report_pct": 54.8,
+   "news": [
+    {
+     "title": "AAON (AAON) Is Back In The Spotlight, What Are Investors Watching?",
+     "url": "https://finance.yahoo.com/markets/options/articles/aaon-aaon-back-spotlight-investors-100911234.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Call Buying Could Be A Big Moment For AAON Stock (AAON)",
+     "url": "https://finance.yahoo.com/markets/options/articles/call-buying-could-big-moment-091106188.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Can AAON's BASX Boom Offset Softer Commercial HVAC Market Demand?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/aaons-basx-boom-offset-softer-154700371.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "3 Top-Ranked AI-Led Construction Stocks That Look Promising for 2027",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-top-ranked-ai-led-131100364.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "BOOT": {
+   "price": 130.38,
+   "as_of": "2026-12-23",
+   "high_52w": 207.77,
+   "low_52w": 110.53,
+   "off_high_pct": -37.2,
+   "ret_1y_pct": -31.1,
+   "ret_1m_pct": -1.6,
+   "name": "Boot Barn Holdings, Inc.",
+   "forward_pe": 13.304082,
+   "trailing_pe": 15.784504,
+   "revenue_growth": 0.151,
+   "earnings_growth": 0.263,
+   "profit_margin": 0.104499996,
+   "market_cap": 3898946560,
+   "target_mean": 180.66667,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-03",
+   "small_list": true,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 6.3,
+   "since_report_pct": 16.7,
+   "news": [
+    {
+     "title": "Deckers Outdoors Trades at Discounted Valuation: Should Investors Buy?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/deckers-outdoors-trades-discounted-valuation-142500285.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Boot Barn Fell While Profit Rose",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/boot-barn-fell-while-profit-211421168.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Boot Barn (BOOT) Up 5.9% Since Last Earnings Report: Can It Continue?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/boot-barn-boot-5-9-153021429.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Boot Barn Holdings (BOOT) Shares Fall Despite Beat-and-Raise Fiscal Q1 2027 Earnings",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/boot-barn-holdings-boot-shares-173926055.html",
+     "source": "Insider Monkey"
+    }
+   ]
+  },
+  "CAKE": {
+   "price": 93.34,
+   "as_of": "2026-12-23",
+   "high_52w": 120.78,
+   "low_52w": 48.91,
+   "off_high_pct": -22.7,
+   "ret_1y_pct": 83.5,
+   "ret_1m_pct": -15.1,
+   "name": "The Cheesecake Factory Incorpor",
+   "forward_pe": 17.873247,
+   "trailing_pe": 22.118484,
+   "revenue_growth": 0.139,
+   "earnings_growth": 0.803,
+   "profit_margin": 0.051960003,
+   "market_cap": 4653504000,
+   "target_mean": 106.93333,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-17",
+   "small_list": true,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 6.6,
+   "since_report_pct": -15.0,
+   "news": [
+    {
+     "title": "Outback, Chipotle, and Cheesecake Factory are booking millions from gift cards customers never spend",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/outback-chipotle-cheesecake-factory-booking-094100677.html",
+     "source": "Fortune"
+    },
+    {
+     "title": "Missed Cheesecake Factory's 83% Run? What Holders Had To Believe",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/missed-cheesecake-factorys-83-run-001433523.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "DRI to Post Q2 Earnings: Pricing, Traffic and Costs Take Center Stage",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dri-post-q2-earnings-pricing-144900635.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Cheesecake Factory (CAKE) Stock Trades As Expensive On Cash Flow",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cheesecake-factory-cake-stock-trades-130915917.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "WWD": {
+   "price": 376.19,
+   "as_of": "2026-12-23",
+   "high_52w": 450.07,
+   "low_52w": 285.38,
+   "off_high_pct": -16.4,
+   "ret_1y_pct": 20.3,
+   "ret_1m_pct": 7.8,
+   "name": "Woodward, Inc.",
+   "forward_pe": 29.038074,
+   "trailing_pe": 39.640675,
+   "revenue_growth": 0.166,
+   "earnings_growth": 0.227,
+   "profit_margin": 0.13312,
+   "market_cap": 21946148864,
+   "target_mean": 423.72726,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-01",
+   "small_list": true,
+   "last_report": "2026-11-18",
+   "eps_surprise_pct": 12.3,
+   "since_report_pct": 21.6,
+   "news": [
+    {
+     "title": "AXON Gains From Strength in Dedrone Platform: Will the Momentum Last?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/axon-gains-strength-dedrone-platform-140100835.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Sands Capital See a Multiyear Opportunity in Woodward (WWD)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sands-capital-see-multiyear-opportunity-163911405.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "Is TransDigm Stock Increasing Your Market Risk?",
+     "url": "https://www.trefis.com/stock/tdg/articles/634854/is-transdigm-stock-increasing-your-market-risk/2026-12-15",
+     "source": "Trefis"
+    },
+    {
+     "title": "AXON Stock Declines 28.5% in the Past Year: Exit Now or Stay Put?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/axon-stock-declines-28-5-145400195.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "ESE": {
+   "price": 227.66,
+   "as_of": "2026-12-23",
+   "high_52w": 361.96,
+   "low_52w": 194.2,
+   "off_high_pct": -37.1,
+   "ret_1y_pct": 12.9,
+   "ret_1m_pct": 2.1,
+   "name": "ESCO Technologies Inc.",
+   "forward_pe": 20.179977,
+   "trailing_pe": 40.436943,
+   "revenue_growth": 0.089,
+   "earnings_growth": -0.767,
+   "profit_margin": 0.111379996,
+   "market_cap": 7067125248,
+   "target_mean": 326.2,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-04",
+   "small_list": true,
+   "last_report": "2026-11-19",
+   "eps_surprise_pct": 2.8,
+   "since_report_pct": -0.4,
+   "news": [
+    {
+     "title": "Wall Street Analysts Believe Esco Technologies (ESE) Could Rally 45.49%: Here's is How to Trade",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-esco-135503236.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "ESCO Technologies (ESE) Stock Still Looks Cheap Following Its 164% Run",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/esco-technologies-ese-stock-still-180947423.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Are Business Services Stocks Lagging  ESCO Technologies (ESE) This Year?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/business-services-stocks-lagging-esco-194048652.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "All You Need to Know About Esco Technologies (ESE) Rating Upgrade to Strong Buy",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/know-esco-technologies-ese-rating-160003542.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "INTA": {
+   "price": 40.43,
+   "as_of": "2026-12-23",
+   "high_52w": 49.47,
+   "low_52w": 19.01,
+   "off_high_pct": -18.3,
+   "ret_1y_pct": -14.5,
+   "ret_1m_pct": -7.8,
+   "name": "Intapp, Inc.",
+   "forward_pe": 20.34736,
+   "trailing_pe": null,
+   "revenue_growth": 0.16,
+   "earnings_growth": null,
+   "profit_margin": -0.0471,
+   "market_cap": 3099015168,
+   "target_mean": 44.85714,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-02",
+   "small_list": true,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 9.4,
+   "since_report_pct": -14.3,
+   "news": [
+    {
+     "title": "Is the Options Market Predicting a Spike in Intapp Stock?",
+     "url": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-intapp-170100237.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "3 AI Stocks With Revenue Growth Up To 40% To Watch",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-061011028.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "3 AI Software Stocks Investors Are Watching For Enterprise Spending Clues",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-software-stocks-investors-081055849.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Victory Capital Holdings And 2 Insider Backed Growth Stocks To Watch",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/victory-capital-holdings-2-insider-111347393.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "DOCN": {
+   "price": 82.01,
+   "as_of": "2026-12-23",
+   "high_52w": 187.5,
+   "low_52w": 47.2,
+   "off_high_pct": -56.3,
+   "ret_1y_pct": 66.8,
+   "ret_1m_pct": 3.8,
+   "name": "DigitalOcean Holdings, Inc.",
+   "forward_pe": 41.63874,
+   "trailing_pe": 282.79312,
+   "revenue_growth": 0.399,
+   "earnings_growth": null,
+   "profit_margin": 0.031070001,
+   "market_cap": 9676918784,
+   "target_mean": 154.26666,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-23",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 41.8,
+   "since_report_pct": -8.7,
+   "news": [
+    {
+     "title": "Is It Too Early To Buy CoreWeave Stock?",
+     "url": "https://www.trefis.com/stock/crwv/articles/637999/is-it-too-early-to-buy-coreweave-stock/2026-12-23",
+     "source": "Trefis"
+    },
+    {
+     "title": "3 US AI Infrastructure Stocks Outside Nvidia That Could Gain Attention Now",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-011125219.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Why This AI Cloud Stock Is at the Top of My Watchlist for 2027 After Its 57% Crash",
+     "url": "https://www.fool.com/investing/2026/12/19/why-ai-cloud-stock-top-my-watchlist-2027-after-its-57-crash/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "DigitalOcean (DOCN) Stock May Be Overvalued On Its Sales Story",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/digitalocean-docn-stock-may-overvalued-001537426.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "BILL": {
+   "price": 61.68,
+   "as_of": "2026-12-23",
+   "high_52w": 66.58,
+   "low_52w": 31.41,
+   "off_high_pct": -7.4,
+   "ret_1y_pct": 11.7,
+   "ret_1m_pct": 0.1,
+   "name": "BILL Holdings, Inc.",
+   "forward_pe": 13.279709,
+   "trailing_pe": 118.61539,
+   "revenue_growth": 0.125,
+   "earnings_growth": null,
+   "profit_margin": 0.03071,
+   "market_cap": 5307422720,
+   "target_mean": 63.90385,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-04",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 20.7,
+   "since_report_pct": 18.9,
+   "news": [
+    {
+     "title": "Corpay dropped higher Bill bid",
+     "url": "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/",
+     "source": "Payments Dive"
+    },
+    {
+     "title": "Block's Square Expands DOUBLES Partnership Ahead of NYC Debut",
+     "url": "https://finance.yahoo.com/small-business/articles/blocks-square-expands-doubles-partnership-165800892.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "CoreWeave (CRWV) Down 22.8% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-down-22-8-153005941.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "XYZ's Square Expands Hospitality Reach to Drive Payment Volume Growth",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/xyzs-square-expands-hospitality-reach-151800374.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "FOUR": {
+   "price": 42.35,
+   "as_of": "2026-12-23",
+   "high_52w": 68.57,
+   "low_52w": 34.56,
+   "off_high_pct": -38.2,
+   "ret_1y_pct": -34.9,
+   "ret_1m_pct": 4.1,
+   "name": "Shift4 Payments, Inc.",
+   "forward_pe": 7.5208263,
+   "trailing_pe": 51.024097,
+   "revenue_growth": 0.121,
+   "earnings_growth": 1.097,
+   "profit_margin": 0.02335,
+   "market_cap": 3173875968,
+   "target_mean": 49.36364,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 9.3,
+   "since_report_pct": -5.5,
+   "news": [
+    {
+     "title": "CorpGov & Exec Edge Hosting On-Site Interviews at ICR Conference 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/corpgov-exec-edge-hosting-interviews-191731737.html",
+     "source": "Exec Edge"
+    },
+    {
+     "title": "Shift4 sees \"encouraging\" growth amid challenging backdrop, CEO Lauber says",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/shift4-sees-encouraging-growth-amid-170310943.html",
+     "source": "Investing.com"
+    },
+    {
+     "title": "Westpay shares more than double as Shift4 launches recommended cash offer",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/westpay-shares-more-double-shift4-090345646.html",
+     "source": "Investing.com"
+    },
+    {
+     "title": "Shift4 Payments (FOUR) Stock Looks Stretched As Shares Fell 49%",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/shift4-payments-four-stock-looks-001908667.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "SKYW": {
+   "price": 81.12,
+   "as_of": "2026-12-23",
+   "high_52w": 117.72,
+   "low_52w": 75.33,
+   "off_high_pct": -31.1,
+   "ret_1y_pct": -21.2,
+   "ret_1m_pct": -2.6,
+   "name": "SkyWest, Inc.",
+   "forward_pe": 7.4709344,
+   "trailing_pe": 7.8604655,
+   "revenue_growth": 0.064,
+   "earnings_growth": 0.096,
+   "profit_margin": 0.09702,
+   "market_cap": 3085330944,
+   "target_mean": 112.33333,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-28",
+   "small_list": true,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": 0.4,
+   "since_report_pct": -14.9,
+   "news": [
+    {
+     "title": "SkyWest (SKYW) Dips More Than Broader Market: What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/skywest-skyw-dips-more-broader-220005885.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "SkyWest (SKYW) Falls More Steeply Than Broader Market: What Investors Need to Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/skywest-skyw-falls-more-steeply-215005857.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Investors Heavily Search SkyWest, Inc. (SKYW): Here is What You Need to Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-skywest-inc-130003695.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "SkyWest: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/05/skywest-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    }
+   ]
+  },
+  "ANF": {
+   "price": 188.43,
+   "as_of": "2026-12-23",
+   "high_52w": 193.48,
+   "low_52w": 69.68,
+   "off_high_pct": -2.6,
+   "ret_1y_pct": 48.7,
+   "ret_1m_pct": 34.2,
+   "name": "Abercrombie & Fitch Company",
+   "forward_pe": 14.074155,
+   "trailing_pe": 14.472349,
+   "revenue_growth": 0.112,
+   "earnings_growth": 0.619,
+   "profit_margin": 0.10707,
+   "market_cap": 7861284352,
+   "target_mean": 190.36365,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-03",
+   "small_list": true,
+   "last_report": "2026-11-24",
+   "eps_surprise_pct": 21.4,
+   "since_report_pct": 34.2,
+   "news": [
+    {
+     "title": "The Zacks Analyst Blog Highlights Abercrombie & Fitch, Ralph Lauren, Wolverine, Wide and Crocs",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-abercrombie-051300627.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "4 Apparel & Footwear Stocks to Purchase for Growth in 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/4-apparel-footwear-stocks-purchase-142100017.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "4 Retail Stocks to Ride the Brand-Driven Growth Wave in 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/4-retail-stocks-ride-brand-135900554.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Abercrombie & Fitch (ANF) Just Flashed Golden Cross Signal: Do You Buy?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/abercrombie-fitch-anf-just-flashed-133501995.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "URBN": {
+   "price": 68.41,
+   "as_of": "2026-12-23",
+   "high_52w": 93.64,
+   "low_52w": 59.97,
+   "off_high_pct": -26.9,
+   "ret_1y_pct": -12.5,
+   "ret_1m_pct": -19.8,
+   "name": "Urban Outfitters, Inc.",
+   "forward_pe": 10.143772,
+   "trailing_pe": 10.271772,
+   "revenue_growth": 0.089,
+   "earnings_growth": 0.203,
+   "profit_margin": 0.08876,
+   "market_cap": 5860072448,
+   "target_mean": 86.35714,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-24",
+   "small_list": true,
+   "last_report": "2026-11-24",
+   "eps_surprise_pct": 0.4,
+   "since_report_pct": -19.8,
+   "news": [
+    {
+     "title": "Who Gets Paid When You Buy An Anthropologie Dress?",
+     "url": "https://www.trefis.com/stock/urbn/articles/631694/who-gets-paid-when-you-buy-an-anthropologie-dress/2026-12-22",
+     "source": "Trefis"
+    },
+    {
+     "title": "Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",
+     "url": "https://www.marketbeat.com/articles/rezolve-ai-is-buying-time-but-can-its-stock-shake-off-the-short-sellers/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    },
+    {
+     "title": "3 Beaten-Down Retail Stocks That Could Get a Holiday Boost",
+     "url": "https://www.marketbeat.com/articles/lesser-known-retailers-that-could-get-a-big-holiday-season-boost/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    },
+    {
+     "title": "Urban Outfitters Is Down 18%\u2014Is Wall Street Too Pessimistic?",
+     "url": "https://www.marketbeat.com/articles/urban-outfitters-is-down-18-is-wall-street-too-pessimistic/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    }
+   ]
+  },
+  "VITL": {
+   "price": 9.34,
+   "as_of": "2026-12-23",
+   "high_52w": 33.42,
+   "low_52w": 7.95,
+   "off_high_pct": -72.1,
+   "ret_1y_pct": -71.4,
+   "ret_1m_pct": 7.2,
+   "name": "Vital Farms, Inc.",
+   "forward_pe": 161.03448,
+   "trailing_pe": null,
+   "revenue_growth": -0.084,
+   "earnings_growth": null,
+   "profit_margin": -0.03034,
+   "market_cap": 401022336,
+   "target_mean": 12.11111,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": -50.0,
+   "since_report_pct": 1.7,
+   "news": [
+    {
+     "title": "Vital Farms: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/16/vital-farms-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "US egg supplier Vital Farms issues profit warning",
+     "url": "https://www.just-food.com/news/us-egg-supplier-vital-farms-issues-profit-warning/",
+     "source": "Just Food"
+    },
+    {
+     "title": "Vital Farms Inc (VITL) Q3 2026 Earnings Call Highlights: Record Market Share and Margin ...",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/vital-farms-inc-vitl-q3-090435626.html",
+     "source": "GuruFocus.com"
+    },
+    {
+     "title": "Vital Farms, Inc. Q3 2026 Earnings Call Summary",
+     "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-vital-farms-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+     "source": "Moby"
+    }
+   ]
+  },
+  "CALM": {
+   "price": 64.14,
+   "as_of": "2026-12-23",
+   "high_52w": 95.25,
+   "low_52w": 60.13,
+   "off_high_pct": -32.7,
+   "ret_1y_pct": -21.5,
+   "ret_1m_pct": -8.6,
+   "name": "Cal-Maine Foods, Inc.",
+   "forward_pe": 63.19212,
+   "trailing_pe": 52.14634,
+   "revenue_growth": -0.415,
+   "earnings_growth": null,
+   "profit_margin": 0.02322,
+   "market_cap": 2996018688,
+   "target_mean": 68.33333,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-06",
+   "small_list": true,
+   "last_report": "2026-09-30",
+   "eps_surprise_pct": -63.2,
+   "since_report_pct": -6.4,
+   "news": [
+    {
+     "title": "3 Food Stocks for 2027: One Raises Its Dividend, One Holds Steady and One Suspends It",
+     "url": "https://247wallst.com/investing/2026/12/14/3-food-stocks-for-2027-one-raises-its-dividend-one-holds-steady-and-one-suspends-it/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "Why Cal-Maine Foods Could Emerge Stronger From the Egg Supply Glut",
+     "url": "https://www.marketbeat.com/articles/why-cal-maine-foods-could-emerge-stronger-from-the-egg-supply-glut/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    },
+    {
+     "title": "3 US Stocks Built To Handle Higher Rates Better Than Most",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-built-handle-231904162.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Bunge (BG) Stock Is Down 7.9% Today Without Company News",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bunge-bg-stock-down-7-204612809.html",
+     "source": "GuruFocus.com"
+    }
+   ]
+  },
+  "PPC": {
+   "price": 29.83,
+   "as_of": "2026-12-23",
+   "high_52w": 44.84,
+   "low_52w": 25.0,
+   "off_high_pct": -33.5,
+   "ret_1y_pct": -25.2,
+   "ret_1m_pct": 5.2,
+   "name": "Pilgrim's Pride Corporation",
+   "forward_pe": 12.429166,
+   "trailing_pe": 22.261194,
+   "revenue_growth": -0.022,
+   "earnings_growth": -0.66,
+   "profit_margin": 0.01748,
+   "market_cap": 7102881280,
+   "target_mean": 32.91429,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-10",
+   "small_list": true,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": -9.7,
+   "since_report_pct": 10.1,
+   "news": [
+    {
+     "title": "Pilgrim's Pride (PPC) Stock Sinks As Market Gains: What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/pilgrims-pride-ppc-stock-sinks-215002912.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Market Chatter: Pilgrim's Pride Faces House Investigation Over $5 Million Trump Donation",
+     "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-pilgrim-apos-pride-160019949.html",
+     "source": "MT Newswires"
+    },
+    {
+     "title": "Pilgrim's Pride (PPC) Stock Could Be 12% Pricey On Dividend Value",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/pilgrims-pride-ppc-stock-could-231523557.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Pilgrim's Pride Corporation (PPC) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/pilgrims-pride-corporation-ppc-trending-130003281.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "MCRI": {
+   "price": 103.7,
+   "as_of": "2026-12-23",
+   "high_52w": 135.21,
+   "low_52w": 87.38,
+   "off_high_pct": -23.3,
+   "ret_1y_pct": 7.2,
+   "ret_1m_pct": -2.1,
+   "name": "Monarch Casino & Resort, Inc.",
+   "forward_pe": 14.772079,
+   "trailing_pe": 16.43423,
+   "revenue_growth": 0.024,
+   "earnings_growth": 0.041,
+   "profit_margin": 0.2035,
+   "market_cap": 1828851456,
+   "target_mean": 125.33333,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-03",
+   "small_list": true,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 1.3,
+   "since_report_pct": -10.5,
+   "news": [
+    {
+     "title": "Fastenal And 2 Top Low Volatility Stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fastenal-2-top-low-volatility-190821782.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Is Monarch Casino & Resort (MCRI) Trading At A Discount To Fair Value?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/monarch-casino-resort-mcri-trading-141159826.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Monarch Casino: Q3 Earnings Snapshot",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/monarch-casino-q3-earnings-snapshot-183425851.html",
+     "source": "Associated Press"
+    },
+    {
+     "title": "Monarch (NASDAQ:MCRI) misses Q3 2026 sales expectations",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/monarch-nasdaq-mcri-misses-q3-214917569.html",
+     "source": "StockStory"
+    }
+   ]
+  },
+  "LOPE": {
+   "price": 111.78,
+   "as_of": "2026-12-23",
+   "high_52w": 182.16,
+   "low_52w": 104.43,
+   "off_high_pct": -38.6,
+   "ret_1y_pct": -33.5,
+   "ret_1m_pct": 1.4,
+   "name": "Grand Canyon Education, Inc.",
+   "forward_pe": 10.128055,
+   "trailing_pe": 11.79114,
+   "revenue_growth": 0.024,
+   "earnings_growth": 1.879,
+   "profit_margin": 0.21854,
+   "market_cap": 2851565568,
+   "target_mean": 184.33333,
+   "recommendation": "none",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-17",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 0.4,
+   "since_report_pct": -24.8,
+   "news": [
+    {
+     "title": "TJX Companies And 2 Other Quality Stocks To Own",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tjx-companies-2-other-quality-130807069.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Phoenix Education Partners Falls 11% Without Company News on Monday",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/phoenix-education-partners-falls-11-170345686.html",
+     "source": "GuruFocus.com"
+    },
+    {
+     "title": "Grand Canyon Education: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/16/grand-canyon-education-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "3 Hidden Gem Stocks With Up To 18% ROE",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-hidden-gem-stocks-18-101216259.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "QTWO": {
+   "price": 60.35,
+   "as_of": "2026-12-23",
+   "high_52w": 76.37,
+   "low_52w": 40.79,
+   "off_high_pct": -21.0,
+   "ret_1y_pct": -18.8,
+   "ret_1m_pct": -9.3,
+   "name": "Q2 Holdings, Inc.",
+   "forward_pe": 17.663965,
+   "trailing_pe": 35.710056,
+   "revenue_growth": 0.119,
+   "earnings_growth": 1.286,
+   "profit_margin": 0.12658,
+   "market_cap": 3728516096,
+   "target_mean": 80.71429,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-10",
+   "small_list": true,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 5.3,
+   "since_report_pct": -11.4,
+   "news": [
+    {
+     "title": "Q2 Holdings (QTWO) Could Be 27% Undervalued On Resolution Insights Launch",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/q2-holdings-qtwo-could-27-012228985.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Q2 Holdings (QTWO) Embeds Anthropic\u2019s Claude Code to Accelerate Digital Banking Integrations",
+     "url": "https://finance.yahoo.com/technology/articles/q2-holdings-qtwo-embeds-anthropic-160237816.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "What Will Decide Nike Stock Over The Next Six Months?",
+     "url": "https://www.trefis.com/stock/nke/articles/628293/what-will-decide-nike-stock-over-the-next-six-months/2026-11-24",
+     "source": "Trefis"
+    },
+    {
+     "title": "What Does Amazon's Falling Multiple Really Say?",
+     "url": "https://www.trefis.com/stock/amzn/articles/626274/what-does-amazons-falling-multiple-really-say/2026-11-18",
+     "source": "Trefis"
+    }
+   ]
+  },
+  "NTRA": {
+   "price": 313.49,
+   "as_of": "2026-12-23",
+   "high_52w": 437.41,
+   "low_52w": 181.0,
+   "off_high_pct": -28.3,
+   "ret_1y_pct": 33.1,
+   "ret_1m_pct": 7.2,
+   "name": "Natera, Inc.",
+   "forward_pe": -659.52075,
+   "trailing_pe": null,
+   "revenue_growth": 0.341,
+   "earnings_growth": null,
+   "profit_margin": -0.05662,
+   "market_cap": 45457469440,
+   "target_mean": 397.56522,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": -49.2,
+   "since_report_pct": -19.8,
+   "news": [
+    {
+     "title": "Vanguard VBK Vs S&P 500: What $1 Million Became",
+     "url": "https://www.trefis.com/stock/vbk/articles/638113/vanguard-vbk-vs-s-p-500-what-1-million-became/2026-12-23",
+     "source": "Trefis"
+    },
+    {
+     "title": "Should You Retain Natera Stock in Your Portfolio Now?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/retain-natera-stock-portfolio-now-124400728.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Healthcare Will Be \u201cCompletely Upended by AI,\u201d Says Tempus AI\u2019s CEO. It\u2019s Up 15% in 2026: Time to Buy?",
+     "url": "https://www.tikr.com/blog/healthcare-will-be-completely-upended-by-ai-says-tempus-ais-ceo-its-up-11-in-2026-time-to-buy?ref=yahoofinance&tlnk=yf-261221-9prfcggm",
+     "source": "TIKR"
+    },
+    {
+     "title": "Cathie Wood Just Sold $6 Million of CareDx",
+     "url": "https://www.tikr.com/blog/cathie-wood-just-sold-6-million-of-caredx?ref=yahoofinance&tlnk=yf-261217-mgjpw6f5",
+     "source": "TIKR"
+    }
+   ]
+  },
+  "GKOS": {
+   "price": 279.45,
+   "as_of": "2026-12-23",
+   "high_52w": 279.67,
+   "low_52w": 93.96,
+   "off_high_pct": -0.1,
+   "ret_1y_pct": 139.6,
+   "ret_1m_pct": 12.0,
+   "name": "Glaukos Corporation",
+   "forward_pe": 198.29276,
+   "trailing_pe": null,
+   "revenue_growth": 0.58,
+   "earnings_growth": null,
+   "profit_margin": -0.24597,
+   "market_cap": 16542566400,
+   "target_mean": 282.23077,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-16",
+   "small_list": true,
+   "last_report": "2026-10-28",
+   "eps_surprise_pct": 618.7,
+   "since_report_pct": 54.2,
+   "news": [
+    {
+     "title": "Baxter Stock Climbs 37.5% Year to Date: What's Driving the Rally?",
+     "url": "https://finance.yahoo.com/healthcare/articles/baxter-stock-climbs-37-5-141600633.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "BD Deepens WuXi Biologics Partnership to Advance Drug Delivery",
+     "url": "https://finance.yahoo.com/healthcare/articles/bd-deepens-wuxi-biologics-partnership-141300940.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "GEHC Secures FDA Clearance for New Carestation 850 Anesthesia System",
+     "url": "https://finance.yahoo.com/healthcare/articles/gehc-secures-fda-clearance-carestation-154700120.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "HIMS Expands Weight Loss Platform With Novo's Latest Drug Glemway",
+     "url": "https://finance.yahoo.com/healthcare/articles/hims-expands-weight-loss-platform-162100385.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "INSM": {
+   "price": 169.85,
+   "as_of": "2026-12-23",
+   "high_52w": 186.19,
+   "low_52w": 90.39,
+   "off_high_pct": -8.8,
+   "ret_1y_pct": -4.3,
+   "ret_1m_pct": 13.9,
+   "name": "Insmed Incorporated",
+   "forward_pe": 251.20538,
+   "trailing_pe": null,
+   "revenue_growth": 2.684,
+   "earnings_growth": null,
+   "profit_margin": -0.3985,
+   "market_cap": 37324664832,
+   "target_mean": 177.11111,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-18",
+   "small_list": true,
+   "last_report": "2026-10-29",
+   "eps_surprise_pct": -23.7,
+   "since_report_pct": 75.1,
+   "news": [
+    {
+     "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
+     "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?siteid=yhoof2&yptr=yahoo",
+     "source": "The Wall Street Journal"
+    },
+    {
+     "title": "Is Insmed Stock Increasing Your Market Risk?",
+     "url": "https://www.trefis.com/stock/insm/articles/634518/is-insmed-stock-increasing-your-market-risk/2026-12-14",
+     "source": "Trefis"
+    },
+    {
+     "title": "Sanofi Bets on Insmed and R&D Reset to Drive Growth Beyond Dupixent",
+     "url": "https://www.marketbeat.com/instant-alerts/event-sanofi-bets-on-insmed-and-rd-reset-to-drive-growth-beyond-dupixent-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "source": "MarketBeat"
+    },
+    {
+     "title": "Is Insmed (INSM) Fully Priced With A $175 Cash Offer?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/insmed-insm-fully-priced-175-001848486.html",
+     "source": "Simply Wall St."
+    }
+   ]
+  },
+  "RVMD": {
+   "price": 183.29,
+   "as_of": "2026-12-23",
+   "high_52w": 224.31,
+   "low_52w": 76.28,
+   "off_high_pct": -18.3,
+   "ret_1y_pct": 125.8,
+   "ret_1m_pct": 9.0,
+   "name": "Revolution Medicines, Inc.",
+   "forward_pe": -58.149086,
+   "trailing_pe": null,
+   "revenue_growth": null,
+   "earnings_growth": null,
+   "profit_margin": 0.0,
+   "market_cap": 39644217344,
+   "target_mean": 270.89,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-24",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 20.2,
+   "since_report_pct": -5.6,
+   "news": [
+    {
+     "title": "Revolution Medicines (RVMD) Stock Looks Overvalued Following Its 6x Five Year Run",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/revolution-medicines-rvmd-stock-looks-061107148.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Vanguard VBK Vs S&P 500: What $1 Million Became",
+     "url": "https://www.trefis.com/stock/vbk/articles/638113/vanguard-vbk-vs-s-p-500-what-1-million-became/2026-12-23",
+     "source": "Trefis"
+    },
+    {
+     "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
+     "url": "https://www.fool.com/investing/2026/12/21/meet-the-3-healthcare-stocks-crushing-the-magnificent-seven-in-2026/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Tech Billionaire Marc Andreessen\u2019s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
+     "url": "https://247wallst.com/investing/2026/12/19/tech-billionaire-marc-andreessens-firm-has-92-of-its-19-89-billion-stock-portfolio-in-just-one-stock/",
+     "source": "24/7 Wall St."
+    }
+   ]
+  },
+  "PTGX": {
+   "price": 149.18,
+   "as_of": "2026-12-23",
+   "high_52w": 160.81,
+   "low_52w": 77.0,
+   "off_high_pct": -7.2,
+   "ret_1y_pct": 67.9,
+   "ret_1m_pct": 19.0,
+   "name": "Protagonist Therapeutics, Inc.",
+   "forward_pe": 428.60422,
+   "trailing_pe": 31.53911,
+   "revenue_growth": 57.236,
+   "earnings_growth": null,
+   "profit_margin": 0.62039,
+   "market_cap": 9736994816,
+   "target_mean": 183.35715,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 15.4,
+   "since_report_pct": 4.1,
+   "news": [
+    {
+     "title": "J&J Stock Falls 3% in a Week: Buy the Dip or Stay Cautious?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/j-j-stock-falls-3-140200416.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Protagonist Therapeutics (PTGX) Stock May Look Fully Priced On Earnings Hope",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/protagonist-therapeutics-ptgx-stock-may-061900057.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "J&J's Icotyde Meets Phase II Goal in Crohn's Disease Study",
+     "url": "https://finance.yahoo.com/healthcare/articles/j-js-icotyde-meets-phase-144700834.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Inlexzo, Icotyde and Imaavy: J&J's Next Major Growth Drivers?",
+     "url": "https://finance.yahoo.com/healthcare/articles/inlexzo-icotyde-imaavy-j-js-122700410.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "MDGL": {
+   "price": 456.39,
+   "as_of": "2026-12-23",
+   "high_52w": 615.0,
+   "low_52w": 353.54,
+   "off_high_pct": -25.8,
+   "ret_1y_pct": -24.3,
+   "ret_1m_pct": 14.4,
+   "name": "Madrigal Pharmaceuticals, Inc.",
+   "forward_pe": 55.566986,
+   "trailing_pe": null,
+   "revenue_growth": 0.501,
+   "earnings_growth": null,
+   "profit_margin": -0.10887,
+   "market_cap": 10601739264,
+   "target_mean": 693.0,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-18",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 268.3,
+   "since_report_pct": 5.9,
+   "news": [
+    {
+     "title": "Madrigal Reports Encouraging 2-Year Results for Liver Disease Drug Rezdiffra",
+     "url": "https://finance.yahoo.com/healthcare/articles/madrigal-reports-encouraging-2-results-182947960.html",
+     "source": "MT Newswires"
+    },
+    {
+     "title": "Madrigal Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/09/madrigal-pharmaceuticals-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Inventiva Sinks 85% on Delayed MASH Trial Results: Biopsy Reads \u201cCannot Be Reliably Interpreted\u201d",
+     "url": "https://www.tikr.com/blog/inventiva-sinks-85-on-delayed-mash-trial-results-biopsy-reads-cannot-be-reliably-interpreted?ref=yahoofinance&tlnk=yf-261209-fxwx7wjh",
+     "source": "TIKR"
+    },
+    {
+     "title": "Madrigal Soars 9% as Rival Inventiva\u2019s MASH Trial Reads \u201cCannot Be Reliably Interpreted\u201d",
+     "url": "https://www.tikr.com/blog/madrigal-soars-9-as-rival-inventivas-mash-trial-reads-cannot-be-reliably-interpreted?ref=yahoofinance&tlnk=yf-261209-5qf5qjx6",
+     "source": "TIKR"
+    }
+   ]
+  },
+  "VRNS": {
+   "price": 49.74,
+   "as_of": "2026-12-23",
+   "high_52w": 50.31,
+   "low_52w": 19.7,
+   "off_high_pct": -1.1,
+   "ret_1y_pct": 48.7,
+   "ret_1m_pct": 0.7,
+   "name": "Varonis Systems, Inc.",
+   "forward_pe": 116.2557,
+   "trailing_pe": null,
+   "revenue_growth": 0.173,
+   "earnings_growth": null,
+   "profit_margin": -0.21381001,
+   "market_cap": 5734950912,
+   "target_mean": 50.13889,
+   "recommendation": "hold",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-09",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 247.6,
+   "since_report_pct": 2.0,
+   "news": [
+    {
+     "title": "3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-compliance-stocks-071411676.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Agentic AI Adoption: AvePoint CRO Taylor Davenport and Chief Strategy & Customer Officer Ali Rohani, Live at NYSE",
+     "url": "https://finance.yahoo.com/technology/ai/articles/agentic-ai-adoption-avepoint-cro-173403846.html",
+     "source": "Exec Edge"
+    },
+    {
+     "title": "Varonis Shareholder Urges Board to Seek Higher Price for Proofpoint Deal",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/varonis-shareholder-urges-board-seek-124556536.html",
+     "source": "MT Newswires"
+    },
+    {
+     "title": "Why Is Qualys (QLYS) Up 43.5% Since Last Earnings Report?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-qualys-qlys-43-5-153012627.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "CVLT": {
+   "price": 182.06,
+   "as_of": "2026-12-23",
+   "high_52w": 184.37,
+   "low_52w": 71.75,
+   "off_high_pct": -1.3,
+   "ret_1y_pct": 43.2,
+   "ret_1m_pct": 20.0,
+   "name": "Commvault Systems, Inc.",
+   "forward_pe": 28.835796,
+   "trailing_pe": 94.331604,
+   "revenue_growth": 0.131,
+   "earnings_growth": 1.091,
+   "profit_margin": 0.06604,
+   "market_cap": 7448546304,
+   "target_mean": 190.06529,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-26",
+   "small_list": true,
+   "last_report": "2026-10-27",
+   "eps_surprise_pct": 11.5,
+   "since_report_pct": 8.5,
+   "news": [
+    {
+     "title": "Is Buying Commvault Stock Near A High A Mistake?",
+     "url": "https://www.trefis.com/stock/cvlt/articles/638019/is-buying-commvault-stock-near-a-high-a-mistake/2026-12-23",
+     "source": "Trefis"
+    },
+    {
+     "title": "European Central Bank Endorses Cash for Emergencies; Integrated Quantum Technologies (CSE:VEIL) Files SIFER Patent for Data Security",
+     "url": "https://canadianmarkets.news/european-central-bank-endorses-cash-for-emergencies-integrated-quantum-technologies-cseveil-files-sifer-patent-for-data-security/",
+     "source": "CanadianMarkets.news"
+    },
+    {
+     "title": "What Would Slower Growth Do To Rubrik Stock?",
+     "url": "https://www.trefis.com/stock/rbrk/articles/637154/what-would-slower-growth-do-to-rubrik-stock/2026-12-21",
+     "source": "Trefis"
+    },
+    {
+     "title": "What Sent Rubrik Stock Higher On Friday?",
+     "url": "https://www.trefis.com/stock/rbrk/articles/637129/what-sent-rubrik-stock-higher-on-friday/2026-12-21",
+     "source": "Trefis"
+    }
+   ]
+  },
+  "DT": {
+   "price": 52.39,
+   "as_of": "2026-12-23",
+   "high_52w": 66.3,
+   "low_52w": 31.64,
+   "off_high_pct": -21.0,
+   "ret_1y_pct": 19.7,
+   "ret_1m_pct": 13.4,
+   "name": "Dynatrace, Inc.",
+   "forward_pe": 24.428913,
+   "trailing_pe": 97.01852,
+   "revenue_growth": 0.174,
+   "earnings_growth": 0.212,
+   "profit_margin": 0.074200004,
+   "market_cap": 15033003008,
+   "target_mean": 61.37143,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-08",
+   "small_list": true,
+   "last_report": "2026-11-03",
+   "eps_surprise_pct": 9.9,
+   "since_report_pct": -5.0,
+   "news": [
+    {
+     "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
+     "url": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "Datadog Just Gained 25% in a Month: Take Profits, or Buy More?",
+     "url": "https://www.tikr.com/blog/datadog-just-gained-25-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-5qff5h96",
+     "source": "TIKR"
+    },
+    {
+     "title": "Dynatrace: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/18/dynatrace-3-key-takeaways-for-long-term-investors/",
+     "source": "Motley Fool"
+    },
+    {
+     "title": "Should This Number Worry Datadog Stock Holders?",
+     "url": "https://www.trefis.com/stock/ddog/articles/636853/should-this-number-worry-datadog-stock-holders/2026-12-18",
+     "source": "Trefis"
+    }
+   ]
+  },
+  "ZETA": {
+   "price": 36.8,
+   "as_of": "2026-12-23",
+   "high_52w": 39.34,
+   "low_52w": 14.36,
+   "off_high_pct": -6.5,
+   "ret_1y_pct": 92.6,
+   "ret_1m_pct": 13.5,
+   "name": "Zeta Global Holdings Corp.",
+   "forward_pe": 26.489302,
+   "trailing_pe": 230.0,
+   "revenue_growth": 0.461,
+   "earnings_growth": null,
+   "profit_margin": 0.023020001,
+   "market_cap": 9676394496,
+   "target_mean": 43.28571,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-23",
+   "small_list": true,
+   "last_report": "2026-11-09",
+   "eps_surprise_pct": 39.2,
+   "since_report_pct": 18.6,
+   "news": [
+    {
+     "title": "SYMBOTIC INC (SYM) Down 9% Since Last Earnings Report: Can It Rebound?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/symbotic-inc-sym-down-9-153003167.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Zeta Global Holdings (ZETA) Stock Still Looks Undervalued Despite A 374% Run",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zeta-global-holdings-zeta-stock-021012161.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
+     "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-pltr-could-reach-213600324.html",
+     "source": "TipRanks"
+    },
+    {
+     "title": "Zeta Global Stock Surges 91% in Six Months: Is it Still a Buy?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zeta-global-stock-surges-91-172900161.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "APPF": {
+   "price": 202.21,
+   "as_of": "2026-12-23",
+   "high_52w": 241.49,
+   "low_52w": 142.56,
+   "off_high_pct": -16.3,
+   "ret_1y_pct": -14.5,
+   "ret_1m_pct": -1.8,
+   "name": "AppFolio, Inc.",
+   "forward_pe": 24.315601,
+   "trailing_pe": 41.521564,
+   "revenue_growth": 0.186,
+   "earnings_growth": 0.387,
+   "profit_margin": 0.15623,
+   "market_cap": 7169512448,
+   "target_mean": 245.91125,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-01-28",
+   "small_list": true,
+   "last_report": "2026-10-22",
+   "eps_surprise_pct": 1.7,
+   "since_report_pct": -6.9,
+   "news": [
+    {
+     "title": "Affirm Holdings (AFRM) Moves 7.4% Higher: Will This Strength Last?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/affirm-holdings-afrm-moves-7-133100939.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "AppFolio (APPF) Stock Slides as Market Rises: Facts to Know Before You Trade",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/appfolio-appf-stock-slides-market-220002902.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Higher-Priced AI Tiers and Raised Outlook Fueled AppFolio (APPF) in Q3",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/higher-priced-ai-tiers-raised-162102744.html",
+     "source": "Insider Monkey"
+    },
+    {
+     "title": "Brokers Suggest Investing in AppFolio (APPF): Read This Before Placing a Bet",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-appfolio-appf-133004272.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "SN": {
+   "price": 244.66,
+   "as_of": "2026-12-23",
+   "high_52w": 269.33,
+   "low_52w": 96.86,
+   "off_high_pct": -9.2,
+   "ret_1y_pct": 116.7,
+   "ret_1m_pct": 8.6,
+   "name": "SharkNinja, Inc.",
+   "forward_pe": 30.972404,
+   "trailing_pe": 41.050335,
+   "revenue_growth": 0.212,
+   "earnings_growth": 0.797,
+   "profit_margin": 0.11643,
+   "market_cap": 34475409408,
+   "target_mean": 261.225,
+   "recommendation": "strong_buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-10",
+   "small_list": true,
+   "last_report": "2026-11-04",
+   "eps_surprise_pct": 23.3,
+   "since_report_pct": 16.2,
+   "news": [
+    {
+     "title": "SharkNinja (SN) Could Be 5% Below Fair Value As Index Exit Raises Questions",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-sn-could-5-below-071249810.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "FDA Face Mask Safety Review Might Change The Case For Investing In SharkNinja (SN)",
+     "url": "https://finance.yahoo.com/healthcare/articles/fda-face-mask-safety-review-042149230.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "SharkNinja (SN) Stock Looks Fully Priced As FDA Mask Probe Unfolds",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-sn-stock-looks-fully-031322215.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "Why Did SharkNinja Stock Fall?",
+     "url": "https://www.trefis.com/stock/sn/articles/638073/why-did-sharkninja-stock-fall/2026-12-23",
+     "source": "Trefis"
+    }
+   ]
+  },
+  "SHAK": {
+   "price": 66.07,
+   "as_of": "2026-12-23",
+   "high_52w": 107.46,
+   "low_52w": 51.6,
+   "off_high_pct": -38.5,
+   "ret_1y_pct": -22.4,
+   "ret_1m_pct": -9.7,
+   "name": "Shake Shack, Inc.",
+   "forward_pe": 45.814495,
+   "trailing_pe": 63.528847,
+   "revenue_growth": 0.152,
+   "earnings_growth": 0.3,
+   "profit_margin": 0.02718,
+   "market_cap": 2830897408,
+   "target_mean": 82.84,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-02-25",
+   "small_list": true,
+   "last_report": "2026-11-05",
+   "eps_surprise_pct": 16.7,
+   "since_report_pct": -9.3,
+   "news": [
+    {
+     "title": "Shake Shack to Debut in Indonesia Next Year",
+     "url": "https://www.qsrmagazine.com/growth/shake-shack-to-debut-in-indonesia-next-year/",
+     "source": "QSR"
+    },
+    {
+     "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls",
+     "url": "https://finance.yahoo.com/news/amd-under-armour-downgraded-wall-133533194.html",
+     "source": "The Fly"
+    },
+    {
+     "title": "Shake Shack (SHAK) Stock Still Looks Undervalued On Future Cash Flow",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/shake-shack-shak-stock-still-020746580.html",
+     "source": "Simply Wall St."
+    },
+    {
+     "title": "SG Stock Soars 105% in a Year: Can Its Low Valuation Fuel More Gains?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sg-stock-soars-105-low-174100076.html",
+     "source": "Zacks"
+    }
+   ]
+  },
+  "RGTI": {
+   "price": 10.66,
+   "as_of": "2026-12-23",
+   "high_52w": 28.06,
+   "low_52w": 6.87,
+   "off_high_pct": -62.0,
+   "ret_1y_pct": -56.5,
+   "ret_1m_pct": 31.7,
+   "name": "Rigetti Computing, Inc.",
+   "forward_pe": -48.6758,
+   "trailing_pe": null,
+   "revenue_growth": -0.275,
+   "earnings_growth": null,
+   "profit_margin": 0.0,
+   "market_cap": 3654066688,
+   "target_mean": 18.45231,
+   "recommendation": "buy",
+   "quote_type": "EQUITY",
+   "next_earnings": "2027-03-04",
+   "small_list": true,
+   "last_report": "2026-11-10",
+   "eps_surprise_pct": -17.1,
+   "since_report_pct": -17.9,
+   "news": [
+    {
+     "title": "IonQ Is Down 32% This Year and Sliding 6% Today as Quantum Stocks Sell Off. What Will It Take to Get IONQ Stock Back to $40?",
+     "url": "https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "Rigetti vs. D-Wave: Which Quantum Computing Stock Is the Better Buy?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-vs-d-wave-quantum-153900573.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Rigetti Computing, Inc. (RGTI) Is a Trending Stock: Facts to Know Before Betting on It",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-inc-rgti-trending-130004425.html",
+     "source": "Zacks"
+    },
+    {
+     "title": "Why IonQ, Rigetti and D-Wave Stocks Plunged Tuesday",
+     "url": "https://finance.yahoo.com/technology/articles/why-ionq-rigetti-d-wave-111756383.html",
+     "source": "GuruFocus.com"
     }
    ]
   }
