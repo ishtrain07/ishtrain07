@@ -839,7 +839,13 @@ TAB_CSS = """
 .idea{display:flex;flex-direction:column;gap:8px}.idea h3{margin:0;font-size:17px;display:flex;align-items:center;gap:10px}
 .idea .meta{display:flex;gap:6px;flex-wrap:wrap}.idea .trig{margin-top:auto;font-size:13px;padding:8px 10px;border-radius:10px;background:var(--chip)}
 .idea .trig b{color:var(--acc)}
-.th-dip{background:var(--warn-bg);color:var(--warn)}.th-div{background:var(--buy-bg);color:var(--buy)}
+.th-dip{background:var(--warn-bg);color:var(--warn)}.th-top{background:var(--acc);color:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.facts div{border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+.facts span{display:block;font-size:10px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}.facts b{font-size:13px}
+.moves{display:grid;gap:10px}.move{display:flex;gap:12px;align-items:flex-start}
+.mv{flex:none;width:52px;text-align:center;font-size:11px;font-weight:700;padding:4px 0;border-radius:8px;text-transform:uppercase;letter-spacing:.04em}
+.mv-sell{background:var(--sell-bg);color:var(--sell)}.mv-buy{background:var(--buy-bg);color:var(--buy)}.mv-keep{background:var(--acc-bg);color:var(--acc)}.mv-hold{background:var(--warn-bg);color:var(--warn)}
+.parts{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:20px}.th-div{background:var(--buy-bg);color:var(--buy)}
 .timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}
 .timeline li{position:relative;padding:6px 0 10px 12px}.timeline li::before{content:"";position:absolute;left:-25px;top:11px;width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--acc-bg)}
 .timeline b{display:inline-block;min-width:90px}
@@ -878,7 +884,13 @@ def _plan_tab(r, plan):
     status = f'<span class="status">{e(plan["status"])}</span>' if plan.get("status") else ""
     out.append(f'<h2 id="plan-overview">{e(plan.get("title", "2027 plan"))}</h2><div class="card">{status}'
                f'<div style="font-size:17px;margin-bottom:14px">{e(plan.get("summary"))}</div>'
-               f'<div class="p-hero">{_donut(parts, "2027 target mix")}<div class="parts">{rows}</div></div></div>')
+               + (f'<div class="l kpi" style="margin-bottom:8px"><span class="l">{e(plan["mix_label"])}</span></div>' if plan.get("mix_label") else "")
+               + f'<div class="p-hero">{_donut(parts, "2027 target mix")}<div class="parts">{rows}</div></div>'
+               + (f'<div class="note" style="margin-top:12px">{e(plan["mix_note"])}</div>' if plan.get("mix_note") else "") + '</div>')
+    if plan.get("moves"):
+        mv = "".join(f'<div class="move"><span class="mv mv-{e(m["action"]).lower()}">{e(m["action"])}</span><div><b>{e(m["what"])}</b>'
+                     f'<div class="note">{e(m.get("why"))}</div></div></div>' for m in plan["moves"])
+        out.append('<h2 id="plan-moves">Year-end moves (proposed)</h2><div class="card moves">' + mv + "</div>")
     if plan.get("why"):
         out.append('<div class="card lesson" style="margin-top:12px"><b>Why this shape</b><ul class="why">'
                    + "".join(f"<li>{e(x)}</li>" for x in plan["why"]) + "</ul></div>")
@@ -894,12 +906,16 @@ def _plan_tab(r, plan):
     if plan.get("ideas"):
         cards = []
         for i in plan["ideas"]:
-            th = "th-dip" if "dip" in (i.get("theme") or "").lower() else "th-div"
+            t = (i.get("theme") or "").lower()
+            th = "th-top" if "top" in t else "th-dip" if "dip" in t else "th-div"
             cards.append(f'<div class="card idea"><h3><span class="tk">{e(i["ticker"])}</span>{e(i["name"])}</h3>'
                          f'<div class="meta"><span class="tag">{e(i.get("sector"))}</span><span class="tag {th}">{e(i.get("theme"))}</span></div>'
-                         f'<div>{e(i.get("thesis"))}</div><div class="trig"><b>Would become a buy if:</b> {e(i.get("trigger"))}</div></div>')
+                         + (f'<div class="facts"><div><span>Price</span><b>{e(i["price"])}</b></div><div><span>From high</span><b>{e(i.get("off_high"))}</b></div>'
+                            f'<div><span>Earnings</span><b>{e(i.get("earnings"))}</b></div></div>' if i.get("price") else "")
+                         + f'<div>{e(i.get("thesis"))}</div><div class="trig"><b>Would become a buy if:</b> {e(i.get("trigger"))}</div></div>')
         out.append('<h2 id="plan-ideas">Shortlist: ideas to research</h2><p class="note">Ideas, not orders. Each one still has to pass '
-                   'the rules on the day it is bought.</p><div class="ideas">' + "".join(cards) + "</div>")
+                   f'the rules on the day it is bought. {e(plan.get("ideas_note"))}</p><div class="ideas">' + "".join(cards) + "</div>"
+                   + (f'<p class="note">{e(plan["watch_only"])}</p>' if plan.get("watch_only") else ""))
     eng = []
     if r.get("idea"):
         x = r["idea"]

@@ -1,42 +1,64 @@
 {
   "title": "2027 plan and ideas",
   "updated": "2026-12-24",
-  "status": "Draft: being revised to keep Nvidia and Alphabet",
-  "summary": "Run the account in three parts: an S&P 500 base, a few long-term conviction holdings and picks, and a small, rule-bound quick-trade pot. New money tops up the base first.",
+  "status": "Proposal: nothing below is done or logged yet",
+  "summary": "Keep the conviction holdings, including all 4 Nvidia shares. Sell what the engine says to sell, build an S&P 500 base, and keep a small quick-trade pot with strict rules. New money goes into the base first, until it reaches 40%.",
+  "mix_label": "Target mix right after the year-end moves (prices as of the Dec 23 close)",
+  "parts": [
+    {"name": "S&P 500 base", "pct": 24, "color": "#6366f1", "detail": "VOO in USD, or VFV / ZSP with Canadian dollars, so there is no currency fee. It grows toward 40% as new money comes in."},
+    {"name": "Nvidia", "pct": 23, "color": "#16a34a", "detail": "Conviction holding: all 4 shares are kept. Reviewed after earnings on Feb 24."},
+    {"name": "AMD", "pct": 14, "color": "#0d9488", "detail": "Quality-dip holding. Earnings on Feb 2."},
+    {"name": "SpaceX", "pct": 13, "color": "#0ea5e9", "detail": "Own pick. Earnings around Feb 9."},
+    {"name": "Quick-trade pot", "pct": 10, "color": "#d97706", "detail": "Held as cash until a trade meets the rules. At most 2 trades open."},
+    {"name": "Micron", "pct": 10, "color": "#8b5cf6", "detail": "Own pick. Earnings on Mar 24."},
+    {"name": "Anthropic", "pct": 6, "color": "#ec4899", "detail": "Own pick. Half is taken off before the Jan 5 lock-up release."}
+  ],
+  "mix_note": "AI and chips (Nvidia, AMD, Micron, Anthropic) come to 53%, down from about 78%. Single stocks come to 66%.",
+  "moves": [
+    {"action": "Sell", "what": "Snowflake (all) and CrowdStrike (all 5 CDRs)", "why": "Engine sell signals. Frees about $463."},
+    {"action": "Sell", "what": "1 of the 2 Anthropic shares", "why": "Before the Jan 5 lock-up release. Frees about $153."},
+    {"action": "Keep", "what": "Nvidia (all 4 shares), AMD, Micron, SpaceX", "why": "Conviction and recent buys."},
+    {"action": "Buy", "what": "About $590 of the S&P 500", "why": "Starts the base."},
+    {"action": "Hold", "what": "About $240 as the quick-trade pot", "why": "Cash until a trade meets the rules."}
+  ],
   "why": [
     "None of the stock-picking rules we tested beat simply owning the S&P 500 once trading costs were counted, so the base does the heavy lifting.",
-    "Today most of the account sits in AI and chip stocks. The plan spreads risk without selling the conviction holdings.",
-    "Every idea below is a candidate to research, not an order. Nothing is bought until it meets the rules on the day."
-  ],
-  "parts": [
-    {"name": "S&P 500 base", "pct": 40, "color": "#6366f1", "detail": "VOO in USD, or VFV / ZSP with Canadian dollars, so there is no currency fee. Rebalanced each quarter."},
-    {"name": "Conviction holdings and long-term picks", "pct": 45, "color": "#0f7b4a", "detail": "Nvidia and Alphabet are kept whatever happens. Other picks are capped at about 10% each, held 6 to 12 months, and bought with the earnings date in view."},
-    {"name": "Quick-trade pot", "pct": 15, "color": "#d97706", "detail": "At most 2 trades open at once. Entry, exit and loss rules are set before every buy."}
+    "The plan cuts the AI and chip share without selling the conviction holdings.",
+    "The next picks deliberately come from outside AI and chips."
   ],
   "keep": [
-    {"ticker": "NVDA", "name": "Nvidia", "note": "Conviction holding: not for sale in 2027. Engine sell signals are shown for information only."},
-    {"ticker": "GOOG", "name": "Alphabet", "note": "Conviction holding: not for sale in 2027."}
+    {"ticker": "NVDA", "name": "Nvidia", "note": "Conviction holding: all 4 shares are kept. Reviewed after earnings on Feb 24. If it hits the $108.64 disaster stop, we talk before anything is sold."}
   ],
   "rules": [
-    "Quick trades: only names in the engine's weekly top 5, with RSI under 80, and not within 5 trading days of earnings.",
-    "Take half at +12% and the rest at +25%, or sell when it closes below its 20-day average.",
-    "Stop loss at -8%. Sell anyway after 6 weeks.",
-    "Scorecard on Mar 31: if the quick-trade pot trails the same money held in the S&P 500, it folds into the base."
+    "New money: the S&P 500 comes first, until it is 40% of the account.",
+    "Momentum tilt (70% S&P 500 / 30% SPMO): paper-tracked from Jan 4, with no real money until it proves itself.",
+    "No new AI or chip picks. The next pick comes from the shortlist at about 10% of the account, once the base is at 40%.",
+    "Quick-trade pot (10%, at most 2 trades): only names in the engine's weekly top 5, with RSI under 80, and not within 5 trading days of earnings.",
+    "Quick trades exit: take half off at +12% and the rest at +25%, or sell on a close below the 20-day average. Stop at -8%. Sell anyway after 6 weeks.",
+    "Scorecard on Mar 31: if the pot trails the same money held in the S&P 500, it folds into the base."
   ],
+  "ideas_note": "None of these are AI or chips. Top pick: McKesson. The catch is that all of them are close to their highs, so the plan waits for earnings or a 5-8% pullback before buying.",
   "ideas": [
-    {"ticker": "ICE", "name": "Intercontinental Exchange", "sector": "Financials", "theme": "Diversifier", "thesis": "Runs exchanges and mortgage data. Earns fees whichever way markets move, and has little overlap with AI and chips.", "trigger": "Engine top 5 at a weekly review, or a pullback to its 50-day average."},
-    {"ticker": "V", "name": "Visa", "sector": "Financials", "theme": "Diversifier", "thesis": "A toll road on global card spending, with steady growth and high margins.", "trigger": "Buy on a dip toward its 50-day average. Pick either Visa or Mastercard, not both."},
-    {"ticker": "MCK", "name": "McKesson", "sector": "Healthcare", "theme": "Diversifier", "thesis": "Drug distribution with defensive demand and a strong trend in 2026.", "trigger": "Engine top 5. Avoid buying in the week before earnings."},
-    {"ticker": "TSM", "name": "Taiwan Semiconductor", "sector": "Chips", "theme": "Quality dip", "thesis": "Makes most of the world's leading-edge chips. It is about 29% below its high on a low P/E for its growth.", "trigger": "A close back above its 50-day average. It counts toward the chip cap, alongside Nvidia."},
-    {"ticker": "ASML", "name": "ASML", "sector": "Chips", "theme": "Quality dip", "thesis": "The only maker of the machines used for the most advanced chips. It is about 32% below its high.", "trigger": "A close back above its 50-day average, after the January earnings report."}
+    {"ticker": "MCK", "name": "McKesson", "sector": "Health (drug distribution)", "theme": "Top pick", "price": "~$1,089", "off_high": "3-4% below", "earnings": "Feb 3", "thesis": "Drug distribution, with defensive demand. It beat expectations at its November earnings.", "trigger": "After the Feb 3 earnings, or on a 5-8% pullback."},
+    {"ticker": "V", "name": "Visa", "sector": "Payments", "theme": "Diversifier", "price": "~$441", "off_high": "0-2% below", "earnings": "Jan 26", "thesis": "A toll road on global card spending, with steady growth and high margins.", "trigger": "After the Jan 26 earnings, or on a pullback. Pick either Visa or Mastercard, not both."},
+    {"ticker": "BRK-B", "name": "Berkshire Hathaway", "sector": "Financials", "theme": "Diversifier", "price": "~$587", "off_high": "~1% below", "earnings": "~Mar 1", "thesis": "Insurance, railways, energy and a large cash pile. Greg Abel now leads it after Warren Buffett's death on Dec 1.", "trigger": "A 5-8% pullback, or after the first results under the new leadership."},
+    {"ticker": "TMO", "name": "Thermo Fisher", "sector": "Health (lab tools)", "theme": "Diversifier", "price": "~$722", "off_high": "0.5-1% below", "earnings": "Jan 28", "thesis": "Sells lab tools and services to drug makers and researchers. Some analysts rate it modestly overvalued.", "trigger": "After the Jan 28 earnings, or on a pullback."},
+    {"ticker": "MA", "name": "Mastercard", "sector": "Payments", "theme": "Diversifier", "price": "~$674", "off_high": "~1% below", "earnings": "Jan 28", "thesis": "The same bet as Visa: a second payments network.", "trigger": "Only as the alternative to Visa."}
   ],
+  "watch_only": "Watch only, not for now (AI and chips on deep dips): AMAT -60%, LRCX -59%, ORCL -53%, VRT -52% from their highs.",
   "dates": [
-    ["Dec 30", "Last trade day that counts for the 2026 tax year"],
-    ["Jan 4", "Paper test of the S&P 500 + momentum mix starts (if approved)"],
+    ["Dec 30", "Last trade day that counts for 2026"],
+    ["Jan 4", "Momentum-tilt paper test starts"],
+    ["Jan 5 / 19, Feb 2", "Anthropic lock-up releases"],
+    ["Jan 26", "Visa earnings"],
+    ["Jan 28", "Mastercard and Thermo Fisher earnings"],
     ["Feb 2", "AMD earnings"],
-    ["Feb 24", "Nvidia earnings"],
+    ["Feb 3", "McKesson earnings"],
+    ["Feb 9 (est.)", "SpaceX earnings"],
+    ["Feb 24", "Nvidia earnings, then the Nvidia review"],
+    ["Mar 24", "Micron earnings"],
     ["Mar 31", "Quick-trade pot scorecard"],
-    ["Quarterly", "Rebalance the base back to plan"]
+    ["May 9", "Goal check"]
   ],
-  "caveat": "Ideas and a plan for personal use, not financial advice and not orders. Every position can lose money."
+  "caveat": "A proposed plan and ideas for personal use, not financial advice and not orders. Every position can lose money."
 }
