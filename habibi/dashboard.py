@@ -2,6 +2,7 @@
 import html
 import json
 import urllib.parse
+from pathlib import Path
 
 CSS = """
 :root{--bg:#f3f4f7;--card:#fff;--ink:#14161c;--mute:#667085;--line:#e6e8ee;--buy:#067647;--buy-bg:#ecfdf3;
@@ -755,7 +756,7 @@ def render_growth(r):
     out.append(_log_form(cfg))
     out.append('<p class="note foot">Rules-based signals for personal use, not financial advice. '
                'No strategy guarantees profits; every position can lose money.</p></div></body></html>')
-    return "\n".join(out)
+    return _with_tabs("\n".join(out), r)
 
 
 def _honest_line(rs):
@@ -814,3 +815,148 @@ def _growth_research(rs):
             'with a smaller worst drop.</p>'
             '<div class="tbl"><table><tr><th class="l">Rulebook</th><th>2 years</th><th>Year 1</th><th>Year 2</th><th>Worst drop</th>'
             f'<th>6-mo windows +10%</th><th>6-mo windows losing</th></tr>{"".join(rows)}</table></div>')
+
+
+# ====================================================================== tabs + 2027 plan
+PLAN_FILE = Path(__file__).with_name("plan_2027.json")
+
+TAB_CSS = """
+.tabs{display:flex;gap:4px;margin:14px 0 0;padding:4px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);width:max-content;max-width:100%}
+.tabs a{padding:9px 16px;border-radius:10px;font-weight:600;font-size:14px;color:var(--mute);text-decoration:none;white-space:nowrap}
+.tabs a.on{background:var(--hero);color:#fff;box-shadow:0 2px 8px rgba(30,27,75,.25)}
+.tabs a:not(.on):hover{color:var(--ink);background:var(--chip)}
+.tabs .new{font-size:10px;font-weight:700;margin-left:6px;padding:1px 6px;border-radius:99px;background:#22c55e;color:#fff;vertical-align:1px}
+.pane[hidden]{display:none}
+.p-hero{display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:center}
+.donut{width:200px;height:200px}.donut text{font:700 26px Inter,system-ui,sans-serif;fill:var(--ink)}.donut .s{font-size:11px;font-weight:600;fill:var(--mute);letter-spacing:.06em}
+.parts{display:grid;gap:10px}.part{display:grid;grid-template-columns:14px 56px 1fr;gap:10px;align-items:start}
+.part .sw2{width:14px;height:14px;border-radius:4px;margin-top:4px}.part .pc{font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.part b{display:block}.status{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:3px 10px;border-radius:99px;background:var(--warn-bg);color:var(--warn);margin-bottom:8px}
+.keep{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.keep .card{border-left:4px solid var(--acc);display:flex;gap:14px;align-items:flex-start}
+.tk{flex:none;display:grid;place-items:center;min-width:54px;height:40px;padding:0 8px;border-radius:10px;background:var(--acc-bg);color:var(--acc);font-weight:800;font-size:14px;letter-spacing:.02em}
+.ideas{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.idea{display:flex;flex-direction:column;gap:8px}.idea h3{margin:0;font-size:17px;display:flex;align-items:center;gap:10px}
+.idea .meta{display:flex;gap:6px;flex-wrap:wrap}.idea .trig{margin-top:auto;font-size:13px;padding:8px 10px;border-radius:10px;background:var(--chip)}
+.idea .trig b{color:var(--acc)}
+.th-dip{background:var(--warn-bg);color:var(--warn)}.th-top{background:var(--acc);color:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.facts div{border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+.facts span{display:block;font-size:10px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}.facts b{font-size:13px}
+.moves{display:grid;gap:10px}.move{display:flex;gap:12px;align-items:flex-start}
+.mv{flex:none;width:52px;text-align:center;font-size:11px;font-weight:700;padding:4px 0;border-radius:8px;text-transform:uppercase;letter-spacing:.04em}
+.mv-sell{background:var(--sell-bg);color:var(--sell)}.mv-buy{background:var(--buy-bg);color:var(--buy)}.mv-keep{background:var(--acc-bg);color:var(--acc)}.mv-hold{background:var(--warn-bg);color:var(--warn)}
+.parts{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:20px}.th-div{background:var(--buy-bg);color:var(--buy)}
+.timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:6px 0 10px 12px}.timeline li::before{content:"";position:absolute;left:-25px;top:11px;width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--acc-bg)}
+.timeline b{display:inline-block;min-width:90px}
+@media (max-width:600px){.p-hero{grid-template-columns:1fr;justify-items:center}.tabs{width:100%}.tabs a{flex:1;text-align:center;padding:9px 8px}}
+"""
+
+
+def _load_plan():
+    try:
+        return json.loads(PLAN_FILE.read_text())
+    except (OSError, ValueError):
+        return None
+
+
+def _donut(parts, label):
+    """Plain SVG donut: one arc per part, sized by pct."""
+    r, c, off, arcs = 70, 2 * 3.14159265 * 70, 0.0, []
+    total = sum(p["pct"] for p in parts) or 1
+    for p in parts:
+        ln = c * p["pct"] / total
+        arcs.append(f'<circle r="{r}" cx="100" cy="100" fill="none" stroke="{e(p["color"])}" stroke-width="26" '
+                    f'stroke-dasharray="{ln - 2:.1f} {c:.1f}" stroke-dashoffset="{-off:.1f}" transform="rotate(-90 100 100)"/>')
+        off += ln
+    return (f'<svg class="donut" viewBox="0 0 200 200" role="img" aria-label="{e(label)}">'
+            f'<circle r="{r}" cx="100" cy="100" fill="none" stroke="var(--chip)" stroke-width="26"/>{"".join(arcs)}'
+            f'<text x="100" y="98" text-anchor="middle">2027</text><text class="s" x="100" y="118" text-anchor="middle">TARGET MIX</text></svg>')
+
+
+def _plan_tab(r, plan):
+    if not plan:
+        return '<div class="card mute" style="margin-top:16px">The 2027 plan has not been written yet.</div>'
+    out = []
+    parts = plan.get("parts", [])
+    rows = "".join(f'<div class="part"><i class="sw2" style="background:{e(p["color"])}"></i><div class="pc">{p["pct"]}%</div>'
+                   f'<div><b>{e(p["name"])}</b><span class="note">{e(p.get("detail"))}</span></div></div>' for p in parts)
+    status = f'<span class="status">{e(plan["status"])}</span>' if plan.get("status") else ""
+    out.append(f'<h2 id="plan-overview">{e(plan.get("title", "2027 plan"))}</h2><div class="card">{status}'
+               f'<div style="font-size:17px;margin-bottom:14px">{e(plan.get("summary"))}</div>'
+               + (f'<div class="l kpi" style="margin-bottom:8px"><span class="l">{e(plan["mix_label"])}</span></div>' if plan.get("mix_label") else "")
+               + f'<div class="p-hero">{_donut(parts, "2027 target mix")}<div class="parts">{rows}</div></div>'
+               + (f'<div class="note" style="margin-top:12px">{e(plan["mix_note"])}</div>' if plan.get("mix_note") else "") + '</div>')
+    if plan.get("moves"):
+        mv = "".join(f'<div class="move"><span class="mv mv-{e(m["action"]).lower()}">{e(m["action"])}</span><div><b>{e(m["what"])}</b>'
+                     f'<div class="note">{e(m.get("why"))}</div></div></div>' for m in plan["moves"])
+        out.append('<h2 id="plan-moves">Year-end moves (proposed)</h2><div class="card moves">' + mv + "</div>")
+    if plan.get("why"):
+        out.append('<div class="card lesson" style="margin-top:12px"><b>Why this shape</b><ul class="why">'
+                   + "".join(f"<li>{e(x)}</li>" for x in plan["why"]) + "</ul></div>")
+    held = {p["ticker"]: p for p in r.get("positions", [])}
+    if plan.get("keep"):
+        cards = []
+        for k in plan["keep"]:
+            p = held.get(k["ticker"])
+            now = (f'<div class="note" style="margin-top:4px">Now: {p["shares"]} sh · {pct(p.get("pnl_pct"))} since entry</div>' if p else "")
+            cards.append(f'<div class="card"><span class="tk">{e(k["ticker"])}</span><div><b>{e(k["name"])}</b>'
+                         f'<div class="note">{e(k["note"])}</div>{now}</div></div>')
+        out.append('<h2 id="plan-keep">Conviction holdings: kept</h2><div class="keep">' + "".join(cards) + "</div>")
+    if plan.get("ideas"):
+        cards = []
+        for i in plan["ideas"]:
+            t = (i.get("theme") or "").lower()
+            th = "th-top" if "top" in t else "th-dip" if "dip" in t else "th-div"
+            cards.append(f'<div class="card idea"><h3><span class="tk">{e(i["ticker"])}</span>{e(i["name"])}</h3>'
+                         f'<div class="meta"><span class="tag">{e(i.get("sector"))}</span><span class="tag {th}">{e(i.get("theme"))}</span></div>'
+                         + (f'<div class="facts"><div><span>Price</span><b>{e(i["price"])}</b></div><div><span>From high</span><b>{e(i.get("off_high"))}</b></div>'
+                            f'<div><span>Earnings</span><b>{e(i.get("earnings"))}</b></div></div>' if i.get("price") else "")
+                         + f'<div>{e(i.get("thesis"))}</div><div class="trig"><b>Would become a buy if:</b> {e(i.get("trigger"))}</div></div>')
+        out.append('<h2 id="plan-ideas">Shortlist: ideas to research</h2><p class="note">Ideas, not orders. Each one still has to pass '
+                   f'the rules on the day it is bought. {e(plan.get("ideas_note"))}</p><div class="ideas">' + "".join(cards) + "</div>"
+                   + (f'<p class="note">{e(plan["watch_only"])}</p>' if plan.get("watch_only") else ""))
+    eng = []
+    if r.get("idea"):
+        x = r["idea"]
+        eng.append(f'<tr><td class="l"><b>{e(x["ticker"])}</b></td><td class="l">{e(x["sector"])}</td><td>${x["price"]}</td><td>{pct(x.get("ret63"))}</td><td class="l">Idea of the week</td></tr>')
+    for w in [w for w in r.get("watch", []) if w["ticker"] != (r.get("idea") or {}).get("ticker")][:6]:
+        eng.append(f'<tr><td class="l"><b>{e(w["ticker"])}</b></td><td class="l">{e(w["sector"])}</td><td>${w["price"]}</td><td>{pct(w.get("ret63"))}</td><td class="l">Next in line (#{w["rank"]})</td></tr>')
+    if eng:
+        out.append('<details class="sec" open><summary>From the engine this week (refreshes automatically)</summary><div class="tbl"><table>'
+                   '<tr><th class="l">Ticker</th><th class="l">Sector</th><th>Price</th><th>3 months</th><th class="l">Why it is listed</th></tr>'
+                   + "".join(eng) + "</table></div></details>")
+    if plan.get("rules"):
+        out.append('<h2 id="plan-rules">Quick-trade rules</h2><div class="card"><ol class="why">'
+                   + "".join(f"<li>{e(x)}</li>" for x in plan["rules"]) + "</ol></div>")
+    if plan.get("dates"):
+        out.append('<h2 id="plan-dates">Dates that matter</h2><div class="card"><ul class="timeline">'
+                   + "".join(f"<li><b>{e(d)}</b> {e(w)}</li>" for d, w in plan["dates"]) + "</ul></div>")
+    out.append(f'<p class="note foot">{e(plan.get("caveat"))} Plan last updated {e(plan.get("updated"))}.</p>')
+    return "".join(out)
+
+
+TAB_JS = """<script>
+(function(){function show(){var plan=location.hash.indexOf('#plan')===0;
+document.getElementById('pane-today').hidden=plan;document.getElementById('pane-plan').hidden=!plan;
+document.getElementById('t-today').className=plan?'':'on';document.getElementById('t-plan').className=plan?'on':'';}
+window.addEventListener('hashchange',show);show();})();
+</script>"""
+
+FAVICON = ('<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E'
+           '%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%234f46e5%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2218%22 '
+           'font-family=%22sans-serif%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3EH%3C/text%3E%3C/svg%3E">')
+
+
+def _with_tabs(page, r, plan=None):
+    """Split the rendered page into two tabs: this week (everything the engine renders) and the 2027 plan."""
+    plan = plan if plan is not None else _load_plan()
+    head, sep, rest = page.partition("</header>")
+    body, end = (rest[:-len("</div></body></html>")], "</div></body></html>") if rest.endswith("</div></body></html>") else (rest, "")
+    if not sep or not end:
+        return page
+    head = head.replace("</style>", TAB_CSS + "</style>" + FAVICON, 1)
+    tabs = ('<div class="tabs" role="tablist"><a id="t-today" class="on" href="#today">This week</a>'
+            '<a id="t-plan" href="#plan">2027 plan &amp; ideas<span class="new">NEW</span></a></div>')
+    return (f'{head}</header>{tabs}<div id="pane-today" class="pane">{body}</div>'
+            f'<div id="pane-plan" class="pane" hidden>{_plan_tab(r, plan)}</div>{TAB_JS}{end}')
