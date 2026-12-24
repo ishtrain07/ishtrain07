@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 13:09 ET",
+ "generated_at": "2026-12-24 13:12 ET",
  "date": "2026-12-24",
  "mode": "plan",
  "regime": {
@@ -10,24 +10,24 @@
   "spy": 740.21,
   "spy_sma50": 736.45,
   "spy_sma200": 732.85,
-  "vix": 14.91
+  "vix": 14.88
  },
  "macro": [
   {
    "ticker": "ES=F",
    "label": "S&P 500 futures",
-   "last": 7496.25,
-   "d1": 0.74,
-   "d5": 4.17,
-   "m1": 3.86
+   "last": 7494.5,
+   "d1": 0.71,
+   "d5": 4.14,
+   "m1": 3.84
   },
   {
    "ticker": "NQ=F",
    "label": "Nasdaq 100 futures",
-   "last": 28277.0,
-   "d1": 0.48,
-   "d5": 3.25,
-   "m1": 7.62
+   "last": 28271.25,
+   "d1": 0.46,
+   "d5": 3.23,
+   "m1": 7.59
   },
   {
    "ticker": "SPY",
@@ -56,50 +56,50 @@
   {
    "ticker": "^VIX",
    "label": "VIX (fear)",
-   "last": 14.91,
-   "d1": -4.91,
-   "d5": -26.84,
-   "m1": -47.3
+   "last": 14.88,
+   "d1": -5.1,
+   "d5": -26.99,
+   "m1": -47.4
   },
   {
    "ticker": "^TNX",
    "label": "US 10Y yield",
    "last": 5.03,
-   "d1": 0.0,
-   "d5": 1.15,
-   "m1": 2.53
+   "d1": 0.08,
+   "d5": 1.23,
+   "m1": 2.61
   },
   {
    "ticker": "DX-Y.NYB",
    "label": "US Dollar index",
-   "last": 106.06,
-   "d1": -0.29,
-   "d5": 0.01,
-   "m1": 2.17
+   "last": 106.05,
+   "d1": -0.3,
+   "d5": 0.0,
+   "m1": 2.16
   },
   {
    "ticker": "CL=F",
    "label": "WTI crude",
-   "last": 80.54,
-   "d1": -0.92,
-   "d5": -1.19,
-   "m1": -1.84
+   "last": 80.62,
+   "d1": -0.82,
+   "d5": -1.09,
+   "m1": -1.74
   },
   {
    "ticker": "GC=F",
    "label": "Gold",
-   "last": 3644.8,
-   "d1": 0.72,
-   "d5": -2.4,
-   "m1": 2.33
+   "last": 3647.0,
+   "d1": 0.78,
+   "d5": -2.35,
+   "m1": 2.39
   },
   {
    "ticker": "BTC-USD",
    "label": "Bitcoin",
-   "last": 49274.56,
-   "d1": 4.84,
-   "d5": 4.74,
-   "m1": -6.61
+   "last": 49163.49,
+   "d1": 4.61,
+   "d5": 4.5,
+   "m1": -6.82
   },
   {
    "ticker": "^N225",
@@ -145,9 +145,9 @@
    "ticker": "USDCAD=X",
    "label": "USD/CAD",
    "last": 1.43,
-   "d1": -0.02,
-   "d5": -0.97,
-   "m1": 0.47
+   "d1": 0.0,
+   "d5": -0.95,
+   "m1": 0.49
   },
   {
    "ticker": "USDINR=X",
@@ -160,10 +160,10 @@
  ],
  "macro_read": [
   "VIX 14.9: calm, dips tend to get bought.",
-  "10Y yield 5.03% (+2.5% over a month): stable, neutral.",
+  "10Y yield 5.03% (+2.6% over a month): stable, neutral.",
   "Dollar +2.2% over a month: strong dollar is a headwind for multinationals.",
   "Global overnight: Nikkei -1.3%, Hang Seng +1.6%, DAX +1.4%, Nifty 50 -1.0%.",
-  "US futures: S&P 500 futures +0.74%, Nasdaq 100 futures +0.48%.",
+  "US futures: S&P 500 futures +0.71%, Nasdaq 100 futures +0.46%.",
   "Uptrend and calm volatility: normal weekly buying."
  ],
  "macro_tilts": [
@@ -687,10 +687,10 @@
   "account": {
    "cash": 1036.25,
    "realized": -0.14,
-   "unrealized": -10.22,
-   "market_value": 1263.38,
-   "equity": 2299.63,
-   "return_pct": -0.45
+   "unrealized": -10.08,
+   "market_value": 1263.51,
+   "equity": 2299.76,
+   "return_pct": -0.44
   },
   "record": {
    "trades": 2,
@@ -834,21 +834,21 @@
     ],
     "sleeve_tag": null,
     "data_warning": null,
-    "price": 446.91,
-    "value": 116.2,
-    "pnl": 5.21,
-    "pnl_pct": 4.69,
+    "price": 447.44,
+    "value": 116.33,
+    "pnl": 5.35,
+    "pnl_pct": 4.82,
     "days_held": 32,
     "sleeve": "active",
     "cdr": true,
     "split": {
      "beta": 0.37,
-     "day_pct": 1.4,
+     "day_pct": 1.52,
      "day_market_pct": 0.28,
-     "day_specific_pct": 1.11,
-     "week_pct": 5.49,
+     "day_specific_pct": 1.23,
+     "week_pct": 5.62,
      "week_market_pct": 1.19,
-     "week_specific_pct": 4.3,
+     "week_specific_pct": 4.43,
      "verdict": "stronger than the market"
     },
     "active_stop": 399.07,
@@ -11910,7 +11910,7 @@
    "range_hi": 703.94,
    "range_lo_pct": 6.7,
    "range_hi_pct": 13.4,
-   "analyst_target": 642.67,
+   "analyst_target": 642.8,
    "analyst_upside": 3.5,
    "cdr": false
   },
