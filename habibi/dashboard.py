@@ -630,7 +630,8 @@ def _tracker_card(t):
                 f'{pct(t["bench_return_pct"], 1)}</div><div class="sub">mix vs {e(t["bench"])} alone since {e(t["start"])} · '
                 f'gap {t["gap_pts"]:+.1f} points · as of {e(t["as_of"])}</div><div class="note">{e(t["message"])}</div>')
     return (f'<div class="card kpi {cls}" style="margin-top:12px"><div class="l">Paper test: {mix} (no money)</div>{body}'
-            f'<div class="note">Why: the only mix that beat {e(t["bench"])} in most 3-year stretches in the 2018-2026 test, '
+            f'<div class="note">Why: in the 2018-2026 test this mix beat {e(t["bench"])} in about two thirds of 3-year stretches '
+            f'and trailed by at most 1.6 points a year, 
             f'but many ideas were tried on those years, so it has to prove itself live first. '
             f'Stop rule, set in advance: after {t["review_after_months"]} months, drop it if it trails by more than '
             f'{t["stop_gap_pct"]} points.</div></div>')
