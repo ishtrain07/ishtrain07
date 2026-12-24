@@ -3,12 +3,12 @@
  "notes": "Can a simple mix beat VOO? Index core + a momentum fund, with or without a small quality basket (research only).\n\nMixes, fixed before the run (rebalanced back to target every quarter, 0.1% cost on the amount traded):\n  M0 VOO 100%                                  (the bar)\n  M1 VOO 70% + SPMO 30%                        SPMO = Invesco S&P 500 Momentum ETF\n  M2 VOO 50% + SPMO 50%\n  M3 VOO 70% + MTUM 30%                        MTUM = iShares MSCI USA Momentum Factor ETF\n  M4 VOO 50% + MTUM 50%\n  M5 VOO 60% + SPMO 25% + quality basket 15%\n  M6 VOO 80% + quality basket 20%\nQuality basket: the quality-only rule from quality_test.py (point-in-time SEC data), but 25 names at 4%\neach, any name above 6% trimmed back to 4% at the monthly review, 0.5% cost per trade. Also run without\nLRCX, the stock the 5-name version depended on.\n\nFund returns include dividends (Yahoo adjusted prices). Expense ratios are already inside fund prices.\nReported for each mix: yearly return (CAGR), worst fall, yearly results, and over every rolling 3-year\nwindow how often it beat VOO and by how much at worst.\n\nNot modelled: Wealthsimple's ~1.5% CAD->USD fee on new money (it hits every mix that holds US-listed\nfunds the same way, VOO included), and taxes (a TFSA has none on gains).",
  "period": [
   "2017-12-27",
-  "2026-12-24"
+  "2026-12-23"
  ],
  "quality_basket": {
   "alone, 0.5% cost": {
-   "cagr_pct": 10.1,
-   "total_pct": 136.9,
+   "cagr_pct": 10.0,
+   "total_pct": 135.9,
    "max_dd_pct": -28.9,
    "by_year": {
     "2017": 0.0,
@@ -20,25 +20,25 @@
     "2023": 23.9,
     "2024": 5.1,
     "2025": 11.7,
-    "2026": 11.3
+    "2026": 10.8
    },
    "volatility_pct": 17.0,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
-    "beat_voo_pct": 15.9,
+    "windows": 1504,
+    "beat_voo_pct": 16.0,
     "median_gap_pct_per_year": -4.1,
     "worst_gap_pct_per_year": -10.7,
     "best_gap_pct_per_year": 2.3
    },
    "trades": 155,
    "contribution_pct_of_start": {
-    "LRCX": 23.8,
-    "MU": 20.1,
+    "LRCX": 23.9,
+    "MU": 20.2,
     "AVGO": 10.4,
     "MA": 9.3,
-    "MRVL": 8.9,
-    "REGN": 8.1,
-    "VRTX": 6.8,
+    "MRVL": 9.1,
+    "REGN": 8.0,
+    "VRTX": 6.7,
     "CSX": 6.6,
     "ANET": 6.0,
     "NVDA": 5.6,
@@ -49,7 +49,7 @@
     "KLAC": 3.8,
     "BX": -3.8,
     "AMAT": 3.6,
-    "NFLX": 3.5,
+    "NFLX": 3.3,
     "VST": 3.2,
     "V": 3.1
    },
@@ -73,7 +73,7 @@
   },
   "alone, without LRCX": {
    "cagr_pct": 8.4,
-   "total_pct": 107.0,
+   "total_pct": 106.1,
    "max_dd_pct": -27.0,
    "by_year": {
     "2017": 0.0,
@@ -85,11 +85,11 @@
     "2023": 21.6,
     "2024": 6.2,
     "2025": 7.0,
-    "2026": 8.0
+    "2026": 7.5
    },
    "volatility_pct": 15.8,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 8.2,
     "median_gap_pct_per_year": -5.5,
     "worst_gap_pct_per_year": -13.2,
@@ -99,8 +99,8 @@
  },
  "funds_alone": {
   "VOO": {
-   "cagr_pct": 13.8,
-   "total_pct": 219.0,
+   "cagr_pct": 13.7,
+   "total_pct": 216.6,
    "max_dd_pct": -34.0,
    "by_year": {
     "2017": -0.2,
@@ -112,11 +112,11 @@
     "2023": 26.3,
     "2024": 25.0,
     "2025": 17.8,
-    "2026": 9.8
+    "2026": 9.0
    },
    "volatility_pct": 19.2,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 0.0,
     "median_gap_pct_per_year": 0.0,
     "worst_gap_pct_per_year": 0.0,
@@ -125,7 +125,7 @@
   },
   "SPMO": {
    "cagr_pct": 17.1,
-   "total_pct": 314.7,
+   "total_pct": 313.9,
    "max_dd_pct": -30.9,
    "by_year": {
     "2017": 0.2,
@@ -137,11 +137,11 @@
     "2023": 17.6,
     "2024": 45.8,
     "2025": 26.6,
-    "2026": 9.0
+    "2026": 8.8
    },
    "volatility_pct": 22.8,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 62.4,
     "median_gap_pct_per_year": 3.1,
     "worst_gap_pct_per_year": -5.6,
@@ -150,7 +150,7 @@
   },
   "MTUM": {
    "cagr_pct": 12.5,
-   "total_pct": 188.8,
+   "total_pct": 187.8,
    "max_dd_pct": -34.1,
    "by_year": {
     "2017": -0.4,
@@ -162,11 +162,11 @@
     "2023": 9.1,
     "2024": 32.9,
     "2025": 22.1,
-    "2026": 8.7
+    "2026": 8.3
    },
    "volatility_pct": 23.7,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 31.2,
     "median_gap_pct_per_year": -2.1,
     "worst_gap_pct_per_year": -11.5,
@@ -176,8 +176,8 @@
  },
  "mixes": {
   "M0 VOO 100%": {
-   "cagr_pct": 13.8,
-   "total_pct": 219.0,
+   "cagr_pct": 13.7,
+   "total_pct": 216.6,
    "max_dd_pct": -34.0,
    "by_year": {
     "2017": -0.2,
@@ -189,11 +189,11 @@
     "2023": 26.3,
     "2024": 25.0,
     "2025": 17.8,
-    "2026": 9.8
+    "2026": 9.0
    },
    "volatility_pct": 19.2,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 0.0,
     "median_gap_pct_per_year": -0.0,
     "worst_gap_pct_per_year": -0.0,
@@ -201,8 +201,8 @@
    }
   },
   "M1 VOO 70% + SPMO 30%": {
-   "cagr_pct": 14.9,
-   "total_pct": 249.2,
+   "cagr_pct": 14.8,
+   "total_pct": 247.1,
    "max_dd_pct": -33.1,
    "by_year": {
     "2017": -0.0,
@@ -214,11 +214,11 @@
     "2023": 23.8,
     "2024": 31.1,
     "2025": 20.5,
-    "2026": 10.1
+    "2026": 9.5
    },
    "volatility_pct": 19.7,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 66.9,
     "median_gap_pct_per_year": 1.0,
     "worst_gap_pct_per_year": -1.6,
@@ -227,7 +227,7 @@
   },
   "M2 VOO 50% + SPMO 50%": {
    "cagr_pct": 15.6,
-   "total_pct": 268.9,
+   "total_pct": 267.0,
    "max_dd_pct": -32.4,
    "by_year": {
     "2017": 0.0,
@@ -239,20 +239,20 @@
     "2023": 22.1,
     "2024": 35.2,
     "2025": 22.2,
-    "2026": 10.1
+    "2026": 9.5
    },
    "volatility_pct": 20.3,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 65.7,
-    "median_gap_pct_per_year": 1.7,
+    "median_gap_pct_per_year": 1.6,
     "worst_gap_pct_per_year": -2.7,
     "best_gap_pct_per_year": 11.7
    }
   },
   "M3 VOO 70% + MTUM 30%": {
-   "cagr_pct": 13.5,
-   "total_pct": 212.6,
+   "cagr_pct": 13.4,
+   "total_pct": 210.6,
    "max_dd_pct": -34.0,
    "by_year": {
     "2017": -0.2,
@@ -264,20 +264,20 @@
     "2023": 21.0,
     "2024": 27.4,
     "2025": 19.2,
-    "2026": 10.0
+    "2026": 9.3
    },
    "volatility_pct": 19.9,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
-    "beat_voo_pct": 33.1,
+    "windows": 1504,
+    "beat_voo_pct": 33.0,
     "median_gap_pct_per_year": -0.6,
     "worst_gap_pct_per_year": -3.5,
     "best_gap_pct_per_year": 4.4
    }
   },
   "M4 VOO 50% + MTUM 50%": {
-   "cagr_pct": 13.3,
-   "total_pct": 207.0,
+   "cagr_pct": 13.2,
+   "total_pct": 205.3,
    "max_dd_pct": -34.0,
    "by_year": {
     "2017": -0.3,
@@ -289,11 +289,11 @@
     "2023": 17.6,
     "2024": 29.0,
     "2025": 20.0,
-    "2026": 9.9
+    "2026": 9.2
    },
    "volatility_pct": 20.7,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 32.4,
     "median_gap_pct_per_year": -1.0,
     "worst_gap_pct_per_year": -5.8,
@@ -301,8 +301,8 @@
    }
   },
   "M5 VOO 60% + SPMO 25% + quality basket 15%": {
-   "cagr_pct": 14.2,
-   "total_pct": 230.2,
+   "cagr_pct": 14.1,
+   "total_pct": 228.3,
    "max_dd_pct": -32.5,
    "by_year": {
     "2017": -0.0,
@@ -314,11 +314,11 @@
     "2023": 23.9,
     "2024": 26.8,
     "2025": 19.1,
-    "2026": 10.3
+    "2026": 9.7
    },
    "volatility_pct": 19.0,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 57.3,
     "median_gap_pct_per_year": 0.4,
     "worst_gap_pct_per_year": -1.7,
@@ -326,8 +326,8 @@
    }
   },
   "M6 VOO 80% + quality basket 20%": {
-   "cagr_pct": 13.1,
-   "total_pct": 201.7,
+   "cagr_pct": 13.0,
+   "total_pct": 199.6,
    "max_dd_pct": -33.0,
    "by_year": {
     "2017": -0.1,
@@ -339,11 +339,11 @@
     "2023": 25.9,
     "2024": 20.8,
     "2025": 16.6,
-    "2026": 10.1
+    "2026": 9.3
    },
    "volatility_pct": 18.5,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 19.5,
     "median_gap_pct_per_year": -0.8,
     "worst_gap_pct_per_year": -2.2,
@@ -353,8 +353,8 @@
  },
  "mixes_without_LRCX_in_basket": {
   "M5 VOO 60% + SPMO 25% + quality basket 15%": {
-   "cagr_pct": 14.0,
-   "total_pct": 223.8,
+   "cagr_pct": 13.9,
+   "total_pct": 221.9,
    "max_dd_pct": -32.2,
    "by_year": {
     "2017": -0.0,
@@ -366,11 +366,11 @@
     "2023": 23.6,
     "2024": 27.0,
     "2025": 18.4,
-    "2026": 9.9
+    "2026": 9.2
    },
-   "volatility_pct": 18.8,
+   "volatility_pct": 18.9,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 53.6,
     "median_gap_pct_per_year": 0.2,
     "worst_gap_pct_per_year": -2.0,
@@ -379,7 +379,7 @@
   },
   "M6 VOO 80% + quality basket 20%": {
    "cagr_pct": 12.7,
-   "total_pct": 193.8,
+   "total_pct": 191.7,
    "max_dd_pct": -32.6,
    "by_year": {
     "2017": -0.1,
@@ -391,11 +391,11 @@
     "2023": 25.4,
     "2024": 21.0,
     "2025": 15.6,
-    "2026": 9.4
+    "2026": 8.7
    },
    "volatility_pct": 18.2,
    "rolling_3y_vs_voo": {
-    "windows": 1505,
+    "windows": 1504,
     "beat_voo_pct": 9.4,
     "median_gap_pct_per_year": -1.1,
     "worst_gap_pct_per_year": -2.7,
@@ -406,11 +406,11 @@
  "fund_mixes_longest_history": {
   "period": [
    "2015-10-12",
-   "2026-12-24"
+   "2026-12-23"
   ],
   "M0 VOO 100%": {
    "cagr_pct": 14.2,
-   "total_pct": 344.1,
+   "total_pct": 340.7,
    "max_dd_pct": -34.0,
    "by_year": {
     "2015": 1.8,
@@ -424,20 +424,20 @@
     "2023": 26.3,
     "2024": 25.0,
     "2025": 17.8,
-    "2026": 9.8
+    "2026": 9.0
    },
    "volatility_pct": 17.8,
    "rolling_3y_vs_voo": {
-    "windows": 2062,
+    "windows": 2061,
     "beat_voo_pct": 0.0,
-    "median_gap_pct_per_year": 0.0,
+    "median_gap_pct_per_year": -0.0,
     "worst_gap_pct_per_year": -0.0,
     "best_gap_pct_per_year": 0.0
    }
   },
   "M1 VOO 70% + SPMO 30%": {
-   "cagr_pct": 15.2,
-   "total_pct": 387.7,
+   "cagr_pct": 15.1,
+   "total_pct": 384.7,
    "max_dd_pct": -33.1,
    "by_year": {
     "2015": 2.1,
@@ -451,11 +451,11 @@
     "2023": 23.8,
     "2024": 31.1,
     "2025": 20.5,
-    "2026": 10.1
+    "2026": 9.5
    },
    "volatility_pct": 18.1,
    "rolling_3y_vs_voo": {
-    "windows": 2062,
+    "windows": 2061,
     "beat_voo_pct": 75.6,
     "median_gap_pct_per_year": 0.9,
     "worst_gap_pct_per_year": -1.6,
@@ -463,8 +463,8 @@
    }
   },
   "M2 VOO 50% + SPMO 50%": {
-   "cagr_pct": 15.8,
-   "total_pct": 416.0,
+   "cagr_pct": 15.7,
+   "total_pct": 413.4,
    "max_dd_pct": -32.4,
    "by_year": {
     "2015": 2.3,
@@ -478,11 +478,11 @@
     "2023": 22.1,
     "2024": 35.2,
     "2025": 22.2,
-    "2026": 10.1
+    "2026": 9.5
    },
    "volatility_pct": 18.6,
    "rolling_3y_vs_voo": {
-    "windows": 2062,
+    "windows": 2061,
     "beat_voo_pct": 74.7,
     "median_gap_pct_per_year": 1.6,
     "worst_gap_pct_per_year": -2.7,
@@ -490,8 +490,8 @@
    }
   },
   "M3 VOO 70% + MTUM 30%": {
-   "cagr_pct": 14.3,
-   "total_pct": 345.5,
+   "cagr_pct": 14.2,
+   "total_pct": 342.6,
    "max_dd_pct": -34.0,
    "by_year": {
     "2015": 2.3,
@@ -505,12 +505,12 @@
     "2023": 21.0,
     "2024": 27.4,
     "2025": 19.2,
-    "2026": 10.0
+    "2026": 9.3
    },
    "volatility_pct": 18.5,
    "rolling_3y_vs_voo": {
-    "windows": 2062,
-    "beat_voo_pct": 51.2,
+    "windows": 2061,
+    "beat_voo_pct": 51.1,
     "median_gap_pct_per_year": 0.1,
     "worst_gap_pct_per_year": -3.5,
     "best_gap_pct_per_year": 4.4
@@ -518,7 +518,7 @@
   },
   "M4 VOO 50% + MTUM 50%": {
    "cagr_pct": 14.2,
-   "total_pct": 344.2,
+   "total_pct": 341.7,
    "max_dd_pct": -34.0,
    "by_year": {
     "2015": 2.7,
@@ -532,11 +532,11 @@
     "2023": 17.6,
     "2024": 29.0,
     "2025": 20.0,
-    "2026": 9.9
+    "2026": 9.2
    },
    "volatility_pct": 19.2,
    "rolling_3y_vs_voo": {
-    "windows": 2062,
+    "windows": 2061,
     "beat_voo_pct": 50.7,
     "median_gap_pct_per_year": 0.1,
     "worst_gap_pct_per_year": -5.8,
