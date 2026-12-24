@@ -97,3 +97,11 @@ def test_tab_renders():
     html = _sandbox_tab(out)
     assert "Scoreboard" in html and "rule for a winner" in html and "<svg" in html
     assert _sandbox_tab(None).startswith('<div class="card mute"')
+
+
+def test_plan_live_refreshes_shortlist():
+    from habibi.run import _plan_live, _plan_tickers
+    idx = pd.bdate_range("2026-01-01", periods=60)
+    feats = {t: pd.DataFrame({"Close": [100.0] * 59 + [90.0], "High": [100.0] * 60}, index=idx) for t in _plan_tickers()}
+    live = _plan_live(feats)
+    assert live and all(v["off_high_pct"] == -10.0 and v["price"] == 90.0 for v in live.values())

@@ -905,7 +905,11 @@ def _plan_tab(r, plan):
         out.append('<h2 id="plan-keep">Conviction holdings: kept</h2><div class="keep">' + "".join(cards) + "</div>")
     if plan.get("ideas"):
         cards = []
+        live = r.get("plan_live") or {}
         for i in plan["ideas"]:
+            lv = live.get(i["ticker"])
+            if lv:   # refreshed by every engine run; the JSON values are only the fallback
+                i = {**i, "price": f'${lv["price"]:,.2f}', "off_high": f'{abs(lv["off_high_pct"]):.1f}% below'}
             t = (i.get("theme") or "").lower()
             th = "th-top" if "top" in t else "th-dip" if "dip" in t else "th-div"
             cards.append(f'<div class="card idea"><h3><span class="tk">{e(i["ticker"])}</span>{e(i["name"])}</h3>'

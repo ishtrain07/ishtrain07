@@ -442,6 +442,34 @@ def _growth_extras(report, feats, cfg, today, state, book):
     report["lesson"] = growth.lesson(today, cfg)
     report["glossary"] = growth.GLOSSARY
     report["cad_core"] = growth.CAD_HEDGED_CORE
+    live = _plan_live(feats)
+    if live:
+        report["plan_live"] = live
+
+
+def _plan_tickers():
+    try:
+        return {i["ticker"] for i in json.loads((ROOT / "plan_2027.json").read_text()).get("ideas", [])}
+    except (OSError, ValueError):
+        return set()
+
+
+def _plan_live(feats):
+    """Latest close and distance from the 52-week high for the 2027 shortlist, so the plan tab never shows stale prices."""
+    try:
+        plan = json.loads((ROOT / "plan_2027.json").read_text())
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for i in plan.get("ideas", []):
+        f = feats.get(i["ticker"])
+        if f is None or len(f) < 20:
+            continue
+        last = f.iloc[-252:]
+        close, hi = float(last.Close.iloc[-1]), float(last.High.max())
+        out[i["ticker"]] = {"price": round(close, 2), "off_high_pct": round((close / hi - 1) * 100, 1),
+                            "as_of": str(last.index[-1].date())}
+    return out
 
 
 def _safe_sandbox(prices, trades, cfg, today):
@@ -618,6 +646,11 @@ def cmd_check_growth(cfg, args):
     _growth_extras(report, feats, cfg, today, state, book)
     report["phase"] = growth.checkpoints(cfg, book["equity"], state, spy_px)
     report["sandbox"] = _safe_sandbox(prices, trades, cfg, today) or report.get("sandbox")
+    try:   # 2027 shortlist prices, fetched apart so the engine's own data stays unchanged
+        need = sorted(_plan_tickers())
+        report["plan_live"] = _plan_live(build_features(data.download_prices(need, period="1y"))) or report.get("plan_live")
+    except Exception as e:
+        print(f"plan prices unavailable: {e}")
     if not preview:
         save_growth_state(state)
     write_outputs(report)
