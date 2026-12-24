@@ -631,7 +631,7 @@
   "earnings_growth": -0.275,
   "profit_margin": 0.13108,
   "market_cap": 9420214272,
-  "target_mean": 42.67616,
+  "target_mean": 42.668762,
   "recommendation": "buy",
   "quote_type": "EQUITY",
   "next_earnings": "2027-03-02"
@@ -1398,7 +1398,7 @@
   "earnings_growth": -0.158,
   "profit_margin": 0.33921,
   "market_cap": 172947750912,
-  "target_mean": 44.850925,
+  "target_mean": 44.845734,
   "recommendation": "hold",
   "quote_type": "EQUITY",
   "next_earnings": "2027-02-03"
