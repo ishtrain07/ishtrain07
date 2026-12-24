@@ -1,5 +1,5 @@
 {
-  "owner_note": "Growth engine: 30% index core + 50% weekly picks + 20% quality dips. Edit core.pct / growth.* / value.* to change the rules.",
+  "owner_note": "Growth engine (2027 plan): 40% S&P 500 core + 10% weekly quick-trade picks (max 2) + 20% quality dips; the rest is own picks. Edit core.pct / growth.pct / value.pct to change it.",
   "strategy": "growth",
   "ranker": "adaptive",
   "momentum_stop_pct": 8,
@@ -36,15 +36,16 @@
   "phase_start": "2026-11-09",
   "core": {
     "ticker": "VOO",
-    "pct": 30,
+    "pct": 40,
     "name": "Vanguard S&P 500 ETF"
   },
   "growth": {
-    "top_n": 5,
+    "pct": 10,
+    "top_n": 2,
     "hold_rank": 8,
     "max_per_sector": 2,
     "stop_atr": 3.0,
-    "stop_floor_pct": 30,
+    "stop_floor_pct": 8,
     "profit_take_pct": 25,
     "trail_atr": 3.0,
     "trend_exit": true,

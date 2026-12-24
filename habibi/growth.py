@@ -361,7 +361,7 @@ def sleeve_mix(book, cfg):
     def row(v, **kw):
         return {"value": round(v, 2), "pct": round(v / equity * 100, 1) if equity else 0, **kw}
     return {"core": row(sum(buckets["core"]), ticker=core_t, target_pct=cfg["core"]["pct"]),
-            "active": row(sum(buckets["active"]), target_pct=100 - cfg["core"]["pct"] - value_pct, n=len(buckets["active"])),
+            "active": row(sum(buckets["active"]), target_pct=active_pct(cfg), n=len(buckets["active"])),
             "value": row(sum(buckets["value"]), target_pct=value_pct, n=len(buckets["value"])),
             "own": row(sum(buckets["own"]), n=len(buckets["own"])),
             "cash": row(book["cash"])}
@@ -389,6 +389,15 @@ def flag_near_high(orders, feats, pct=5.0):
                    "but expect a pullback can come soon; respect the limit price and the stop")
             o["reason"] = [msg] + [x for x in o.get("reason", []) if not str(x).startswith("NEAR 52-WEEK HIGH")]
     return orders
+
+
+def active_pct(cfg):
+    """Share of the account (in %) for the weekly picks. growth.pct sets it directly; without it, the
+    weekly picks get whatever the core and the quality dips leave (the old 30/50/20 split)."""
+    g = cfg.get("growth") or {}
+    if g.get("pct") is not None:
+        return g["pct"]
+    return 100 - cfg["core"]["pct"] - (cfg.get("value") or {}).get("pct", 0)
 
 
 def growth_plan(feats, funds, regime, cfg, book, today, rebalance, state, key="real", halted=False):
@@ -472,7 +481,7 @@ def growth_plan(feats, funds, regime, cfg, book, today, rebalance, state, key="r
                 buys.append(t)
 
     # ---- sizing and the cash-deployment batch
-    active_target = equity * (1 - core_pct - value_pct)
+    active_target = equity * active_pct(cfg) / 100
     reserve = equity * cfg.get("min_cash_pct", 2) / 100
     freed = sum(active_held[t]["value"] for t in sells)
     cash_avail = max(book["cash"] + freed - reserve, 0)

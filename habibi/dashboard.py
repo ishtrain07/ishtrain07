@@ -662,7 +662,7 @@ def render_growth(r):
 <div class="card kpi"><div class="l">You vs system vs market (since {e(cfg['phase_start'])})</div><div class="v">{pct(ph.get('return_pct'), 1)} <span class="mute" style="font-size:15px">vs</span> {pct(pa.get('return_pct'), 1)}</div>
 <div class="sub">S&amp;P 500 {pct(ph.get('spy_return_pct'), 1)} · system = paper account on the same rules, same start · all-time since {e(cfg['start_date'])}: you {pct(acct['return_pct'], 1)}, S&amp;P 500 {pct(bm, 1)}</div></div>
 </div>
-<div class="card" style="margin-top:12px"><b>Where the money is</b> <span class="note">(target {cfg['core']['pct']}% index core / {100 - cfg['core']['pct'] - val_tgt}% weekly picks / {val_tgt}% quality dips)</span>
+<div class="card" style="margin-top:12px"><b>Where the money is</b> <span class="note">(target {cfg['core']['pct']}% index core / {(cfg.get('growth') or {}).get('pct', 100 - cfg['core']['pct'] - val_tgt)}% weekly picks / {val_tgt}% quality dips; the rest is your own picks)</span>
 <div class="sleeve"><i class="s-core" style="width:{core_pct}%"></i><i class="s-act" style="width:{act_pct}%"></i><i class="s-val" style="width:{val_pct}%"></i><i class="s-own" style="width:{own_pct}%"></i><i class="s-cash" style="width:{cash_pct}%"></i></div>
 <div class="legend"><span><i class="sw s-core"></i>Core {e(cfg['core']['ticker'])} <b>{core_pct}%</b></span><span><i class="sw s-act"></i>Active picks <b>{act_pct}%</b>
 ({sl.get('active', {}).get('n', 0)} holdings)</span><span><i class="sw s-val"></i>Quality dips <b>{val_pct}%</b> ({sl.get('value', {}).get('n', 0)})</span>{f'<span><i class="sw s-own"></i>Your own picks <b>{own_pct}%</b> ({own_n})</span>' if own_n else ''}<span><i class="sw s-cash"></i>Cash <b>{cash_pct}%</b></span>

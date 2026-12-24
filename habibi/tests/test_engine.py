@@ -522,3 +522,20 @@ def test_dashboard_has_plan_tab():
     assert 'id="pane-today"' in out and 'id="pane-plan"' in out and "<p>today</p>" in out
     assert "NVDA" in out and "ICE" in out and out.endswith("</div></body></html>")
     assert dashboard._with_tabs("<p>no header</p>", {}, plan) == "<p>no header</p>"
+
+
+def test_weekly_picks_share_comes_from_growth_pct():
+    from habibi import growth
+    cfg = {"core": {"pct": 40}, "value": {"pct": 20}, "growth": {"pct": 10}}
+    assert growth.active_pct(cfg) == 10
+    # without growth.pct the weekly picks get what the core and the dips leave, as before
+    cfg["growth"] = {}
+    assert growth.active_pct(cfg) == 40
+    assert growth.active_pct({"core": {"pct": 30}, "value": {"pct": 20}, "growth": {}}) == 50
+
+
+def test_live_config_matches_2027_plan():
+    from habibi import growth, run
+    cfg = run.load_cfg()
+    assert cfg["core"]["pct"] == 40 and growth.active_pct(cfg) == 10 and cfg["growth"]["top_n"] == 2
+    assert cfg["growth"]["stop_floor_pct"] <= 8
