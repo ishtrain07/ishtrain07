@@ -165,8 +165,8 @@ def quoted_price(adj_close, splits, d):
 
 
 # ------------------------------------------------------------------ simulation
-def simulate(feats, funds, eligible, dates, variant, cost, splits, trim=None, max_months=None):
-    """trim: at each monthly review, cut any holding above this share of the account back to 1/SLOTS.
+def simulate(feats, funds, eligible, dates, variant, cost, splits, trim=None, max_months=None, slots=SLOTS):
+    """trim: at each monthly review, cut any holding above this share of the account back to 1/slots.
     max_months: sell a holding after this many monthly reviews, and don't rebuy it for 12 months."""
     held_months, pnl, cooldown = {}, {}, {}
     cash, hold, curve, trades, pending = 1.0, {}, [], [], None
@@ -198,9 +198,9 @@ def simulate(feats, funds, eligible, dates, variant, cost, splits, trim=None, ma
                     sell(t, px(t, d, "Open"), "trim", frac)
             eq = cash + sum(h["sh"] * px(t, d, "Open") for t, h in hold.items())
             for t in pending["buy"]:
-                if t in hold or len(hold) >= SLOTS:
+                if t in hold or len(hold) >= slots:
                     continue
-                amt = min(eq / SLOTS, cash)
+                amt = min(eq / slots, cash)
                 if amt < 0.02 * eq:
                     continue
                 o = px(t, d, "Open")
@@ -255,16 +255,16 @@ def simulate(feats, funds, eligible, dates, variant, cost, splits, trim=None, ma
                     sells[t] = "recovered"
         ranked = [t for _, t in sorted(cand)]
         if variant == "Q2":              # quality-only: hold the current top 5
-            top = set(ranked[:SLOTS])
+            top = set(ranked[:slots])
             sells.update({t: "rotate" for t in hold if t not in top and t not in sells})
-        free = SLOTS - (len(hold) - len(sells))
+        free = slots - (len(hold) - len(sells))
         trims = {}
         if trim:
             eq_now = cash + sum(h["sh"] * px(t, d) for t, h in hold.items())
             for t, h in hold.items():
                 w = h["sh"] * px(t, d) / eq_now
                 if t not in sells and w > trim:
-                    trims[t] = 1 - (1 / SLOTS) / w
+                    trims[t] = 1 - (1 / slots) / w
         pending = {"sell": sells, "trim": trims, "buy": [t for t in ranked if t not in hold][:max(free, 0)]}
     eq = pd.Series([e for _, e in curve], index=[d for d, _ in curve])
     eq.attrs["held_months"] = dict(sorted(held_months.items(), key=lambda kv: -kv[1])[:15])
