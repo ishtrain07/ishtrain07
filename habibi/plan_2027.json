@@ -1,0 +1,42 @@
+{
+  "title": "2027 plan and ideas",
+  "updated": "2026-12-24",
+  "status": "Draft: being revised to keep Nvidia and Alphabet",
+  "summary": "Run the account in three parts: an S&P 500 base, a few long-term conviction holdings and picks, and a small, rule-bound quick-trade pot. New money tops up the base first.",
+  "why": [
+    "None of the stock-picking rules we tested beat simply owning the S&P 500 once trading costs were counted, so the base does the heavy lifting.",
+    "Today most of the account sits in AI and chip stocks. The plan spreads risk without selling the conviction holdings.",
+    "Every idea below is a candidate to research, not an order. Nothing is bought until it meets the rules on the day."
+  ],
+  "parts": [
+    {"name": "S&P 500 base", "pct": 40, "color": "#6366f1", "detail": "VOO in USD, or VFV / ZSP with Canadian dollars, so there is no currency fee. Rebalanced each quarter."},
+    {"name": "Conviction holdings and long-term picks", "pct": 45, "color": "#0f7b4a", "detail": "Nvidia and Alphabet are kept whatever happens. Other picks are capped at about 10% each, held 6 to 12 months, and bought with the earnings date in view."},
+    {"name": "Quick-trade pot", "pct": 15, "color": "#d97706", "detail": "At most 2 trades open at once. Entry, exit and loss rules are set before every buy."}
+  ],
+  "keep": [
+    {"ticker": "NVDA", "name": "Nvidia", "note": "Conviction holding: not for sale in 2027. Engine sell signals are shown for information only."},
+    {"ticker": "GOOG", "name": "Alphabet", "note": "Conviction holding: not for sale in 2027."}
+  ],
+  "rules": [
+    "Quick trades: only names in the engine's weekly top 5, with RSI under 80, and not within 5 trading days of earnings.",
+    "Take half at +12% and the rest at +25%, or sell when it closes below its 20-day average.",
+    "Stop loss at -8%. Sell anyway after 6 weeks.",
+    "Scorecard on Mar 31: if the quick-trade pot trails the same money held in the S&P 500, it folds into the base."
+  ],
+  "ideas": [
+    {"ticker": "ICE", "name": "Intercontinental Exchange", "sector": "Financials", "theme": "Diversifier", "thesis": "Runs exchanges and mortgage data. Earns fees whichever way markets move, and has little overlap with AI and chips.", "trigger": "Engine top 5 at a weekly review, or a pullback to its 50-day average."},
+    {"ticker": "V", "name": "Visa", "sector": "Financials", "theme": "Diversifier", "thesis": "A toll road on global card spending, with steady growth and high margins.", "trigger": "Buy on a dip toward its 50-day average. Pick either Visa or Mastercard, not both."},
+    {"ticker": "MCK", "name": "McKesson", "sector": "Healthcare", "theme": "Diversifier", "thesis": "Drug distribution with defensive demand and a strong trend in 2026.", "trigger": "Engine top 5. Avoid buying in the week before earnings."},
+    {"ticker": "TSM", "name": "Taiwan Semiconductor", "sector": "Chips", "theme": "Quality dip", "thesis": "Makes most of the world's leading-edge chips. It is about 29% below its high on a low P/E for its growth.", "trigger": "A close back above its 50-day average. It counts toward the chip cap, alongside Nvidia."},
+    {"ticker": "ASML", "name": "ASML", "sector": "Chips", "theme": "Quality dip", "thesis": "The only maker of the machines used for the most advanced chips. It is about 32% below its high.", "trigger": "A close back above its 50-day average, after the January earnings report."}
+  ],
+  "dates": [
+    ["Dec 30", "Last trade day that counts for the 2026 tax year"],
+    ["Jan 4", "Paper test of the S&P 500 + momentum mix starts (if approved)"],
+    ["Feb 2", "AMD earnings"],
+    ["Feb 24", "Nvidia earnings"],
+    ["Mar 31", "Quick-trade pot scorecard"],
+    ["Quarterly", "Rebalance the base back to plan"]
+  ],
+  "caveat": "Ideas and a plan for personal use, not financial advice and not orders. Every position can lose money."
+}
