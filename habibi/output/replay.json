@@ -1,54 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-07",
-   "regime": "RED",
-   "picks": [],
-   "watch": [
-    "ABBV",
-    "KO",
-    "VRTX",
-    "PG",
-    "COST"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "regime": "RED",
-   "picks": [],
-   "watch": [
-    "ABBV",
-    "PG",
-    "TMO",
-    "COST",
-    "SPOT"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "regime": "RED",
-   "picks": [],
-   "watch": [
-    "ABBV",
-    "CCL",
-    "SPOT",
-    "PG",
-    "MCK"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "regime": "RED",
-   "picks": [],
-   "watch": [
-    "ABBV",
-    "ICE",
-    "LLY",
-    "VRTX",
-    "TOST"
-   ]
-  },
-  {
    "date": "2026-12-11",
    "regime": "RED",
    "picks": [],
@@ -114,16 +66,114 @@
    "picks": [],
    "watch": [
     "ABNB",
+    "CCL",
     "ICE",
     "MA",
+    "V"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "MCK",
+    "ICE",
+    "CCL",
     "V",
-    "AMZN"
+    "ABNB"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "ABNB",
+    "MCK",
+    "SPOT",
+    "MA",
+    "ICE"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "regime": "RED",
+   "picks": [],
+   "watch": [
+    "SPOT",
+    "SHOP",
+    "ABNB",
+    "MCK",
+    "CMG"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "regime": "YELLOW",
+   "picks": [
+    {
+     "ticker": "CMG",
+     "setup": "pullback",
+     "score": 89.1,
+     "shares": 7.01,
+     "limit": 37.23,
+     "stop": 34.36,
+     "t1": 41.05,
+     "t2": 45.07,
+     "hold_days": 7,
+     "reason": [
+      "bounced off 20-EMA (RSI 52)",
+      "3-mo return +16% (stronger than 89% of the universe vs S&P)",
+      "above rising 50 & 200-day averages",
+      "fwd P/E 28",
+      "analyst mean target +12% away"
+     ],
+     "filled": true,
+     "fill": 37.2,
+     "status": "open",
+     "last": 37.17,
+     "pnl": -0.21,
+     "pnl_pct": -0.08
+    },
+    {
+     "ticker": "TOST",
+     "setup": "pullback",
+     "score": 87.4,
+     "shares": 6.92,
+     "limit": 34.22,
+     "stop": 31.34,
+     "t1": 38.12,
+     "t2": 42.18,
+     "hold_days": 7,
+     "reason": [
+      "bounced off 20-EMA (RSI 54)",
+      "3-mo return +13% (stronger than 84% of the universe vs S&P)",
+      "above rising 50 & 200-day averages",
+      "revenue +21% y/y",
+      "fwd P/E 20 is cheap for its growth",
+      "analyst mean target +14% away"
+     ],
+     "filled": true,
+     "fill": 34.04,
+     "status": "open",
+     "last": 34.37,
+     "pnl": 2.28,
+     "pnl_pct": 0.97
+    }
+   ],
+   "watch": [
+    "ABNB",
+    "SPOT",
+    "MCK",
+    "SHOP",
+    "ICE"
    ]
   }
  ],
- "n_picks": 0,
- "n_filled": 0,
- "n_winners": 0,
- "pnl": 0,
- "empty_days": 10
+ "n_picks": 2,
+ "n_filled": 2,
+ "n_winners": 1,
+ "pnl": 2.07,
+ "empty_days": 9
 }
