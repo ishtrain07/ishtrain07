@@ -45,12 +45,12 @@
    }
   },
   "below50": {
-   "SNOW": 7,
+   "SNOW": 0,
    "CRWD": 0
   },
   "out_weeks": {
-   "SNOW": 1,
-   "CRWD": 4
+   "SNOW": 2,
+   "CRWD": 5
   },
   "deploy": {
    "batches_left": 0,
@@ -61,18 +61,18 @@
    ]
   },
   "week": {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "orders": [
     {
      "ticker": "VOO",
      "name": "Vanguard S&P 500 ETF",
      "sector": "Index",
      "kind": "core",
-     "price": 670.7,
-     "entry": 670.7,
-     "limit": 677.41,
-     "shares": 1.1027,
-     "dollars": 739.58,
+     "price": 679.22,
+     "entry": 679.22,
+     "limit": 686.01,
+     "shares": 0.8179,
+     "dollars": 555.53,
      "stop": null,
      "stop_pct": null,
      "target": null,
@@ -84,7 +84,7 @@
      "momentum": null,
      "rsi": null,
      "reason": [
-      "core index: 30% of the account in the S&P 500, held long term",
+      "core index: 40% of the account in the S&P 500, held long term",
       "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
      ],
      "sell_by": "held long term",
@@ -96,29 +96,155 @@
      "risk_dollars": 0,
      "next_earnings": null,
      "fwd_pe": null,
-     "weekly_move_pct": 4.2,
+     "weekly_move_pct": 3.4,
+     "pct_below_high": 5.2,
+     "near_high": false,
      "news": [
       {
-       "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
-       "url": "https://www.fool.com/investing/2026/12/19/his-alternative-s-and-p-500-index-is-outperforming-spy-this-year-and-is-worth-a-look/",
-       "source": "Motley Fool"
-      },
-      {
-       "title": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
-       "url": "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/",
+       "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
+       "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/",
        "source": "24/7 Wall St."
       },
       {
-       "title": "Vanguard's Growth ETF Is Down for 2026. Here's the Price I Expect It to Reach in 5 Years.",
-       "url": "https://www.fool.com/investing/2026/12/18/vanguard-s-growth-etf-is-down-for-2026-here-s-the-price-i-expect-it-to-reach-in-5-years/",
-       "source": "Motley Fool"
+       "title": "First Solar Earns a 58% Gross Margin and Trades Like a Dying Stock",
+       "url": "https://247wallst.com/investing/2026/12/28/first-solar-earns-a-58-gross-margin-and-trades-like-a-dying-stock/",
+       "source": "24/7 Wall St."
+      },
+      {
+       "title": "SCHD Is Beating the S&P 500 by the Most Since It Launched",
+       "url": "https://247wallst.com/investing/2026/12/28/schd-is-beating-the-sp-500-by-the-most-since-it-launched/",
+       "source": "24/7 Wall St."
+      }
+     ]
+    },
+    {
+     "ticker": "ICE",
+     "name": "Intercontinental Exchange Inc.",
+     "sector": "Financials",
+     "kind": "new",
+     "price": 182.04,
+     "entry": 182.04,
+     "limit": 183.86,
+     "shares": 0.23,
+     "dollars": 41.87,
+     "stop": 172.96,
+     "stop_pct": -5.0,
+     "target": 227.55,
+     "target_pct": 25,
+     "rank": 1,
+     "etf": false,
+     "cdr": false,
+     "weekly_move_pct": 3.7,
+     "next_earnings": "2027-02-04",
+     "fwd_pe": 20.378029,
+     "reason": [
+      "NEAR 52-WEEK HIGH: 1.3% below its 1-year high (within 5%). Not a reason to skip, but expect a pullback can come soon; respect the limit price and the stop",
+      "#1 on risk-adjusted momentum: 6-mo +49%, 3-mo +19%, 1-mo +3%",
+      "Financials: keeps the portfolio to max 2 per sector",
+      "sized for its swings: a normal week moves it about 4%",
+      "revenue +15% y/y"
+     ],
+     "setup": "growth",
+     "quality": 82,
+     "score": 84.3,
+     "momentum": 96,
+     "rsi": 63,
+     "sell_by": "reviewed 2027-01-04",
+     "hold_days": 60,
+     "t1": 227.55,
+     "t2": 195.57,
+     "t1_pct": 25,
+     "t2_pct": 7.4,
+     "risk_dollars": 2.09,
+     "trend": null,
+     "rs": null,
+     "fund": null,
+     "pct_below_high": 1.3,
+     "near_high": true,
+     "news": [
+      {
+       "title": "MarketBeat Week in Review - 12/21 - 12/25",
+       "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-21-12-25/?utm_source=yahoofinance&utm_medium=yahoofinance",
+       "source": "MarketBeat"
+      },
+      {
+       "title": "Here\u2019s What Supports Intercontinental Exchange (ICE)\u00a0in Q3",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/supports-intercontinental-exchange-ice-q3-142815250.html",
+       "source": "Insider Monkey"
+      },
+      {
+       "title": "Is Intercontinental Exchange (ICE) Priced Above Fair Value Now?",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-priced-above-111011635.html",
+       "source": "Simply Wall St."
+      }
+     ]
+    },
+    {
+     "ticker": "MCK",
+     "name": "McKesson Corporation",
+     "sector": "Healthcare",
+     "kind": "new",
+     "price": 1098.5,
+     "entry": 1098.5,
+     "limit": 1109.48,
+     "shares": 0.04,
+     "dollars": 43.94,
+     "stop": 1036.45,
+     "stop_pct": -5.6,
+     "target": 1373.12,
+     "target_pct": 25,
+     "rank": 2,
+     "etf": false,
+     "cdr": false,
+     "weekly_move_pct": 4.2,
+     "next_earnings": "2027-02-03",
+     "fwd_pe": 20.902016,
+     "reason": [
+      "NEAR 52-WEEK HIGH: 2.0% below its 1-year high (within 5%). Not a reason to skip, but expect a pullback can come soon; respect the limit price and the stop",
+      "#2 on risk-adjusted momentum: 6-mo +47%, 3-mo +28%, 1-mo +2%",
+      "Healthcare: keeps the portfolio to max 2 per sector",
+      "sized for its swings: a normal week moves it about 4%",
+      "fwd P/E 21"
+     ],
+     "setup": "growth",
+     "quality": 50,
+     "score": 84.8,
+     "momentum": 96,
+     "rsi": 63,
+     "sell_by": "reviewed 2027-01-04",
+     "hold_days": 60,
+     "t1": 1373.12,
+     "t2": 1191.0,
+     "t1_pct": 25,
+     "t2_pct": 8.4,
+     "risk_dollars": 2.48,
+     "trend": null,
+     "rs": null,
+     "fund": null,
+     "pct_below_high": 2.0,
+     "near_high": true,
+     "news": [
+      {
+       "title": "McKesson Stock Climbs Over 33% YTD: What's Driving the Rally?",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/mckesson-stock-climbs-over-33-162700451.html",
+       "source": "Zacks"
+      },
+      {
+       "title": "3 Medical Dental Supply Stocks to Bet on Amid a Prospering Industry",
+       "url": "https://finance.yahoo.com/healthcare/articles/3-medical-dental-supply-stocks-131700848.html",
+       "source": "Zacks"
+      },
+      {
+       "title": "CAH Renews CVS Deal Through 2032: A Boost to Long-Term Stability?",
+       "url": "https://finance.yahoo.com/healthcare/articles/cah-renews-cvs-deal-2032-131300007.html",
+       "source": "Zacks"
       }
      ]
     }
    ],
    "sells": {
-    "SNOW": "trend broken: second weekly close below its 50-day average",
-    "CRWD": "weekly review: now #26, outside the top 8 for 4 review(s) in a row; the money moves to a stronger name"
+    "SNOW": "weekly review: now #58, outside the top 8 for 2 review(s) in a row; the money moves to a stronger name",
+    "CRWD": "weekly review: now #36, outside the top 8 for 5 review(s) in a row; the money moves to a stronger name"
    },
    "warn": {}
   },
@@ -128,7 +254,7 @@
   "equity": 2336.12,
   "spy": 735.29
  },
- "last_rebalance": "2026-12-21",
+ "last_rebalance": "2026-12-28",
  "paper": {
   "stops": {
    "MCK": {
@@ -193,8 +319,169 @@
    ]
   },
   "week": {
-   "date": "2026-12-21",
-   "orders": [],
+   "date": "2026-12-28",
+   "orders": [
+    {
+     "ticker": "VOO",
+     "name": "Vanguard S&P 500 ETF",
+     "sector": "Index",
+     "kind": "core",
+     "price": 679.22,
+     "entry": 679.22,
+     "limit": 686.01,
+     "shares": 0.321,
+     "dollars": 218.03,
+     "stop": null,
+     "stop_pct": null,
+     "target": null,
+     "rank": null,
+     "etf": true,
+     "cdr": false,
+     "setup": "core",
+     "score": null,
+     "momentum": null,
+     "rsi": null,
+     "reason": [
+      "core index: 40% of the account in the S&P 500, held long term",
+      "cash goes in over 3 weekly batches; new CAD money can use VSP (Vanguard S&P 500, CAD-hedged) or ZUE (BMO S&P 500, CAD-hedged)"
+     ],
+     "sell_by": "held long term",
+     "hold_days": 999,
+     "t1": null,
+     "t2": null,
+     "t1_pct": null,
+     "t2_pct": null,
+     "risk_dollars": 0,
+     "next_earnings": null,
+     "fwd_pe": null,
+     "weekly_move_pct": 3.4,
+     "pct_below_high": 5.2,
+     "near_high": false
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA Corporation",
+     "sector": "Chips",
+     "kind": "value-add",
+     "price": 141.85,
+     "entry": 141.85,
+     "limit": 143.27,
+     "shares": 0.56,
+     "dollars": 79.44,
+     "stop": 92.2,
+     "stop_pct": -35,
+     "target": 198.59,
+     "target_pct": 40,
+     "rank": null,
+     "etf": false,
+     "cdr": true,
+     "setup": "value",
+     "quality": 90,
+     "peg": 0.08,
+     "off_high_pct": 0,
+     "next_earnings": "2027-02-24",
+     "fwd_pe": 8.524317,
+     "reason": [
+      "SECOND HALF: 32 trading days since the first half; business quality still 90/100",
+      "also available as a CAD-hedged CDR (use it if paying with Canadian dollars)"
+     ],
+     "score": null,
+     "momentum": null,
+     "rsi": null,
+     "sell_by": "held 6-12 months",
+     "hold_days": 180,
+     "t1": null,
+     "t2": null,
+     "t1_pct": null,
+     "t2_pct": null,
+     "risk_dollars": 27.8,
+     "weekly_move_pct": null,
+     "pct_below_high": 41.6,
+     "near_high": false
+    },
+    {
+     "ticker": "TSM",
+     "name": "Taiwan Semiconductor Manufactur",
+     "sector": "Chips",
+     "kind": "value-add",
+     "price": 348.03,
+     "entry": 348.03,
+     "limit": 351.51,
+     "shares": 0.23,
+     "dollars": 80.05,
+     "stop": 226.22,
+     "stop_pct": -35,
+     "target": 487.24,
+     "target_pct": 40,
+     "rank": null,
+     "etf": false,
+     "cdr": false,
+     "setup": "value",
+     "quality": 90,
+     "peg": 0.29,
+     "off_high_pct": 0,
+     "next_earnings": "2027-01-14",
+     "fwd_pe": 14.857502,
+     "reason": [
+      "SECOND HALF: 32 trading days since the first half; business quality still 90/100"
+     ],
+     "score": null,
+     "momentum": null,
+     "rsi": null,
+     "sell_by": "held 6-12 months",
+     "hold_days": 180,
+     "t1": null,
+     "t2": null,
+     "t1_pct": null,
+     "t2_pct": null,
+     "risk_dollars": 28.02,
+     "weekly_move_pct": null,
+     "pct_below_high": 28.4,
+     "near_high": false
+    },
+    {
+     "ticker": "PLTR",
+     "name": "Palantir Technologies Inc.",
+     "sector": "Technology",
+     "kind": "value-add",
+     "price": 206.82,
+     "entry": 206.82,
+     "limit": 208.89,
+     "shares": 0.31,
+     "dollars": 64.11,
+     "stop": 134.43,
+     "stop_pct": -35,
+     "target": 289.55,
+     "target_pct": 40,
+     "rank": null,
+     "etf": false,
+     "cdr": true,
+     "setup": "value",
+     "quality": 90,
+     "peg": 0.84,
+     "off_high_pct": 0,
+     "next_earnings": "2027-02-01",
+     "fwd_pe": 80.556206,
+     "reason": [
+      "NEAR 52-WEEK HIGH: 2.9% below its 1-year high (within 5%). Not a reason to skip, but expect a pullback can come soon; respect the limit price and the stop",
+      "SECOND HALF: back above its 50-day average; business quality still 90/100",
+      "also available as a CAD-hedged CDR (use it if paying with Canadian dollars)"
+     ],
+     "score": null,
+     "momentum": null,
+     "rsi": null,
+     "sell_by": "held 6-12 months",
+     "hold_days": 180,
+     "t1": null,
+     "t2": null,
+     "t1_pct": null,
+     "t2_pct": null,
+     "risk_dollars": 22.44,
+     "weekly_move_pct": null,
+     "pct_below_high": 2.9,
+     "near_high": true
+    }
+   ],
    "sells": {},
    "warn": {}
   },
